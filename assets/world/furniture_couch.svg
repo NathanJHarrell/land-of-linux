@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 52">
+  <!-- Couch shadow -->
+  <ellipse cx="48" cy="48" rx="38" ry="4" fill="#000" opacity="0.1"/>
+  <!-- Couch base -->
+  <rect x="6" y="18" width="84" height="28" rx="6" fill="#7b4f2e"/>
+  <!-- Seat cushions (warm red-brown) -->
+  <rect x="10" y="14" width="76" height="22" rx="5" fill="#c45c3c"/>
+  <!-- Cushion divide -->
+  <line x1="48" y1="16" x2="48" y2="34" stroke="#a84830" stroke-width="2"/>
+  <!-- Back cushion highlight -->
+  <rect x="12" y="16" width="34" height="8" rx="3" fill="#d06848"/>
+  <rect x="50" y="16" width="34" height="8" rx="3" fill="#d06848"/>
+  <!-- Armrests -->
+  <rect x="2" y="10" width="14" height="34" rx="5" fill="#6b4020"/>
+  <rect x="80" y="10" width="14" height="34" rx="5" fill="#6b4020"/>
+  <!-- Armrest tops -->
+  <rect x="4" y="12" width="10" height="8" rx="3" fill="#7b4f2e"/>
+  <rect x="82" y="12" width="10" height="8" rx="3" fill="#7b4f2e"/>
+  <!-- Couch legs -->
+  <rect x="10" y="44" width="6" height="6" rx="1" fill="#4a2e14"/>
+  <rect x="80" y="44" width="6" height="6" rx="1" fill="#4a2e14"/>
+  <!-- Throw pillow -->
+  <rect x="18" y="18" width="14" height="10" rx="4" fill="#e8c860" transform="rotate(-8 25 23)"/>
+</svg>

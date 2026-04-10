@@ -1,0 +1,14 @@
+.godot/
+.import/
+.export/
+*.translation
+*.swp
+/android/
+node_modules/
+.env
+.env.local
+.env.*
+.DS_Store
+*Zone.Identifier
+assets/*.zip
+assets/*.7z

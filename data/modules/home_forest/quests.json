@@ -1,0 +1,251 @@
+{
+  "quests": [
+    {
+      "id": "forest_intro_01",
+      "title": "Where Am I?",
+      "description": "You have just arrived in the Home Folder Forest. The trees are tall and the paths are winding. Use your Compass to find your bearings!",
+      "chain": "forest_intro",
+      "chain_index": 0,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "pwd",
+          "count": 1,
+          "description": "Use your Compass to find out where you are"
+        }
+      ],
+      "rewards": {
+        "xp": { "pathfinding": 25 },
+        "items": [{ "id": "compass", "rarity": "common" }]
+      },
+      "next_quest": "forest_intro_02",
+      "dialogue_start": "quest_forest_intro_01_start",
+      "dialogue_complete": "quest_forest_intro_01_complete"
+    },
+    {
+      "id": "forest_intro_02",
+      "title": "Look Around!",
+      "description": "Now that you know where you are, it is time to look around! Use your Binoculars to see what is in this part of the forest.",
+      "chain": "forest_intro",
+      "chain_index": 1,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "ls",
+          "count": 1,
+          "description": "Use your Binoculars to see what is here"
+        }
+      ],
+      "rewards": {
+        "xp": { "scouting": 25 },
+        "items": [{ "id": "binoculars", "rarity": "common" }]
+      },
+      "next_quest": "forest_intro_03",
+      "dialogue_start": "quest_forest_intro_02_start",
+      "dialogue_complete": "quest_forest_intro_02_complete"
+    },
+    {
+      "id": "forest_intro_03",
+      "title": "Through the Door",
+      "description": "There are paths leading to different parts of the forest. Use the Door to walk into the Documents clearing.",
+      "chain": "forest_intro",
+      "chain_index": 2,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "cd",
+          "count": 1,
+          "description": "Use the Door to walk into Documents"
+        }
+      ],
+      "rewards": {
+        "xp": { "pathfinding": 30 },
+        "items": [{ "id": "door", "rarity": "common" }]
+      },
+      "next_quest": "forest_intro_04",
+      "dialogue_start": "quest_forest_intro_03_start",
+      "dialogue_complete": "quest_forest_intro_03_complete"
+    },
+    {
+      "id": "forest_intro_04",
+      "title": "A New View",
+      "description": "You made it to Documents! Now use your Binoculars again to see what is hiding in here.",
+      "chain": "forest_intro",
+      "chain_index": 3,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "ls",
+          "count": 1,
+          "description": "Use your Binoculars inside Documents"
+        }
+      ],
+      "rewards": {
+        "xp": { "scouting": 30 },
+        "items": [{ "id": "acorn", "rarity": "common" }]
+      },
+      "next_quest": "forest_intro_05",
+      "dialogue_start": "quest_forest_intro_04_start",
+      "dialogue_complete": "quest_forest_intro_04_complete"
+    },
+    {
+      "id": "forest_intro_05",
+      "title": "Plant a Seed",
+      "description": "The forest needs more green! Use a Seed to plant a brand-new file right here in the clearing.",
+      "chain": "forest_intro",
+      "chain_index": 4,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "touch",
+          "count": 1,
+          "description": "Use a Seed to create a new file"
+        }
+      ],
+      "rewards": {
+        "xp": { "construction": 25 },
+        "items": [{ "id": "seed", "rarity": "common" }]
+      },
+      "next_quest": "forest_intro_06",
+      "dialogue_start": "quest_forest_intro_05_start",
+      "dialogue_complete": "quest_forest_intro_05_complete"
+    },
+    {
+      "id": "forest_intro_06",
+      "title": "Build a Burrow",
+      "description": "Some creatures need a new place to live. Use a Blueprint to build a brand-new folder!",
+      "chain": "forest_intro",
+      "chain_index": 5,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "mkdir",
+          "count": 1,
+          "description": "Use a Blueprint to build a new folder"
+        }
+      ],
+      "rewards": {
+        "xp": { "construction": 30 },
+        "items": [{ "id": "blueprint", "rarity": "common" }]
+      },
+      "next_quest": "forest_intro_07",
+      "dialogue_start": "quest_forest_intro_06_start",
+      "dialogue_complete": "quest_forest_intro_06_complete"
+    },
+    {
+      "id": "forest_intro_07",
+      "title": "Mirror Magic",
+      "description": "Hootsworth the owl needs a backup of his favorite story. Use the Mirror to make a copy!",
+      "chain": "forest_intro",
+      "chain_index": 6,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "cp",
+          "count": 1,
+          "description": "Use the Mirror to copy a file"
+        }
+      ],
+      "rewards": {
+        "xp": { "construction": 30 },
+        "items": [{ "id": "mirror", "rarity": "common" }]
+      },
+      "next_quest": "forest_intro_08",
+      "dialogue_start": "quest_forest_intro_07_start",
+      "dialogue_complete": "quest_forest_intro_07_complete"
+    },
+    {
+      "id": "forest_intro_08",
+      "title": "Pack and Move",
+      "description": "Bandit the raccoon left his snack list in the wrong clearing. Use the Crate to move it where it belongs!",
+      "chain": "forest_intro",
+      "chain_index": 7,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "mv",
+          "count": 1,
+          "description": "Use the Crate to move a file to the right folder"
+        }
+      ],
+      "rewards": {
+        "xp": { "crafting": 25 },
+        "items": [{ "id": "crate", "rarity": "common" }]
+      },
+      "next_quest": "forest_intro_09",
+      "dialogue_start": "quest_forest_intro_08_start",
+      "dialogue_complete": "quest_forest_intro_08_complete"
+    },
+    {
+      "id": "forest_intro_09",
+      "title": "Tidy Up",
+      "description": "Rusty left old scratchy notes everywhere. Use the Eraser to clean up the ones nobody needs.",
+      "chain": "forest_intro",
+      "chain_index": 8,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "rm",
+          "count": 1,
+          "description": "Use the Eraser to remove an old file"
+        }
+      ],
+      "rewards": {
+        "xp": { "crafting": 30 },
+        "items": [{ "id": "eraser", "rarity": "common" }]
+      },
+      "next_quest": "forest_intro_10",
+      "dialogue_start": "quest_forest_intro_09_start",
+      "dialogue_complete": "quest_forest_intro_09_complete"
+    },
+    {
+      "id": "forest_intro_10",
+      "title": "The Big Cleanup",
+      "description": "Elder Owl has one final challenge. The forest is a mess! Use everything you have learned to tidy up the whole clearing. Navigate, look around, create, move, and clean!",
+      "chain": "forest_intro",
+      "chain_index": 9,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "cd",
+          "count": 2,
+          "description": "Navigate to two different folders"
+        },
+        {
+          "type": "use_command",
+          "command": "ls",
+          "count": 2,
+          "description": "Look around in two folders"
+        },
+        {
+          "type": "use_command",
+          "command": "touch",
+          "count": 1,
+          "description": "Create a new welcome file"
+        },
+        {
+          "type": "use_command",
+          "command": "mv",
+          "count": 1,
+          "description": "Move a misplaced file to the right folder"
+        }
+      ],
+      "rewards": {
+        "xp": {
+          "pathfinding": 50,
+          "scouting": 50,
+          "construction": 50,
+          "crafting": 50
+        },
+        "items": [
+          { "id": "gilded_compass", "rarity": "rare" },
+          { "id": "pine_cone", "rarity": "common" },
+          { "id": "forest_bark", "rarity": "common" }
+        ]
+      },
+      "next_quest": null,
+      "dialogue_start": "quest_forest_intro_10_start",
+      "dialogue_complete": "quest_forest_intro_10_complete"
+    }
+  ]
+}

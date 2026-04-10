@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <!-- shadow -->
+  <ellipse cx="40" cy="74" rx="30" ry="6" fill="#2a2010" opacity="0.18"/>
+  <!-- cabin body -->
+  <rect x="10" y="36" width="60" height="38" fill="#8b6040"/>
+  <!-- log lines -->
+  <path d="M10 44h60" stroke="#6b4830" stroke-width="1.5"/>
+  <path d="M10 52h60" stroke="#6b4830" stroke-width="1.5"/>
+  <path d="M10 60h60" stroke="#6b4830" stroke-width="1.5"/>
+  <path d="M10 68h60" stroke="#6b4830" stroke-width="1.5"/>
+  <!-- log ends left -->
+  <circle cx="10" cy="40" r="3" fill="#6b4830"/>
+  <circle cx="10" cy="48" r="3" fill="#6b4830"/>
+  <circle cx="10" cy="56" r="3" fill="#6b4830"/>
+  <circle cx="10" cy="64" r="3" fill="#6b4830"/>
+  <!-- log ends right -->
+  <circle cx="70" cy="40" r="3" fill="#6b4830"/>
+  <circle cx="70" cy="48" r="3" fill="#6b4830"/>
+  <circle cx="70" cy="56" r="3" fill="#6b4830"/>
+  <circle cx="70" cy="64" r="3" fill="#6b4830"/>
+  <!-- roof -->
+  <path d="M6 38l34-24 34 24z" fill="#5a3a20"/>
+  <path d="M10 36l30-20 30 20z" fill="#6b4226"/>
+  <!-- door -->
+  <rect x="32" y="52" width="16" height="22" rx="2" fill="#4a3020"/>
+  <circle cx="44" cy="64" r="1.5" fill="#d9c177"/>
+  <!-- window -->
+  <rect x="54" y="46" width="10" height="10" rx="1" fill="#a8d4e8"/>
+  <path d="M59 46v10" stroke="#5a3a20" stroke-width="1"/>
+  <path d="M54 51h10" stroke="#5a3a20" stroke-width="1"/>
+  <!-- chimney -->
+  <rect x="52" y="10" width="8" height="18" fill="#6a6a78"/>
+  <rect x="50" y="8" width="12" height="4" fill="#7a7a88"/>
+</svg>

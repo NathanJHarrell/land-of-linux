@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="92" rx="22" ry="6" fill="#2e3040" opacity="0.18"/>
+  <!-- body (made of stacked scrolls/paper) -->
+  <rect x="32" y="44" width="36" height="36" rx="4" fill="#e8dcc8"/>
+  <!-- text lines on body -->
+  <line x1="38" y1="52" x2="62" y2="52" stroke="#a09880" stroke-width="1.5"/>
+  <line x1="38" y1="56" x2="58" y2="56" stroke="#a09880" stroke-width="1.5"/>
+  <line x1="38" y1="60" x2="60" y2="60" stroke="#a09880" stroke-width="1.5"/>
+  <line x1="38" y1="64" x2="56" y2="64" stroke="#a09880" stroke-width="1.5"/>
+  <line x1="38" y1="68" x2="62" y2="68" stroke="#a09880" stroke-width="1.5"/>
+  <!-- scroll rolls at edges -->
+  <ellipse cx="32" cy="62" rx="3" ry="18" fill="#d4c8b0"/>
+  <ellipse cx="68" cy="62" rx="3" ry="18" fill="#d4c8b0"/>
+  <!-- head (rolled scroll) -->
+  <ellipse cx="50" cy="34" rx="14" ry="10" fill="#e8dcc8"/>
+  <ellipse cx="36" cy="34" rx="3" ry="10" fill="#d4c8b0"/>
+  <ellipse cx="64" cy="34" rx="3" ry="10" fill="#d4c8b0"/>
+  <!-- eyes (ink blots) -->
+  <circle cx="44" cy="32" r="4" fill="#3a3020"/>
+  <circle cx="56" cy="32" r="4" fill="#3a3020"/>
+  <circle cx="44" cy="31" r="1.5" fill="#60c0f0"/>
+  <circle cx="56" cy="31" r="1.5" fill="#60c0f0"/>
+  <!-- mouth (ink line) -->
+  <path d="M46 38c3 2 6 2 8 0" stroke="#3a3020" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- quill in hand -->
+  <path d="M72 44l8-20" stroke="#5a3a20" stroke-width="2"/>
+  <path d="M80 24l2-4c1-1 3 0 2 2l-2 4z" fill="#e0e0e8"/>
+  <!-- paper arm -->
+  <rect x="66" y="50" width="10" height="4" rx="2" fill="#d4c8b0"/>
+  <rect x="24" y="50" width="10" height="4" rx="2" fill="#d4c8b0"/>
+  <!-- feet (small scroll rolls) -->
+  <ellipse cx="40" cy="82" rx="6" ry="3" fill="#d4c8b0"/>
+  <ellipse cx="60" cy="82" rx="6" ry="3" fill="#d4c8b0"/>
+</svg>

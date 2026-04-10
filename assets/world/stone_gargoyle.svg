@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- shadow -->
+  <ellipse cx="60" cy="112" rx="36" ry="8" fill="#1a1a2a" opacity="0.2"/>
+  <!-- pedestal -->
+  <rect x="30" y="94" width="60" height="14" rx="3" fill="#6a6a78"/>
+  <rect x="26" y="104" width="68" height="10" rx="3" fill="#5a5a68"/>
+  <rect x="34" y="94" width="52" height="4" fill="#7a7a88"/>
+  <!-- wings left -->
+  <path d="M18 40c-12 8-14 28-6 42l20-16z" fill="#5a5a68"/>
+  <path d="M18 40c-8 4-12 16-10 26l14-10z" fill="#6a6a78"/>
+  <!-- wings right -->
+  <path d="M102 40c12 8 14 28 6 42l-20-16z" fill="#5a5a68"/>
+  <path d="M102 40c8 4 12 16 10 26l-14-10z" fill="#6a6a78"/>
+  <!-- body -->
+  <ellipse cx="60" cy="72" rx="22" ry="24" fill="#6a6a78"/>
+  <!-- chest -->
+  <ellipse cx="60" cy="76" rx="14" ry="16" fill="#7a7a88"/>
+  <!-- head -->
+  <circle cx="60" cy="42" r="18" fill="#6a6a78"/>
+  <!-- horns -->
+  <path d="M44 30l-8-16 6 4z" fill="#5a5a68"/>
+  <path d="M76 30l8-16-6 4z" fill="#5a5a68"/>
+  <!-- brow ridge -->
+  <path d="M44 38h32" stroke="#5a5a68" stroke-width="4" stroke-linecap="round"/>
+  <!-- glowing red eyes -->
+  <circle cx="52" cy="42" r="5" fill="#2a1010"/>
+  <circle cx="68" cy="42" r="5" fill="#2a1010"/>
+  <circle cx="52" cy="42" r="3.5" fill="#cc2222"/>
+  <circle cx="68" cy="42" r="3.5" fill="#cc2222"/>
+  <circle cx="52" cy="41" r="1.5" fill="#ff6644"/>
+  <circle cx="68" cy="41" r="1.5" fill="#ff6644"/>
+  <!-- snout -->
+  <path d="M54 50l6 6 6-6z" fill="#5a5a68"/>
+  <!-- fangs -->
+  <path d="M55 54l-2 4" stroke="#8a8a98" stroke-width="2" stroke-linecap="round"/>
+  <path d="M65 54l2 4" stroke="#8a8a98" stroke-width="2" stroke-linecap="round"/>
+  <!-- claws -->
+  <path d="M40 86l-6 8" stroke="#5a5a68" stroke-width="4" stroke-linecap="round"/>
+  <path d="M80 86l6 8" stroke="#5a5a68" stroke-width="4" stroke-linecap="round"/>
+  <!-- tail -->
+  <path d="M60 94c-10 4-20 0-24-6" stroke="#5a5a68" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>

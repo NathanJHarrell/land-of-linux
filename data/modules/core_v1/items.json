@@ -1,0 +1,51 @@
+{
+  "compass_tool": {
+    "id": "compass_tool",
+    "name": "Compass",
+    "type": "tool",
+    "rarity": "common",
+    "description": "Wise Old Bob's starter tool for pwd. Use it in encounters to check where the puppy is."
+  },
+  "lantern_tool": {
+    "id": "lantern_tool",
+    "name": "Lantern",
+    "type": "tool",
+    "rarity": "common",
+    "description": "A warm helper lantern for ls. Use it in encounters to look around a folder."
+  },
+  "door_tool": {
+    "id": "door_tool",
+    "name": "Door",
+    "type": "tool",
+    "rarity": "common",
+    "description": "A little path-door for cd. Use it in encounters to move into the right folder."
+  },
+  "crate_tool": {
+    "id": "crate_tool",
+    "name": "Crate",
+    "type": "tool",
+    "rarity": "common",
+    "description": "A sturdy helper crate for mv. Use it in encounters to move clutter where it belongs."
+  },
+  "purple_module": {
+    "id": "purple_module",
+    "name": "Purple Module",
+    "type": "upgrade_material",
+    "rarity": "rare",
+    "description": "A glowing system module used in early command upgrades."
+  },
+  "tanglestack_token": {
+    "id": "tanglestack_token",
+    "name": "Tanglestack Token",
+    "type": "boss_token",
+    "rarity": "common",
+    "description": "Guaranteed from each Old Tanglestack victory."
+  },
+  "quarantine_crate": {
+    "id": "quarantine_crate",
+    "name": "Quarantine Crate",
+    "type": "tool",
+    "rarity": "rare",
+    "description": "Temporarily traps a glitched file or bot so the player can finish a puzzle."
+  }
+}

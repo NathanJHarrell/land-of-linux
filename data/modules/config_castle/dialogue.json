@@ -1,0 +1,350 @@
+{
+  "castle_steward_default": [
+    {
+      "speaker": "Castle Steward",
+      "text": "Welcome to Config Castle, traveler. Every door, every passage, every record in this castle is governed by permissions."
+    },
+    {
+      "speaker": "Castle Steward",
+      "text": "I am the Castle Steward. It is my duty to teach you how authority works within these walls."
+    }
+  ],
+
+  "pipe_master_default": [
+    {
+      "speaker": "Pipe Master",
+      "text": "Ah, a visitor! Mind the puddles. The castle plumbing is always in need of attention."
+    },
+    {
+      "speaker": "Pipe Master",
+      "text": "I am the Pipe Master. I keep the water flowing and the data streaming through these old tunnels."
+    }
+  ],
+
+  "gate_guardian_greeting_01": [
+    {
+      "speaker": "Gate Guardian",
+      "text": "Halt! None may pass without the proper permissions. Show me your keys or turn back."
+    }
+  ],
+  "gate_guardian_greeting_02": [
+    {
+      "speaker": "Gate Guardian",
+      "text": "The gate stands firm. Only those with authority may enter."
+    }
+  ],
+
+  "key_keeper_greeting_01": [
+    {
+      "speaker": "Key Keeper",
+      "text": "Keys, keys, so many keys! Each one opens a different door. Which do you need?"
+    }
+  ],
+  "key_keeper_greeting_02": [
+    {
+      "speaker": "Key Keeper",
+      "text": "Rattle, rattle! My keys know every lock in this castle."
+    }
+  ],
+
+  "pipe_sprite_greeting_01": [
+    {
+      "speaker": "Pipe Sprite",
+      "text": "Whoosh! Did you feel that? Data flowing through the pipes! Want to help me keep them clear?"
+    }
+  ],
+  "pipe_sprite_greeting_02": [
+    {
+      "speaker": "Pipe Sprite",
+      "text": "Glub glub! The pipes are singing today. That means everything is flowing nicely!"
+    }
+  ],
+
+  "scroll_golem_greeting_01": [
+    {
+      "speaker": "Scroll Golem",
+      "text": "Rustle... I am made of a thousand decrees. Each one carries the weight of law."
+    }
+  ],
+  "scroll_golem_greeting_02": [
+    {
+      "speaker": "Scroll Golem",
+      "text": "Crinkle... Do you need something recorded? I never forget what is written upon me."
+    }
+  ],
+
+  "shadow_knight_greeting_01": [
+    {
+      "speaker": "Shadow Knight",
+      "text": "You dare approach the restricted halls? Only those with elevated authority may pass."
+    }
+  ],
+  "shadow_knight_greeting_02": [
+    {
+      "speaker": "Shadow Knight",
+      "text": "I guard what ordinary users cannot touch. Prove your worth."
+    }
+  ],
+
+  "castle_boss_gargoyle_greeting_01": [
+    {
+      "speaker": "Stone Gargoyle King",
+      "text": "FOOLISH MORTAL. I am the Stone Gargoyle King. Every lock answers to me. Every pipe flows at my command. You will not pass!"
+    }
+  ],
+
+  "quest_castle_intro_01_start": [
+    {
+      "speaker": "Castle Steward",
+      "text": "The castle gate is sealed by ancient permissions. No one may enter until the lock is changed."
+    },
+    {
+      "speaker": "Castle Steward",
+      "text": "Take this Key Ring. It lets you change the permissions on any file or gate."
+    },
+    {
+      "speaker": "Castle Steward",
+      "text": "Try using [cmd]chmod[/cmd] on the gate lock. It stands for Change Mode. It changes who can read, write, or open a file!"
+    }
+  ],
+  "quest_castle_intro_01_complete": [
+    {
+      "speaker": "Castle Steward",
+      "text": "The gate swings open! You have learned the most fundamental skill of the castle."
+    },
+    {
+      "speaker": "Castle Steward",
+      "text": "The Key Ring is yours. Use it whenever a door stands locked before you."
+    }
+  ],
+
+  "quest_castle_intro_02_start": [
+    {
+      "speaker": "Castle Steward",
+      "text": "Now that you are inside, you need a room of your own. But this chamber belongs to no one."
+    },
+    {
+      "speaker": "Castle Steward",
+      "text": "Use this Deed to claim ownership. The command [cmd]chown[/cmd] stands for Change Owner."
+    }
+  ],
+  "quest_castle_intro_02_complete": [
+    {
+      "speaker": "Castle Steward",
+      "text": "The room is now yours! Ownership matters in the castle. Only the owner has full control."
+    }
+  ],
+
+  "quest_castle_intro_03_start": [
+    {
+      "speaker": "Castle Steward",
+      "text": "The royal library holds forbidden tomes. Even the Steward cannot enter without the Crown."
+    },
+    {
+      "speaker": "Castle Steward",
+      "text": "Use [cmd]sudo[/cmd] before your command. It stands for Super User Do. It gives you temporary royal authority!"
+    }
+  ],
+  "quest_castle_intro_03_complete": [
+    {
+      "speaker": "Castle Steward",
+      "text": "Magnificent! With [cmd]sudo[/cmd], no door in the castle can stop you. But use this power wisely."
+    }
+  ],
+
+  "quest_castle_intro_04_start": [
+    {
+      "speaker": "Castle Steward",
+      "text": "Tonight is the grand masquerade ball! But only castle residents may attend."
+    },
+    {
+      "speaker": "Castle Steward",
+      "text": "Take this Disguise. The command [cmd]su[/cmd] stands for Switch User. It lets you become someone else entirely!"
+    }
+  ],
+  "quest_castle_intro_04_complete": [
+    {
+      "speaker": "Castle Steward",
+      "text": "A perfect disguise! You slipped right in. Remember, [cmd]su[/cmd] lets you work as any user in the castle."
+    }
+  ],
+
+  "quest_castle_intro_05_start": [
+    {
+      "speaker": "Pipe Master",
+      "text": "Welcome to the water works! Down here, everything flows through pipes."
+    },
+    {
+      "speaker": "Pipe Master",
+      "text": "This Tunnel connects the output of one command to the input of another. We call it a pipe: [cmd]|[/cmd]"
+    },
+    {
+      "speaker": "Pipe Master",
+      "text": "Try [cmd]cat file.txt | grep word[/cmd]. The first command sends its output through the pipe to the second!"
+    }
+  ],
+  "quest_castle_intro_05_complete": [
+    {
+      "speaker": "Pipe Master",
+      "text": "Excellent plumbing! You have connected your first pipe. Data flows from one command to another!"
+    }
+  ],
+
+  "quest_castle_intro_06_start": [
+    {
+      "speaker": "Pipe Master",
+      "text": "Sometimes you do not want output on the screen. You want it saved to a file instead."
+    },
+    {
+      "speaker": "Pipe Master",
+      "text": "This Funnel redirects output. Use [cmd]>[/cmd] to send output into a file. Try [cmd]echo hello > greeting.txt[/cmd]!"
+    }
+  ],
+  "quest_castle_intro_06_complete": [
+    {
+      "speaker": "Pipe Master",
+      "text": "The water flows into the new channel! Redirect is one of the most useful plumbing tricks."
+    }
+  ],
+
+  "quest_castle_intro_07_start": [
+    {
+      "speaker": "Pipe Master",
+      "text": "Be careful with redirect. Using [cmd]>[/cmd] replaces everything in the file!"
+    },
+    {
+      "speaker": "Pipe Master",
+      "text": "To add to the end without erasing, use the Dropper: [cmd]>>[/cmd]. Try [cmd]echo new line >> scroll.txt[/cmd]!"
+    }
+  ],
+  "quest_castle_intro_07_complete": [
+    {
+      "speaker": "Pipe Master",
+      "text": "The new entry is added to the scroll without disturbing the old ones. Well done, apprentice!"
+    }
+  ],
+
+  "quest_castle_intro_08_start": [
+    {
+      "speaker": "Pipe Master",
+      "text": "The town crier has a special challenge. The announcement must be heard AND written down."
+    },
+    {
+      "speaker": "Pipe Master",
+      "text": "The Splitter command [cmd]tee[/cmd] does both! Try [cmd]echo 'Hear ye!' | tee announcement.txt[/cmd]."
+    }
+  ],
+  "quest_castle_intro_08_complete": [
+    {
+      "speaker": "Pipe Master",
+      "text": "The crowd cheers and the scroll is written! [cmd]tee[/cmd] is the ultimate tool when you need output in two places."
+    }
+  ],
+
+  "quest_castle_intro_09_start": [
+    {
+      "speaker": "Castle Steward",
+      "text": "Terrible news! A friend has been locked in the dungeon. The cell has two locks."
+    },
+    {
+      "speaker": "Castle Steward",
+      "text": "You must change the lock permissions with [cmd]chmod[/cmd], then use [cmd]sudo[/cmd] to force the door open. Hurry!"
+    }
+  ],
+  "quest_castle_intro_09_complete": [
+    {
+      "speaker": "Castle Steward",
+      "text": "You freed them! Combining permissions commands is a powerful technique. You are becoming a true castle master."
+    }
+  ],
+
+  "quest_castle_intro_10_start": [
+    {
+      "speaker": "Castle Steward",
+      "text": "The Stone Gargoyle King has awakened! It sits atop the tower, controlling every lock and pipe in the castle."
+    },
+    {
+      "speaker": "Pipe Master",
+      "text": "You must use everything we taught you. Unlock its defenses, seize authority, chain your attacks, and redirect its power!"
+    },
+    {
+      "speaker": "Castle Steward",
+      "text": "This is the final test. Go now, and save Config Castle!"
+    }
+  ],
+  "quest_castle_intro_10_complete": [
+    {
+      "speaker": "Castle Steward",
+      "text": "The Gargoyle King crumbles to dust! You have mastered both permissions and plumbing."
+    },
+    {
+      "speaker": "Pipe Master",
+      "text": "The castle is safe. You are a true master of Config Castle!"
+    },
+    {
+      "speaker": "Castle Steward",
+      "text": "Take this Gargoyle Token as proof of your victory. You will always be welcome here."
+    }
+  ],
+
+  "encounter_locked_gate_success": [
+    {
+      "speaker": "Gate Guardian",
+      "text": "The lock clicks open. You may pass."
+    }
+  ],
+  "encounter_royal_decree_success": [
+    {
+      "speaker": "Scroll Golem",
+      "text": "Rustle... The decree now bears your name. It is rightfully yours."
+    }
+  ],
+  "encounter_forbidden_library_success": [
+    {
+      "speaker": "Shadow Knight",
+      "text": "Your authority is recognized. The library is open to you."
+    }
+  ],
+  "encounter_disguise_room_success": [
+    {
+      "speaker": "Key Keeper",
+      "text": "A perfect disguise! No one will know it is you. Enjoy the ball!"
+    }
+  ],
+  "encounter_drawbridge_chain_success": [
+    {
+      "speaker": "Pipe Sprite",
+      "text": "Whoosh! The chain is connected! The drawbridge lowers with a mighty creak."
+    }
+  ],
+  "encounter_moat_redirect_success": [
+    {
+      "speaker": "Pipe Sprite",
+      "text": "The water flows into the new channel! The moat is filling up nicely."
+    }
+  ],
+  "encounter_scroll_copier_success": [
+    {
+      "speaker": "Scroll Golem",
+      "text": "Crinkle... The new words join the old. The scroll grows longer and wiser."
+    }
+  ],
+  "encounter_town_crier_success": [
+    {
+      "speaker": "Scroll Golem",
+      "text": "The crowd hears the message and the scroll records it. Well done, crier!"
+    }
+  ],
+  "encounter_dungeon_escape_success": [
+    {
+      "speaker": "Shadow Knight",
+      "text": "Impossible! You broke through both locks. You are more resourceful than I thought."
+    }
+  ],
+  "encounter_castle_plumbing_success": [
+    {
+      "speaker": "Pipe Sprite",
+      "text": "All the pipes are connected and the water flows true! The castle plumbing is restored!"
+    }
+  ]
+}

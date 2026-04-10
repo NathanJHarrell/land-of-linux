@@ -1,0 +1,27 @@
+{
+  "id": "log_swamp",
+  "name": "The Log Swamp",
+  "version": "1.0",
+  "zone": {
+    "fantasy_name": "The Log Swamp",
+    "real_path": "/var/log"
+  },
+  "required_modules": ["home_forest"],
+  "skills_introduced": ["reading", "investigation"],
+  "commands_introduced": ["cat", "head", "tail", "less", "wc", "grep", "sort", "diff", "uniq"],
+  "level_range": {
+    "min": 15,
+    "max": 60
+  },
+  "content": {
+    "skills": "res://data/modules/log_swamp/skills.json",
+    "quests": "res://data/modules/log_swamp/quests.json",
+    "dialogue": "res://data/modules/log_swamp/dialogue.json",
+    "encounters": "res://data/modules/log_swamp/encounters.json",
+    "creatures": "res://data/modules/log_swamp/creatures.json",
+    "items": "res://data/modules/log_swamp/items.json",
+    "world": "res://data/modules/log_swamp/world.json",
+    "missions": "res://data/modules/log_swamp/missions.json",
+    "expeditions": "res://data/modules/log_swamp/expeditions.json"
+  }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 100">
+  <!-- shadow -->
+  <ellipse cx="40" cy="94" rx="20" ry="6" fill="#1a2a10" opacity="0.18"/>
+  <!-- roots -->
+  <path d="M30 82l-12 14" stroke="#4a3320" stroke-width="5" stroke-linecap="round"/>
+  <path d="M50 82l12 14" stroke="#4a3320" stroke-width="5" stroke-linecap="round"/>
+  <path d="M40 84l0 12" stroke="#4a3320" stroke-width="4" stroke-linecap="round"/>
+  <!-- trunk -->
+  <path d="M34 82c-2-20 0-40 4-56c2 0 6 0 8 0c4 16 6 36 4 56z" fill="#5a4030"/>
+  <path d="M36 82c-1-18 1-36 3-52c1 0 4 0 5 0c3 14 5 34 3 52z" fill="#6b4d35"/>
+  <!-- gnarled branch left -->
+  <path d="M36 40c-14-6-22 2-26 10" stroke="#5a4030" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M14 52c-4-2-8 0-10 4" stroke="#5a4030" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- gnarled branch right -->
+  <path d="M44 34c12-8 22-2 24 8" stroke="#5a4030" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M66 40c6-2 8 2 10 6" stroke="#5a4030" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- small canopy -->
+  <ellipse cx="38" cy="24" rx="14" ry="10" fill="#3a5a22"/>
+  <ellipse cx="52" cy="28" rx="10" ry="8" fill="#4a6a2e"/>
+  <!-- hanging moss/vines -->
+  <path d="M16 52c0 10 2 18 0 28" stroke="#5a7a3a" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M12 56c-2 8 0 14-2 22" stroke="#4a6a2e" stroke-width="1.5" fill="none"/>
+  <path d="M66 42c2 8 0 16 2 24" stroke="#5a7a3a" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M70 46c2 6 0 12 2 20" stroke="#4a6a2e" stroke-width="1.5" fill="none"/>
+  <path d="M40 24c-2 8 0 14-2 20" stroke="#5a7a3a" stroke-width="1.5" fill="none"/>
+  <path d="M48 26c2 6 0 12 2 18" stroke="#5a7a3a" stroke-width="1.5" fill="none"/>
+</svg>

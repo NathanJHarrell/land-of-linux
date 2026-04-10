@@ -1,0 +1,76 @@
+{
+  "expeditions": [
+    {
+      "id": "forest_trail",
+      "name": "Forest Trail",
+      "description": "A gentle path through the sunny part of the forest. Perfect for a first adventure!",
+      "min_growth_stage": "tiny_pup",
+      "encounter_count": { "min": 3, "max": 3 },
+      "encounter_pool": [
+        "lost_squirrel_compass",
+        "rabbit_lookout",
+        "fox_pathfinder",
+        "hedgehog_planter"
+      ],
+      "directory_tree_config": {
+        "depth": { "min": 1, "max": 2 },
+        "breadth": { "min": 2, "max": 3 },
+        "include_hidden": false
+      },
+      "completion_rewards": {
+        "xp_multiplier": 1.25,
+        "bonus_loot_table": "forest_expedition_bonus"
+      }
+    },
+    {
+      "id": "deep_woods",
+      "name": "Deep Woods",
+      "description": "The trees grow thicker and the paths twist and turn. You will need all your skills in here!",
+      "min_growth_stage": "tiny_pup",
+      "encounter_count": { "min": 4, "max": 4 },
+      "encounter_pool": [
+        "fox_pathfinder",
+        "owl_deep_scout",
+        "rabbit_builder",
+        "raccoon_mover",
+        "owl_mirror",
+        "deer_explorer"
+      ],
+      "directory_tree_config": {
+        "depth": { "min": 2, "max": 3 },
+        "breadth": { "min": 2, "max": 4 },
+        "include_hidden": false
+      },
+      "completion_rewards": {
+        "xp_multiplier": 1.5,
+        "bonus_loot_table": "forest_expedition_bonus"
+      }
+    },
+    {
+      "id": "tanglewood_depths",
+      "name": "Tanglewood Depths",
+      "description": "The deepest, tangliest part of the forest. Old Tanglestack's mess is everywhere. Only brave pups should enter!",
+      "min_growth_stage": "young_pup",
+      "encounter_count": { "min": 5, "max": 5 },
+      "encounter_pool": [
+        "fox_pathfinder",
+        "owl_deep_scout",
+        "raccoon_mover",
+        "fox_cleanup",
+        "owl_mirror",
+        "rabbit_builder",
+        "hedgehog_planter",
+        "deer_explorer"
+      ],
+      "directory_tree_config": {
+        "depth": { "min": 3, "max": 4 },
+        "breadth": { "min": 2, "max": 4 },
+        "include_hidden": false
+      },
+      "completion_rewards": {
+        "xp_multiplier": 2.0,
+        "bonus_loot_table": "forest_boss"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="92" rx="20" ry="6" fill="#2e3040" opacity="0.18"/>
+  <!-- tail (striped) -->
+  <path d="M30 68c-8 4-14 10-10 16c4 4 10 0 12-6z" fill="#606068"/>
+  <path d="M26 76c-2 2-1 4 1 4" stroke="#3a3a40" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22 80c-2 2-1 4 1 4" stroke="#3a3a40" stroke-width="3" stroke-linecap="round"/>
+  <!-- body -->
+  <ellipse cx="50" cy="62" rx="18" ry="22" fill="#606068"/>
+  <!-- belly -->
+  <ellipse cx="50" cy="66" rx="12" ry="14" fill="#c0c0c8"/>
+  <!-- head -->
+  <circle cx="50" cy="34" r="16" fill="#606068"/>
+  <!-- ears -->
+  <circle cx="36" cy="22" r="5" fill="#505058"/>
+  <circle cx="64" cy="22" r="5" fill="#505058"/>
+  <circle cx="36" cy="22" r="3" fill="#c0c0c8"/>
+  <circle cx="64" cy="22" r="3" fill="#c0c0c8"/>
+  <!-- face -->
+  <ellipse cx="50" cy="38" rx="12" ry="8" fill="#c0c0c8"/>
+  <!-- mask (black raccoon mask) -->
+  <path d="M34 30c4 4 10 6 16 6c6 0 12-2 16-6c0 6-6 10-16 10c-10 0-16-4-16-10z" fill="#2a2a30"/>
+  <!-- eyes (in mask) -->
+  <circle cx="43" cy="33" r="3" fill="#fff9ea"/>
+  <circle cx="57" cy="33" r="3" fill="#fff9ea"/>
+  <circle cx="44" cy="34" r="1.5" fill="#24323d"/>
+  <circle cx="58" cy="34" r="1.5" fill="#24323d"/>
+  <!-- nose -->
+  <ellipse cx="50" cy="40" rx="2.5" ry="2" fill="#2a2a30"/>
+  <!-- cheeky grin -->
+  <path d="M44 44c4 3 10 3 14 0" stroke="#505058" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <!-- sack over shoulder -->
+  <circle cx="70" cy="54" r="8" fill="#8b6040"/>
+  <line x1="62" y1="48" x2="70" y2="54" stroke="#5a3a20" stroke-width="2" stroke-linecap="round"/>
+  <!-- feet -->
+  <path d="M42 82l-3 8" stroke="#404048" stroke-width="3" stroke-linecap="round"/>
+  <path d="M58 82l3 8" stroke="#404048" stroke-width="3" stroke-linecap="round"/>
+</svg>

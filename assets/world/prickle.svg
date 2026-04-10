@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="90" rx="22" ry="6" fill="#2e3040" opacity="0.18"/>
+  <!-- spines -->
+  <path d="M26 50l-4-8 6 4z" fill="#6a5030"/>
+  <path d="M30 42l-2-10 6 6z" fill="#7a6040"/>
+  <path d="M36 36l0-10 5 7z" fill="#6a5030"/>
+  <path d="M44 32l2-10 4 8z" fill="#7a6040"/>
+  <path d="M54 32l2-10 2 8z" fill="#6a5030"/>
+  <path d="M62 36l4-10-1 8z" fill="#7a6040"/>
+  <path d="M68 42l6-10-3 8z" fill="#6a5030"/>
+  <path d="M72 50l6-8-4 6z" fill="#7a6040"/>
+  <!-- body -->
+  <ellipse cx="50" cy="60" rx="24" ry="22" fill="#8a7050"/>
+  <!-- belly -->
+  <ellipse cx="50" cy="68" rx="16" ry="14" fill="#e8d8c0"/>
+  <!-- head -->
+  <ellipse cx="50" cy="50" rx="14" ry="12" fill="#e8d8c0"/>
+  <!-- eyes -->
+  <circle cx="44" cy="48" r="3" fill="#24323d"/>
+  <circle cx="56" cy="48" r="3" fill="#24323d"/>
+  <circle cx="43" cy="47" r="1.2" fill="#fff9ea"/>
+  <circle cx="55" cy="47" r="1.2" fill="#fff9ea"/>
+  <!-- nose -->
+  <ellipse cx="50" cy="54" rx="2.5" ry="2" fill="#4a3020"/>
+  <!-- smile -->
+  <path d="M46 58c3 2 6 2 8 0" stroke="#7a5a30" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <!-- little feet -->
+  <ellipse cx="40" cy="82" rx="5" ry="3" fill="#c8b8a0"/>
+  <ellipse cx="60" cy="82" rx="5" ry="3" fill="#c8b8a0"/>
+</svg>

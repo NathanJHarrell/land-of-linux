@@ -1,0 +1,61 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/expedition_select_panel.gd" id="1"]
+
+[node name="ExpeditionSelectPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Dimmer" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14, 0.11, 0.08, 0.65)
+
+[node name="Panel" type="PanelContainer" parent="Dimmer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 96.0
+offset_top = 48.0
+offset_right = -96.0
+offset_bottom = -48.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Dimmer/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Expeditions"
+
+[node name="SubtitleLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "Choose an expedition to embark on."
+autowrap_mode = 3
+
+[node name="Scroll" type="ScrollContainer" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Cards" type="VBoxContainer" parent="Dimmer/Panel/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="CloseButton" type="Button" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "Close"
+custom_minimum_size = Vector2(0, 48)

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="92" rx="18" ry="6" fill="#2e3040" opacity="0.18"/>
+  <!-- body -->
+  <ellipse cx="50" cy="62" rx="16" ry="20" fill="#e8e0d4"/>
+  <!-- belly -->
+  <ellipse cx="50" cy="66" rx="11" ry="13" fill="#fff5ee"/>
+  <!-- head -->
+  <ellipse cx="50" cy="36" rx="14" ry="12" fill="#e8e0d4"/>
+  <!-- long ears -->
+  <ellipse cx="40" cy="14" rx="5" ry="16" fill="#e8e0d4" transform="rotate(-10 40 14)"/>
+  <ellipse cx="60" cy="14" rx="5" ry="16" fill="#e8e0d4" transform="rotate(10 60 14)"/>
+  <!-- inner ear -->
+  <ellipse cx="40" cy="14" rx="3" ry="12" fill="#f0b8b0" transform="rotate(-10 40 14)"/>
+  <ellipse cx="60" cy="14" rx="3" ry="12" fill="#f0b8b0" transform="rotate(10 60 14)"/>
+  <!-- eyes -->
+  <circle cx="44" cy="34" r="3.5" fill="#24323d"/>
+  <circle cx="56" cy="34" r="3.5" fill="#24323d"/>
+  <circle cx="43" cy="33" r="1.3" fill="#fff9ea"/>
+  <circle cx="55" cy="33" r="1.3" fill="#fff9ea"/>
+  <!-- nose -->
+  <ellipse cx="50" cy="40" rx="2.5" ry="2" fill="#f0a0a0"/>
+  <!-- whiskers -->
+  <line x1="36" y1="39" x2="46" y2="40" stroke="#c0b0a0" stroke-width="0.8"/>
+  <line x1="36" y1="42" x2="46" y2="41" stroke="#c0b0a0" stroke-width="0.8"/>
+  <line x1="64" y1="39" x2="54" y2="40" stroke="#c0b0a0" stroke-width="0.8"/>
+  <line x1="64" y1="42" x2="54" y2="41" stroke="#c0b0a0" stroke-width="0.8"/>
+  <!-- clover on head -->
+  <circle cx="50" cy="24" r="3" fill="#5a9a40"/>
+  <circle cx="46" cy="21" r="3" fill="#5a9a40"/>
+  <circle cx="54" cy="21" r="3" fill="#5a9a40"/>
+  <line x1="50" y1="24" x2="50" y2="30" stroke="#3a7a20" stroke-width="1.5"/>
+  <!-- feet -->
+  <ellipse cx="42" cy="84" rx="5" ry="3" fill="#d8d0c4"/>
+  <ellipse cx="58" cy="84" rx="5" ry="3" fill="#d8d0c4"/>
+</svg>

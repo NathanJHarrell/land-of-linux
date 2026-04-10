@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/player_character.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/world/puppy.svg" id="2"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 24.0
+
+[node name="PlayerCharacter" type="CharacterBody2D"]
+script = ExtResource("1")
+collision_layer = 1
+collision_mask = 1
+
+[node name="AnimatedSprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2")
+scale = Vector2(0.625, 0.625)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position_smoothing_enabled = true
+position_smoothing_speed = 5.0
+limit_smoothed = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("1")
+position = Vector2(0, 8)

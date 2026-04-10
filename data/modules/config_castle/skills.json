@@ -1,0 +1,46 @@
+{
+  "skills": [
+    {
+      "id": "permissions",
+      "name": "Permissions",
+      "description": "Authority and access control",
+      "color": "#D14747",
+      "icon": "key",
+      "milestones": [
+        { "level": 1, "unlock_type": "command", "unlock_id": "chmod", "fantasy_name": "Key Ring" },
+        { "level": 5, "unlock_type": "command", "unlock_id": "chown", "fantasy_name": "Deed" },
+        { "level": 15, "unlock_type": "command", "unlock_id": "sudo", "fantasy_name": "Crown" },
+        { "level": 25, "unlock_type": "command", "unlock_id": "su", "fantasy_name": "Disguise" },
+        { "level": 25, "unlock_type": "cosmetic", "unlock_id": "castle_signet" },
+        { "level": 99, "unlock_type": "cape", "unlock_id": "permissions_cape" },
+        { "level": 499, "unlock_type": "cape", "unlock_id": "permissions_trimmed_cape" },
+        { "level": 999, "unlock_type": "cape", "unlock_id": "permissions_mythic_cape" }
+      ],
+      "xp_curve": {
+        "base_xp": 50,
+        "exponent": 1.5
+      }
+    },
+    {
+      "id": "plumbing",
+      "name": "Plumbing",
+      "description": "Chaining commands together",
+      "color": "#AEB5BC",
+      "icon": "pipe",
+      "milestones": [
+        { "level": 1, "unlock_type": "command", "unlock_id": "pipe", "fantasy_name": "Tunnel" },
+        { "level": 5, "unlock_type": "command", "unlock_id": "redirect", "fantasy_name": "Funnel" },
+        { "level": 15, "unlock_type": "command", "unlock_id": "append", "fantasy_name": "Dropper" },
+        { "level": 25, "unlock_type": "command", "unlock_id": "tee", "fantasy_name": "Splitter" },
+        { "level": 25, "unlock_type": "cosmetic", "unlock_id": "pipe_wrench_charm" },
+        { "level": 99, "unlock_type": "cape", "unlock_id": "plumbing_cape" },
+        { "level": 499, "unlock_type": "cape", "unlock_id": "plumbing_trimmed_cape" },
+        { "level": 999, "unlock_type": "cape", "unlock_id": "plumbing_mythic_cape" }
+      ],
+      "xp_curve": {
+        "base_xp": 50,
+        "exponent": 1.5
+      }
+    }
+  ]
+}

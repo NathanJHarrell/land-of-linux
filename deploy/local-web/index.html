@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Land of Linux</title>
+    <meta
+      name="description"
+      content="Browser portal for Land of Linux, the family co-play RPG that teaches Linux through quests, folders, and curious creatures."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Browser Co-Play RPG</p>
+          <h1>Land of Linux</h1>
+          <p class="hero-text">
+            A storybook RPG for children and parents. Explore the Home Folder Forest,
+            learn real Linux commands, and help file-creatures find where they belong.
+          </p>
+          <div class="hero-actions">
+            <button class="hero-button hero-button-primary" data-open-panel="play">Play Preview</button>
+            <button class="hero-button" data-open-panel="leaderboard">View Leaderboard</button>
+            <button class="hero-button" data-open-panel="parents">Parent Guide</button>
+          </div>
+        </div>
+        <aside class="hero-status card-panel">
+          <h2>Vertical Slice Status</h2>
+          <ul class="status-list">
+            <li>Home Folder Forest tutorial</li>
+            <li>Guide terminals and command icons</li>
+            <li>Old Tanglestack boss encounter</li>
+            <li>Web leaderboard endpoint</li>
+          </ul>
+          <p class="status-note">
+            The game runs as a Godot web export inside this app shell. The leaderboard is fetched directly from the web backend.
+          </p>
+        </aside>
+      </header>
+
+      <nav class="app-nav" aria-label="Site sections">
+        <button class="nav-chip is-active" data-panel="play">Play</button>
+        <button class="nav-chip" data-panel="leaderboard">Leaderboard</button>
+        <button class="nav-chip" data-panel="parents">Parents</button>
+        <button class="nav-chip" data-panel="roadmap">Roadmap</button>
+      </nav>
+
+      <main class="panel-stack">
+        <section class="app-panel is-active" id="panel-play" data-panel-id="play">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Game Build</p>
+              <h2>Play In Browser</h2>
+            </div>
+            <button class="utility-button" id="reload-game-button">Retry Game Load</button>
+          </div>
+          <div class="game-shell card-panel">
+            <div class="game-shell-header">
+              <p id="game-status">Checking for a web export...</p>
+              <span class="game-badge">Godot Web</span>
+            </div>
+            <div class="game-frame-wrap" id="game-frame-wrap" hidden>
+              <iframe
+                id="game-frame"
+                title="Land of Linux game"
+                loading="lazy"
+                allow="autoplay; fullscreen"
+              ></iframe>
+            </div>
+            <div class="game-placeholder" id="game-placeholder">
+              <h3>Web build not found yet</h3>
+              <p>
+                Export the Godot project to <code>web/game/index.html</code>, then reload this panel.
+              </p>
+              <ol>
+                <li>Open the project in Godot.</li>
+                <li>Create a <code>Web</code> export preset.</li>
+                <li>Set the export path to <code>web/game/index.html</code>.</li>
+                <li>Use a single-threaded export for simpler hosting.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section class="app-panel" id="panel-leaderboard" data-panel-id="leaderboard">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Connected Backend</p>
+              <h2>Leaderboard</h2>
+            </div>
+            <button class="utility-button" id="refresh-leaderboard-button">Refresh</button>
+          </div>
+          <div class="leaderboard-layout">
+            <aside class="leaderboard-sidebar card-panel">
+              <h3>Boards</h3>
+              <div class="leaderboard-board-list" id="leaderboard-board-list"></div>
+              <p class="leaderboard-footnote">
+                Leaderboards are opt-in from the game. This page only reads the published web board data.
+              </p>
+            </aside>
+            <section class="leaderboard-surface card-panel">
+              <div class="leaderboard-surface-header">
+                <div>
+                  <p class="section-kicker">Live Convex Feed</p>
+                  <h3 id="leaderboard-title">Total Level</h3>
+                </div>
+                <p id="leaderboard-status">Waiting for first fetch...</p>
+              </div>
+              <div class="leaderboard-table-wrap">
+                <table class="leaderboard-table">
+                  <thead>
+                    <tr>
+                      <th>Rank</th>
+                      <th>Puppy</th>
+                      <th>Stage</th>
+                      <th>Title</th>
+                      <th>Value</th>
+                    </tr>
+                  </thead>
+                  <tbody id="leaderboard-body"></tbody>
+                </table>
+                <div class="leaderboard-empty" id="leaderboard-empty" hidden>
+                  No leaderboard data available yet.
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="app-panel" id="panel-parents" data-panel-id="parents">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Parent Helper</p>
+              <h2>How Co-Play Works</h2>
+            </div>
+          </div>
+          <div class="info-grid">
+            <article class="card-panel info-card">
+              <h3>Child Layer</h3>
+              <p>
+                Icons, movement, creature events, and tactile choices stay front and center.
+                The child learns the shape of a command before needing to read it.
+              </p>
+            </article>
+            <article class="card-panel info-card">
+              <h3>Parent Layer</h3>
+              <p>
+                The parent can narrate, explain the real path, and type in the in-game terminal when needed.
+                Both layers map back to the same Linux truth.
+              </p>
+            </article>
+            <article class="card-panel info-card">
+              <h3>Starter Commands</h3>
+              <p>
+                <code>pwd</code>, <code>ls</code>, <code>cd</code>, and <code>mv</code> form the first learning arc.
+                Skills and command rarity sit on top of those real commands without changing their meaning.
+              </p>
+            </article>
+            <article class="card-panel info-card">
+              <h3>Safety</h3>
+              <p>
+                The game uses a simulated filesystem. Nothing touches the child’s real computer files.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="app-panel" id="panel-roadmap" data-panel-id="roadmap">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Delivery Plan</p>
+              <h2>Web Rollout</h2>
+            </div>
+          </div>
+          <div class="roadmap-grid">
+            <article class="card-panel roadmap-card">
+              <h3>1. Export</h3>
+              <p>Build the Godot web export into <code>web/game</code>.</p>
+            </article>
+            <article class="card-panel roadmap-card">
+              <h3>2. Preview</h3>
+              <p>Run <code>npm run preview:web</code> to serve the JS shell and the exported game together.</p>
+            </article>
+            <article class="card-panel roadmap-card">
+              <h3>3. Sync</h3>
+              <p>Keep <code>web/config.js</code> and Godot’s <code>OnlineService.api_url</code> pointed at the same Convex deployment.</p>
+            </article>
+            <article class="card-panel roadmap-card">
+              <h3>4. Deploy</h3>
+              <p>Ship the <code>web</code> folder to static hosting once the export is present.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

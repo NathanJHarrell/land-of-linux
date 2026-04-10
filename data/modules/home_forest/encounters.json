@@ -1,0 +1,294 @@
+{
+  "encounters": [
+    {
+      "id": "lost_squirrel_compass",
+      "type": "navigate_to",
+      "creature": "squirrel",
+      "creature_name": "Nutkin",
+      "description": "A little squirrel is spinning in circles! He forgot where he buried his acorns. Can you help him figure out where he is?",
+      "required_skill": "pathfinding",
+      "required_command": "pwd",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/home/pup",
+        "folders": ["Documents", "Downloads", "Pictures"],
+        "target_file": null,
+        "target_location": "/home/pup",
+        "randomize_folders": false,
+        "extra_folder_pool": ["Music", "Videos"]
+      },
+      "success": {
+        "xp": { "pathfinding": 10 },
+        "loot_table": "forest_common",
+        "dialogue": "encounter_squirrel_success"
+      },
+      "hints": [
+        "Nutkin needs to know where he is! Try using your Compass.",
+        "Use [cmd]pwd[/cmd] to check what folder you are in right now.",
+        "Type [cmd]pwd[/cmd] and press Enter. It will show you the path!"
+      ]
+    },
+    {
+      "id": "rabbit_lookout",
+      "type": "find_file",
+      "creature": "rabbit",
+      "creature_name": "Clover",
+      "description": "Clover the rabbit heard there are yummy carrots somewhere nearby, but she cannot see them! Help her look around.",
+      "required_skill": "scouting",
+      "required_command": "ls",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/home/pup",
+        "folders": ["Documents", "Downloads", "Pictures"],
+        "target_file": "carrots.txt",
+        "target_location": "Documents",
+        "randomize_folders": true,
+        "extra_folder_pool": ["Music", "Videos", "Projects"]
+      },
+      "success": {
+        "xp": { "scouting": 15 },
+        "loot_table": "forest_common",
+        "dialogue": "encounter_rabbit_success"
+      },
+      "hints": [
+        "Clover cannot see what is here. Try using your Binoculars!",
+        "Use [cmd]ls[/cmd] to look at what is inside this folder.",
+        "Type [cmd]ls[/cmd] to see everything here. Look for the carrots!"
+      ]
+    },
+    {
+      "id": "fox_pathfinder",
+      "type": "navigate_to",
+      "creature": "fox",
+      "creature_name": "Rusty",
+      "description": "Rusty the fox wants to visit the Documents den, but he keeps getting lost. Can you walk him there?",
+      "required_skill": "pathfinding",
+      "required_command": "cd",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/home/pup",
+        "folders": ["Documents", "Downloads", "Pictures", "Music"],
+        "target_file": null,
+        "target_location": "Documents",
+        "randomize_folders": true,
+        "extra_folder_pool": ["Videos", "Projects", "Games"]
+      },
+      "success": {
+        "xp": { "pathfinding": 15 },
+        "loot_table": "forest_common",
+        "dialogue": "encounter_fox_success"
+      },
+      "hints": [
+        "Rusty needs to get to the Documents folder. Try using your Door!",
+        "Use [cmd]cd[/cmd] followed by the folder name to walk there.",
+        "Type [cmd]cd Documents[/cmd] to open the door to Documents!"
+      ]
+    },
+    {
+      "id": "owl_deep_scout",
+      "type": "find_file",
+      "creature": "owl",
+      "creature_name": "Hootsworth",
+      "description": "Hootsworth the owl dropped his favorite book somewhere in the Documents folder. Help him look inside!",
+      "required_skill": "scouting",
+      "required_command": "ls",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/home/pup",
+        "folders": ["Documents", "Downloads", "Pictures"],
+        "target_file": "owl_book.txt",
+        "target_location": "Documents",
+        "randomize_folders": false,
+        "extra_folder_pool": ["Music", "Videos"]
+      },
+      "success": {
+        "xp": { "scouting": 15 },
+        "loot_table": "forest_common",
+        "dialogue": "encounter_owl_success"
+      },
+      "hints": [
+        "The book is inside a folder. First go there, then look around!",
+        "Use [cmd]ls Documents[/cmd] to peek inside the Documents folder.",
+        "Type [cmd]ls Documents[/cmd] to see what Hootsworth left there!"
+      ]
+    },
+    {
+      "id": "hedgehog_planter",
+      "type": "create_file",
+      "creature": "hedgehog",
+      "creature_name": "Prickle",
+      "description": "Prickle the hedgehog wants to plant a little note in the garden. Help him create a new file!",
+      "required_skill": "construction",
+      "required_command": "touch",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/home/pup",
+        "folders": ["Documents", "Downloads", "Pictures"],
+        "target_file": "hedgehog_note.txt",
+        "target_location": "Documents",
+        "randomize_folders": false,
+        "extra_folder_pool": ["Music"]
+      },
+      "success": {
+        "xp": { "construction": 15 },
+        "loot_table": "forest_common",
+        "dialogue": "encounter_hedgehog_success"
+      },
+      "hints": [
+        "Prickle needs a new file! Try planting a Seed.",
+        "Use [cmd]touch[/cmd] followed by a file name to create something new.",
+        "Type [cmd]touch hedgehog_note.txt[/cmd] to plant a tiny note!"
+      ]
+    },
+    {
+      "id": "rabbit_builder",
+      "type": "create_file",
+      "creature": "rabbit",
+      "creature_name": "Clover",
+      "description": "Clover the rabbit needs a cozy new burrow! Help her build a new folder to live in.",
+      "required_skill": "construction",
+      "required_command": "mkdir",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/home/pup",
+        "folders": ["Documents", "Downloads", "Pictures"],
+        "target_file": null,
+        "target_location": "Burrow",
+        "randomize_folders": false,
+        "extra_folder_pool": ["Music", "Videos"]
+      },
+      "success": {
+        "xp": { "construction": 20 },
+        "loot_table": "forest_common",
+        "dialogue": "encounter_rabbit_build_success"
+      },
+      "hints": [
+        "Clover needs a whole new folder. Try your Blueprint!",
+        "Use [cmd]mkdir[/cmd] followed by a name to build a new folder.",
+        "Type [cmd]mkdir Burrow[/cmd] to build Clover a cozy new home!"
+      ]
+    },
+    {
+      "id": "owl_mirror",
+      "type": "create_file",
+      "creature": "owl",
+      "creature_name": "Hootsworth",
+      "description": "Hootsworth wants a backup copy of his favorite story. Can you use the Mirror to copy it?",
+      "required_skill": "construction",
+      "required_command": "cp",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/home/pup",
+        "folders": ["Documents", "Downloads", "Pictures"],
+        "target_file": "owl_story.txt",
+        "target_location": "Documents",
+        "randomize_folders": false,
+        "extra_folder_pool": ["Music"]
+      },
+      "success": {
+        "xp": { "construction": 20 },
+        "loot_table": "forest_common",
+        "dialogue": "encounter_owl_copy_success"
+      },
+      "hints": [
+        "Hootsworth needs a copy of his story. Try the Mirror!",
+        "Use [cmd]cp[/cmd] to make a copy. You need the original name and the new name.",
+        "Type [cmd]cp owl_story.txt owl_story_backup.txt[/cmd] to make a copy!"
+      ]
+    },
+    {
+      "id": "raccoon_mover",
+      "type": "move_file",
+      "creature": "raccoon",
+      "creature_name": "Bandit",
+      "description": "Bandit the raccoon accidentally left his snack list in the wrong folder. Help him move it to the right spot!",
+      "required_skill": "crafting",
+      "required_command": "mv",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/home/pup",
+        "folders": ["Documents", "Downloads", "Pictures"],
+        "target_file": "snack_list.txt",
+        "target_location": "Downloads",
+        "randomize_folders": true,
+        "extra_folder_pool": ["Music", "Videos"]
+      },
+      "success": {
+        "xp": { "crafting": 15 },
+        "loot_table": "forest_common",
+        "dialogue": "encounter_raccoon_success"
+      },
+      "hints": [
+        "Bandit's snack list is in the wrong spot. Try using the Crate to move it!",
+        "Use [cmd]mv[/cmd] followed by the file name and where it should go.",
+        "Type [cmd]mv snack_list.txt Documents/[/cmd] to move it to Documents!"
+      ]
+    },
+    {
+      "id": "fox_cleanup",
+      "type": "find_file",
+      "creature": "fox",
+      "creature_name": "Rusty",
+      "description": "Rusty made a mess of old scratch notes. Help tidy up by erasing the ones he does not need anymore!",
+      "required_skill": "crafting",
+      "required_command": "rm",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/home/pup",
+        "folders": ["Documents", "Downloads"],
+        "target_file": "old_scratch.txt",
+        "target_location": "Downloads",
+        "randomize_folders": false,
+        "extra_folder_pool": ["Pictures"]
+      },
+      "success": {
+        "xp": { "crafting": 15 },
+        "loot_table": "forest_common",
+        "dialogue": "encounter_fox_cleanup_success"
+      },
+      "hints": [
+        "Rusty wants to clean up! Try using the Eraser on the old file.",
+        "Use [cmd]rm[/cmd] followed by the file name to erase it.",
+        "Type [cmd]rm old_scratch.txt[/cmd] to tidy things up!"
+      ]
+    },
+    {
+      "id": "deer_explorer",
+      "type": "navigate_to",
+      "creature": "deer",
+      "creature_name": "Fern",
+      "description": "Fern the deer heard about a secret clearing deep in the Pictures folder. Can you find the way there and back?",
+      "required_skill": "pathfinding",
+      "required_command": "cd",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/home/pup",
+        "folders": ["Documents", "Downloads", "Pictures"],
+        "target_file": "secret_clearing.txt",
+        "target_location": "Pictures",
+        "randomize_folders": true,
+        "extra_folder_pool": ["Music", "Videos", "Projects"]
+      },
+      "success": {
+        "xp": { "pathfinding": 20 },
+        "loot_table": "forest_common",
+        "dialogue": "encounter_deer_success"
+      },
+      "hints": [
+        "Fern wants to visit Pictures. Use your Door to get there!",
+        "Use [cmd]cd Pictures[/cmd] to walk into the Pictures folder.",
+        "Type [cmd]cd Pictures[/cmd] and then [cmd]ls[/cmd] to look for the secret clearing!"
+      ]
+    }
+  ]
+}

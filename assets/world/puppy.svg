@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Shadow -->
+  <ellipse cx="64" cy="120" rx="28" ry="8" fill="#000" opacity="0.12"/>
+  <!-- Tail (fluffy, bushy wolf tail) -->
+  <path d="M84 94 Q100 80 96 64 Q94 58 88 56" stroke="#8a9aaa" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M88 56 Q86 58 88 60" stroke="#c8d0d8" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Body -->
+  <ellipse cx="64" cy="84" rx="24" ry="26" fill="#8a9aaa"/>
+  <!-- Belly -->
+  <ellipse cx="64" cy="92" rx="16" ry="16" fill="#d0dae0"/>
+  <!-- Head -->
+  <circle cx="64" cy="46" r="24" fill="#8a9aaa"/>
+  <!-- Left pointed ear -->
+  <path d="M44 36 L32 8 L56 30 Z" fill="#8a9aaa"/>
+  <path d="M46 34 L36 14 L54 31 Z" fill="#c8a8a8"/>
+  <!-- Right pointed ear -->
+  <path d="M84 36 L96 8 L72 30 Z" fill="#8a9aaa"/>
+  <path d="M82 34 L92 14 L74 31 Z" fill="#c8a8a8"/>
+  <!-- Face mask (wolf facial markings - lighter around eyes/muzzle) -->
+  <ellipse cx="64" cy="52" rx="18" ry="14" fill="#c0ccd4"/>
+  <!-- Darker forehead marking -->
+  <path d="M52 36 Q64 42 76 36 Q64 30 52 36 Z" fill="#6a7a8a"/>
+  <!-- Eyes (amber/yellow wolf eyes) -->
+  <ellipse cx="54" cy="42" rx="4.5" ry="5" fill="#d4a820"/>
+  <ellipse cx="74" cy="42" rx="4.5" ry="5" fill="#d4a820"/>
+  <!-- Pupils (vertical slit-ish) -->
+  <ellipse cx="54" cy="42" rx="2.5" ry="4" fill="#2a2210"/>
+  <ellipse cx="74" cy="42" rx="2.5" ry="4" fill="#2a2210"/>
+  <!-- Eye highlights -->
+  <circle cx="56" cy="40" r="1.8" fill="#fff"/>
+  <circle cx="76" cy="40" r="1.8" fill="#fff"/>
+  <!-- Snout (longer, more wolf-like) -->
+  <ellipse cx="64" cy="56" rx="12" ry="8" fill="#c0ccd4"/>
+  <!-- Nose -->
+  <ellipse cx="64" cy="52" rx="4.5" ry="3" fill="#2a2a2a"/>
+  <ellipse cx="63" cy="51.5" rx="2" ry="1" fill="#4a4a4a" opacity="0.4"/>
+  <!-- Mouth -->
+  <path d="M58 56 Q64 62 70 56" stroke="#6a6a70" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <!-- Tongue (panting puppy) -->
+  <ellipse cx="64" cy="62" rx="4" ry="5" fill="#f28a8a"/>
+  <ellipse cx="64" cy="61" rx="4" ry="3" fill="#f8a0a0"/>
+  <!-- Cheek fur tufts -->
+  <path d="M40 52 Q36 56 38 60" stroke="#a0b0bc" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M88 52 Q92 56 90 60" stroke="#a0b0bc" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Front legs -->
+  <path d="M48 98 Q46 108 50 114" stroke="#8a9aaa" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M80 98 Q82 108 78 114" stroke="#8a9aaa" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Paws -->
+  <ellipse cx="50" cy="114" rx="8" ry="5" fill="#6a7a86"/>
+  <ellipse cx="78" cy="114" rx="8" ry="5" fill="#6a7a86"/>
+  <!-- Paw toes -->
+  <circle cx="46" cy="113" r="2" fill="#7a8a96"/>
+  <circle cx="50" cy="112" r="2" fill="#7a8a96"/>
+  <circle cx="54" cy="113" r="2" fill="#7a8a96"/>
+  <circle cx="74" cy="113" r="2" fill="#7a8a96"/>
+  <circle cx="78" cy="112" r="2" fill="#7a8a96"/>
+  <circle cx="82" cy="113" r="2" fill="#7a8a96"/>
+</svg>

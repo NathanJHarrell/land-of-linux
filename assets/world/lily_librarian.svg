@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="92" rx="18" ry="6" fill="#2e3040" opacity="0.18"/>
+  <!-- body (small mouse librarian) -->
+  <ellipse cx="50" cy="62" rx="14" ry="20" fill="#b0a090"/>
+  <!-- belly -->
+  <ellipse cx="50" cy="66" rx="9" ry="12" fill="#e8ddd0"/>
+  <!-- head -->
+  <circle cx="50" cy="36" r="12" fill="#b0a090"/>
+  <!-- large round ears -->
+  <circle cx="36" cy="26" r="8" fill="#b0a090"/>
+  <circle cx="64" cy="26" r="8" fill="#b0a090"/>
+  <circle cx="36" cy="26" r="5" fill="#e8b8b0"/>
+  <circle cx="64" cy="26" r="5" fill="#e8b8b0"/>
+  <!-- face -->
+  <ellipse cx="50" cy="38" rx="8" ry="6" fill="#e8ddd0"/>
+  <!-- eyes -->
+  <circle cx="45" cy="34" r="2.5" fill="#24323d"/>
+  <circle cx="55" cy="34" r="2.5" fill="#24323d"/>
+  <circle cx="44" cy="33" r="1" fill="#fff9ea"/>
+  <circle cx="54" cy="33" r="1" fill="#fff9ea"/>
+  <!-- nose -->
+  <ellipse cx="50" cy="39" rx="2" ry="1.5" fill="#e08888"/>
+  <!-- whiskers -->
+  <line x1="36" y1="38" x2="46" y2="39" stroke="#c0b0a0" stroke-width="0.7"/>
+  <line x1="36" y1="41" x2="46" y2="40" stroke="#c0b0a0" stroke-width="0.7"/>
+  <line x1="64" y1="38" x2="54" y2="39" stroke="#c0b0a0" stroke-width="0.7"/>
+  <line x1="64" y1="41" x2="54" y2="40" stroke="#c0b0a0" stroke-width="0.7"/>
+  <!-- reading glasses -->
+  <circle cx="45" cy="34" r="3.5" stroke="#d9c177" stroke-width="1" fill="none"/>
+  <circle cx="55" cy="34" r="3.5" stroke="#d9c177" stroke-width="1" fill="none"/>
+  <line x1="48.5" y1="34" x2="51.5" y2="34" stroke="#d9c177" stroke-width="1"/>
+  <!-- stack of books -->
+  <rect x="24" y="64" width="12" height="4" rx="1" fill="#4a7acc"/>
+  <rect x="24" y="60" width="12" height="4" rx="1" fill="#cc4a4a"/>
+  <rect x="24" y="56" width="12" height="4" rx="1" fill="#4aaa4a"/>
+  <!-- lily flower on head -->
+  <circle cx="54" cy="24" r="3" fill="#f0b0d0"/>
+  <circle cx="50" cy="22" r="3" fill="#f8c0d8"/>
+  <circle cx="52" cy="23" r="1.5" fill="#f0d040"/>
+  <!-- tail -->
+  <path d="M58 78c4 6 8 8 10 6" stroke="#b0a090" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- feet -->
+  <ellipse cx="43" cy="82" rx="4" ry="2.5" fill="#c0b0a0"/>
+  <ellipse cx="57" cy="82" rx="4" ry="2.5" fill="#c0b0a0"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Shadow -->
+  <ellipse cx="64" cy="120" rx="36" ry="8" fill="#000" opacity="0.1"/>
+  <!-- Cracked stone base -->
+  <rect x="24" y="104" width="80" height="18" rx="3" fill="#8a8a80"/>
+  <rect x="28" y="106" width="72" height="14" rx="2" fill="#9a9a90"/>
+  <!-- Crack lines in base -->
+  <path d="M40 106 L44 114 L42 120" fill="none" stroke="#6a6a60" stroke-width="1"/>
+  <path d="M76 106 L72 112 L78 120" fill="none" stroke="#6a6a60" stroke-width="1"/>
+  <!-- Left pillar (weathered, slightly tilted) -->
+  <rect x="20" y="24" width="18" height="84" rx="3" fill="#9a9890" transform="rotate(-2 29 66)"/>
+  <rect x="22" y="26" width="14" height="80" rx="2" fill="#aaa8a0" transform="rotate(-2 29 66)"/>
+  <!-- Left pillar cracks -->
+  <path d="M26 40 L30 48 L28 56" fill="none" stroke="#7a7870" stroke-width="1" transform="rotate(-2 29 66)"/>
+  <!-- Right pillar (crumbling) -->
+  <rect x="90" y="28" width="18" height="80" rx="3" fill="#9a9890" transform="rotate(1 99 68)"/>
+  <rect x="92" y="30" width="14" height="76" rx="2" fill="#aaa8a0" transform="rotate(1 99 68)"/>
+  <!-- Missing chunk from right pillar -->
+  <rect x="100" y="44" width="10" height="8" rx="1" fill="#c4956a"/>
+  <!-- Arch (cracked, partial) -->
+  <path d="M20 28 Q34 6 64 2 Q94 6 108 28" fill="#9a9890" stroke="#8a8880" stroke-width="2"/>
+  <path d="M26 30 Q38 12 64 8 Q90 12 102 30" fill="#aaa8a0"/>
+  <!-- Arch crack -->
+  <path d="M56 6 L58 14 L54 20" fill="none" stroke="#7a7870" stroke-width="1.5"/>
+  <!-- Fallen stone pieces -->
+  <rect x="104" y="98" width="10" height="8" rx="2" fill="#9a9890" transform="rotate(15 109 102)"/>
+  <rect x="10" y="102" width="8" height="6" rx="2" fill="#9a9890" transform="rotate(-10 14 105)"/>
+  <!-- Portal interior (dim, misty, uncertain) -->
+  <ellipse cx="64" cy="66" rx="28" ry="36" fill="#7a7a80" opacity="0.5"/>
+  <ellipse cx="64" cy="66" rx="20" ry="28" fill="#9090a0" opacity="0.3"/>
+  <ellipse cx="64" cy="66" rx="12" ry="18" fill="#b0b0c0" opacity="0.2"/>
+  <!-- Mist/fog wisps -->
+  <path d="M44 58 Q54 50 64 56 Q74 62 84 54" fill="none" stroke="#c0c0d0" stroke-width="2" opacity="0.3"/>
+  <path d="M48 76 Q58 70 68 74 Q78 78 86 72" fill="none" stroke="#c0c0d0" stroke-width="1.5" opacity="0.25"/>
+  <!-- Cobwebs -->
+  <path d="M22 28 Q28 36 24 44" fill="none" stroke="#d0d0c8" stroke-width="0.8" opacity="0.5"/>
+  <path d="M22 28 Q30 32 36 30" fill="none" stroke="#d0d0c8" stroke-width="0.8" opacity="0.5"/>
+  <path d="M22 28 Q26 34 32 36" fill="none" stroke="#d0d0c8" stroke-width="0.6" opacity="0.4"/>
+  <!-- "LOCKED" chain across portal -->
+  <line x1="30" y1="70" x2="98" y2="70" stroke="#8a7040" stroke-width="4" stroke-linecap="round"/>
+  <!-- Chain links -->
+  <circle cx="42" cy="70" r="4" fill="none" stroke="#a08848" stroke-width="2"/>
+  <circle cx="54" cy="70" r="4" fill="none" stroke="#a08848" stroke-width="2"/>
+  <circle cx="66" cy="70" r="4" fill="none" stroke="#a08848" stroke-width="2"/>
+  <circle cx="78" cy="70" r="4" fill="none" stroke="#a08848" stroke-width="2"/>
+  <!-- Padlock -->
+  <rect x="58" y="76" width="12" height="10" rx="2" fill="#908040"/>
+  <rect x="60" y="78" width="8" height="6" rx="1" fill="#a89848"/>
+  <path d="M61 76 Q61 70 64 68 Q67 70 67 76" fill="none" stroke="#908040" stroke-width="2.5"/>
+  <!-- Keyhole -->
+  <circle cx="64" cy="80" r="1.5" fill="#4a4020"/>
+  <rect x="63" y="80" width="2" height="3" fill="#4a4020"/>
+  <!-- Hourglass / temporary symbol on arch keystone -->
+  <path d="M60 10 L68 10 L64 18 L60 10" fill="#c0b8a0"/>
+  <path d="M60 24 L68 24 L64 18 L60 24" fill="#c0b8a0"/>
+</svg>

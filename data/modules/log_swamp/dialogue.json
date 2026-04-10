@@ -1,0 +1,451 @@
+{
+  "swamp_sage_default": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Croak croak! Welcome to The Log Swamp, little pup. I am the Swamp Sage, keeper of all the logs in this misty land."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "Every creature here keeps records of what happens. Learning to read and search these logs is the key to understanding the swamp."
+    }
+  ],
+
+  "quest_swamp_intro_01_start": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "The most important skill in the swamp is reading. Everything here is written in log files!"
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "Take this Scroll Reader. It unrolls a whole file so you can read every word."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "Try using [cmd]cat[/cmd] on a log file. It stands for 'concatenate,' but you can think of it as 'read the whole scroll!'"
+    }
+  ],
+  "quest_swamp_intro_01_complete": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Wonderful! You read the whole log from start to finish. Now you know what the scroll says."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "The Scroll Reader is yours. Use it whenever you need to see what is inside a file."
+    }
+  ],
+
+  "quest_swamp_intro_02_start": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Some log files are very, very long. Reading the whole thing takes forever!"
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "Peek Top lets you see just the first few lines. Try [cmd]head[/cmd] to peek at the beginning of a file!"
+    }
+  ],
+  "quest_swamp_intro_02_complete": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Quick and easy! You only needed the top lines, and now you have them."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "Peek Top is great when you just need the headlines."
+    }
+  ],
+
+  "quest_swamp_intro_03_start": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "If Peek Top shows the beginning, what about the end? That is just as important!"
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "Use [cmd]tail[/cmd] to peek at the bottom of a file. The newest entries are usually at the end!"
+    }
+  ],
+  "quest_swamp_intro_03_complete": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Now you can check the latest news without scrolling through everything. Very handy!"
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "Between head and tail, you can peek at both ends of any log."
+    }
+  ],
+
+  "quest_swamp_intro_04_start": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Some files are so long that even peeking at the top or bottom is not enough."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "The Slow Reader lets you go through a file one page at a time. Try [cmd]less[/cmd] to browse at your own pace!"
+    }
+  ],
+  "quest_swamp_intro_04_complete": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "You paged through the whole thing! The Slow Reader is perfect for long stories and histories."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "No rush. Take your time and read carefully."
+    }
+  ],
+
+  "quest_swamp_intro_05_start": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Ember needs to know how many mushrooms are in the inventory. But counting by paw takes too long!"
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "The Counter does it instantly. Try [cmd]wc[/cmd] to count the lines, words, and characters in a file!"
+    }
+  ],
+  "quest_swamp_intro_05_complete": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Twelve mushrooms! You counted them in the blink of an eye. Ember is impressed."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "The Counter is useful whenever you need to know how much is in a file."
+    }
+  ],
+
+  "quest_swamp_intro_06_start": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Now it is time to learn a new kind of skill: Investigation! Sometimes you need to find something specific inside a file."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "The Magnifier searches for any word you tell it. Try [cmd]grep[/cmd] followed by the word and the file name!"
+    }
+  ],
+  "quest_swamp_intro_06_complete": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "You found the hidden message! The Magnifier is a powerful tool for any detective."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "Use it whenever you need to find a needle in a haystack of text."
+    }
+  ],
+
+  "quest_swamp_intro_07_start": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "The swamp census is a mess! Names are all jumbled up. We need them in order."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "The Organizer sorts everything alphabetically. Try [cmd]sort[/cmd] on the residents list!"
+    }
+  ],
+  "quest_swamp_intro_07_complete": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Beautiful! Now the list is in perfect alphabetical order. Ribbert can read the census easily."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "Sorting data makes it much easier to understand."
+    }
+  ],
+
+  "quest_swamp_intro_08_start": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Flicker noticed that something changed between two patrol logs. But what exactly?"
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "The Comparer shows every difference between two files. Try [cmd]diff[/cmd] with both file names!"
+    }
+  ],
+  "quest_swamp_intro_08_complete": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "You spotted the differences! The weather changed, a new creature appeared, and there was a strange glow. Interesting..."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "The Comparer is perfect when you need to see what changed between two versions of something."
+    }
+  ],
+
+  "quest_swamp_intro_09_start": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "The supply list is full of repeated entries. Someone copied things too many times!"
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "The Deduplicator removes lines that repeat. Try [cmd]uniq[/cmd] on the supply list to clean it up!"
+    }
+  ],
+  "quest_swamp_intro_09_complete": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Much cleaner! No more duplicates cluttering up the list. Slinky is very pleased."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "Remember, the Deduplicator works best when the file is sorted first, so matching lines are next to each other."
+    }
+  ],
+
+  "quest_swamp_intro_10_start": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Something strange has been happening at the Deep Bog. Lights, fog, mysterious sightings!"
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "I need you to use everything you have learned. Read the logs. Search for clues. Sort the evidence. Compare the reports!"
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "The truth is hidden in the data. I believe in you, brave pup!"
+    }
+  ],
+  "quest_swamp_intro_10_complete": [
+    {
+      "speaker": "Swamp Sage",
+      "text": "Croak croak CROAK! You solved the Deep Bog mystery! The lights come from the Ancient Swamp Guardian!"
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "Your reading and investigation skills are truly impressive. Take these rare tools as a reward."
+    },
+    {
+      "speaker": "Swamp Sage",
+      "text": "The swamp is safer thanks to you. But there are deeper mysteries ahead for those who keep learning."
+    }
+  ],
+
+  "lily_default": [
+    {
+      "speaker": "Lily the Librarian",
+      "text": "Hello there, pup! I am Lily, the swamp librarian. I keep track of all the jobs that need doing around here."
+    },
+    {
+      "speaker": "Lily the Librarian",
+      "text": "Check my board for missions. Finish them and you will earn some lovely swamp treasures!"
+    }
+  ],
+  "lily_mission_scroll_run": [
+    {
+      "speaker": "Lily the Librarian",
+      "text": "Several creatures need their log files read today. Grab your Scroll Reader and help them out!"
+    }
+  ],
+  "lily_mission_peek_patrol": [
+    {
+      "speaker": "Lily the Librarian",
+      "text": "Quick peeks needed! Some creatures only need the top or bottom of their logs checked. Fast work for a sharp pup!"
+    }
+  ],
+  "lily_mission_clue_hunt": [
+    {
+      "speaker": "Lily the Librarian",
+      "text": "There are hidden clues scattered across the swamp logs. Put on your detective cap and search them out!"
+    }
+  ],
+  "lily_mission_sort_duty": [
+    {
+      "speaker": "Lily the Librarian",
+      "text": "The records are getting messy again. Help sort a few lists and the swamp will run much smoother!"
+    }
+  ],
+  "lily_mission_tally_up": [
+    {
+      "speaker": "Lily the Librarian",
+      "text": "We need a headcount on a few things. Read the files and count them up. Math and reading go together!"
+    }
+  ],
+  "lily_mission_advanced_analysis": [
+    {
+      "speaker": "Lily the Librarian",
+      "text": "This one is for experienced investigators. Compare logs and clean up duplicates. Think you can handle it?"
+    }
+  ],
+
+  "encounter_frog_success": [
+    {
+      "speaker": "Ribbert",
+      "text": "You read my log! Now I know which way to go. Thank you, pup! Ribbit ribbit!"
+    }
+  ],
+  "encounter_frog_fail": [
+    {
+      "speaker": "Ribbert",
+      "text": "Hmm, that was not quite right. Try reading the file again! The directions are in there."
+    }
+  ],
+  "encounter_frog_sort_success": [
+    {
+      "speaker": "Ribbert",
+      "text": "The list is in perfect order! Now the census makes sense. You are a great organizer!"
+    }
+  ],
+  "encounter_turtle_success": [
+    {
+      "speaker": "Sheldon",
+      "text": "Ah, the morning headlines! That is all I needed. You are a fast reader, little pup."
+    }
+  ],
+  "encounter_turtle_fail": [
+    {
+      "speaker": "Sheldon",
+      "text": "I only need the first few lines. Try peeking at just the top of the file!"
+    }
+  ],
+  "encounter_turtle_long_success": [
+    {
+      "speaker": "Sheldon",
+      "text": "You read the whole history, page by page! That takes real patience. Well done."
+    }
+  ],
+  "encounter_snake_success": [
+    {
+      "speaker": "Slinky",
+      "text": "Ssss-perfect! The latest entry is just what I needed. You really know your tail from your head!"
+    }
+  ],
+  "encounter_snake_fail": [
+    {
+      "speaker": "Slinky",
+      "text": "Sss, not quite. I only need the very end of the file. Try peeking at the bottom!"
+    }
+  ],
+  "encounter_snake_dedup_success": [
+    {
+      "speaker": "Slinky",
+      "text": "Sss-so clean! No more repeats. The supply list is much easier to read now. Thank you!"
+    }
+  ],
+  "encounter_salamander_success": [
+    {
+      "speaker": "Ember",
+      "text": "You counted them all in a flash! That is exactly the number I needed. You are amazing!"
+    }
+  ],
+  "encounter_salamander_fail": [
+    {
+      "speaker": "Ember",
+      "text": "Hmm, I need the count. Try using the Counter on the right file!"
+    }
+  ],
+  "encounter_salamander_investigate_success": [
+    {
+      "speaker": "Ember",
+      "text": "You found the clues! The glow, the fog, the guardian legend... it all connects! Great detective work!"
+    }
+  ],
+  "encounter_heron_success": [
+    {
+      "speaker": "Grayson",
+      "text": "The hidden message! You found it! The golden lily blooms at midnight. What a discovery!"
+    }
+  ],
+  "encounter_heron_fail": [
+    {
+      "speaker": "Grayson",
+      "text": "Not quite the right clue. Try searching for a specific word in the records!"
+    }
+  ],
+  "encounter_dragonfly_success": [
+    {
+      "speaker": "Flicker",
+      "text": "I see it now! The weather changed, there was an extra creature, and a strange glow! Something is going on at the Deep Bog!"
+    }
+  ],
+  "encounter_dragonfly_fail": [
+    {
+      "speaker": "Flicker",
+      "text": "The differences are hiding from you. Try comparing the two files side by side!"
+    }
+  ],
+
+  "frog_greeting_01": [
+    {
+      "speaker": "Ribbert",
+      "text": "Ribbit! Welcome to the swamp! I keep a log of everything that happens around the pond."
+    }
+  ],
+  "frog_greeting_02": [
+    {
+      "speaker": "Ribbert",
+      "text": "Croak! Did you know frogs are the best record-keepers in the whole swamp?"
+    }
+  ],
+  "turtle_greeting_01": [
+    {
+      "speaker": "Sheldon",
+      "text": "Hello there, young pup. I was just reading through today's news. Would you like to help?"
+    }
+  ],
+  "turtle_greeting_02": [
+    {
+      "speaker": "Sheldon",
+      "text": "Take your time. There is no rush in the swamp. Every log file deserves a careful read."
+    }
+  ],
+  "salamander_greeting_01": [
+    {
+      "speaker": "Ember",
+      "text": "Hello! I am counting things today. I love counting things. Do you like counting things?"
+    }
+  ],
+  "salamander_greeting_02": [
+    {
+      "speaker": "Ember",
+      "text": "Did you know there are exactly 12 types of mushrooms in the grotto? I counted them myself!"
+    }
+  ],
+  "heron_greeting_01": [
+    {
+      "speaker": "Grayson",
+      "text": "Ah, a visitor. I have been investigating something in the records. Care to lend your eyes?"
+    }
+  ],
+  "heron_greeting_02": [
+    {
+      "speaker": "Grayson",
+      "text": "A good investigator always reads carefully and searches thoroughly. Remember that."
+    }
+  ],
+  "dragonfly_greeting_01": [
+    {
+      "speaker": "Flicker",
+      "text": "Bzzzz! Hi there! I just compared two files and found something interesting!"
+    }
+  ],
+  "dragonfly_greeting_02": [
+    {
+      "speaker": "Flicker",
+      "text": "I can spot a difference from a mile away! That is what dragonfly eyes are for!"
+    }
+  ],
+  "snake_greeting_01": [
+    {
+      "speaker": "Slinky",
+      "text": "Sss-hello! I always read files from the bottom up. Old habit."
+    }
+  ],
+  "snake_greeting_02": [
+    {
+      "speaker": "Slinky",
+      "text": "Sss-some files have too many repeats. I like things clean and tidy."
+    }
+  ]
+}

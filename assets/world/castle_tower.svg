@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 120">
+  <!-- shadow -->
+  <ellipse cx="40" cy="114" rx="22" ry="6" fill="#2e3040" opacity="0.18"/>
+  <!-- tower base -->
+  <rect x="18" y="40" width="44" height="72" rx="2" fill="#7a7a88"/>
+  <rect x="22" y="40" width="36" height="72" fill="#8a8a98"/>
+  <!-- stone lines -->
+  <path d="M22 55h36" stroke="#6a6a78" stroke-width="1" opacity="0.5"/>
+  <path d="M22 70h36" stroke="#6a6a78" stroke-width="1" opacity="0.5"/>
+  <path d="M22 85h36" stroke="#6a6a78" stroke-width="1" opacity="0.5"/>
+  <path d="M22 100h36" stroke="#6a6a78" stroke-width="1" opacity="0.5"/>
+  <path d="M40 40v72" stroke="#6a6a78" stroke-width="1" opacity="0.3"/>
+  <!-- battlements -->
+  <rect x="14" y="34" width="52" height="8" fill="#7a7a88"/>
+  <rect x="14" y="28" width="10" height="14" fill="#7a7a88"/>
+  <rect x="32" y="28" width="10" height="14" fill="#7a7a88"/>
+  <rect x="50" y="28" width="10" height="14" fill="#7a7a88"/>
+  <!-- window -->
+  <rect x="34" y="58" width="12" height="16" rx="6" fill="#2e3040"/>
+  <path d="M40 58v16" stroke="#4a4a5a" stroke-width="1.5"/>
+  <path d="M34 66h12" stroke="#4a4a5a" stroke-width="1.5"/>
+  <!-- door -->
+  <rect x="32" y="94" width="16" height="18" rx="8" fill="#4a3a2a"/>
+  <!-- flag pole -->
+  <path d="M56 28v-20" stroke="#5a4030" stroke-width="2" stroke-linecap="round"/>
+  <!-- flag -->
+  <path d="M56 8l16 6-16 6z" fill="#cc3030"/>
+</svg>

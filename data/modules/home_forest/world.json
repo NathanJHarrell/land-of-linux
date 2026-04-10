@@ -1,0 +1,103 @@
+{
+  "zone": {
+    "id": "home_forest",
+    "fantasy_name": "Home Folder Forest",
+    "real_path": "/home/pup",
+    "reveal_at_skill_level": 10,
+    "background": "backgrounds/home_forest",
+    "music": "music/forest_theme"
+  },
+  "hotspots": [
+    {
+      "id": "forest_clearing",
+      "name": "Forest Clearing",
+      "description": "A sunny opening in the trees where wildflowers grow between the folder-paths.",
+      "position": { "x": 400, "y": 300 },
+      "encounter_pool": ["lost_squirrel_compass", "rabbit_lookout", "fox_pathfinder"],
+      "refresh_minutes": 15
+    },
+    {
+      "id": "old_oak",
+      "name": "Old Oak",
+      "description": "A huge ancient oak tree with branches shaped like folder tabs. Hootsworth likes to nap here.",
+      "position": { "x": 250, "y": 180 },
+      "encounter_pool": ["owl_deep_scout", "owl_mirror", "hedgehog_planter"],
+      "refresh_minutes": 15
+    },
+    {
+      "id": "mushroom_ring",
+      "name": "Mushroom Ring",
+      "description": "A circle of spotted mushrooms that glow softly. Creatures gather here to trade stories.",
+      "position": { "x": 550, "y": 400 },
+      "encounter_pool": ["raccoon_mover", "hedgehog_planter", "fox_cleanup"],
+      "refresh_minutes": 20
+    },
+    {
+      "id": "berry_patch",
+      "name": "Berry Patch",
+      "description": "Bushes full of bright berries line a winding path. Rabbits and squirrels love this spot.",
+      "position": { "x": 150, "y": 420 },
+      "encounter_pool": ["rabbit_lookout", "rabbit_builder", "lost_squirrel_compass"],
+      "refresh_minutes": 15
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "description": "A gentle stream flows through smooth stones. The water is so clear you can see the pebbles on the bottom.",
+      "position": { "x": 650, "y": 250 },
+      "encounter_pool": ["deer_explorer", "fox_pathfinder", "raccoon_mover"],
+      "refresh_minutes": 20
+    }
+  ],
+  "npcs": [
+    {
+      "id": "elder_owl",
+      "name": "Elder Owl",
+      "position": { "x": 200, "y": 150 },
+      "role": "quest_giver",
+      "dialogue": "elder_owl_default",
+      "quest_chain": "forest_intro"
+    },
+    {
+      "id": "mission_board_squirrel",
+      "name": "Taskmaster Chip",
+      "position": { "x": 600, "y": 200 },
+      "role": "mission_board",
+      "dialogue": "chip_default"
+    }
+  ],
+  "starter_directories": [
+    "Documents",
+    "Pictures",
+    "Music",
+    "Downloads",
+    "Desktop"
+  ],
+  "starter_files": [
+    {
+      "path": "/home/pup/Documents/welcome_note.txt",
+      "kind": "text",
+      "display_name": "welcome_note.txt"
+    },
+    {
+      "path": "/home/pup/Pictures/forest_map.png",
+      "kind": "image",
+      "display_name": "forest_map.png"
+    },
+    {
+      "path": "/home/pup/Music/howl_song.ogg",
+      "kind": "audio",
+      "display_name": "howl_song.ogg"
+    },
+    {
+      "path": "/home/pup/Downloads/old_scratch.txt",
+      "kind": "text",
+      "display_name": "old_scratch.txt"
+    },
+    {
+      "path": "/home/pup/Documents/owl_story.txt",
+      "kind": "text",
+      "display_name": "owl_story.txt"
+    }
+  ]
+}

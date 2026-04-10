@@ -1,0 +1,96 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/guide_terminal.gd" id="1"]
+
+[node name="GuideTerminal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Dimmer" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14, 0.11, 0.08, 0.65)
+
+[node name="Panel" type="PanelContainer" parent="Dimmer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 128.0
+offset_top = 54.0
+offset_right = -128.0
+offset_bottom = -54.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Dimmer/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Guide Terminal"
+
+[node name="HelperLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "Tap a command icon or type a learned command."
+autowrap_mode = 3
+
+[node name="CurrentPathLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "Current path: /home/pup"
+
+[node name="ToolBeltLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "Tool Belt"
+
+[node name="CommandButtons" type="HFlowContainer" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+
+[node name="QuickActionsTitle" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "Quick Path Helpers"
+
+[node name="QuickActions" type="HFlowContainer" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+
+[node name="CommandInput" type="LineEdit" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+placeholder_text = "Type a learned command"
+
+[node name="OutputLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "Terminal output appears here."
+autowrap_mode = 3
+size_flags_vertical = 3
+
+[node name="ButtonRow" type="HBoxContainer" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="RunButton" type="Button" parent="Dimmer/Panel/VBox/ButtonRow"]
+layout_mode = 2
+text = "Run"
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 48)
+
+[node name="CloseButton" type="Button" parent="Dimmer/Panel/VBox/ButtonRow"]
+layout_mode = 2
+text = "Close"
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 48)

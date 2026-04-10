@@ -1,0 +1,78 @@
+{
+  "region": {
+    "id": "home_folder_forest",
+    "name": "Home Folder Forest",
+    "path": "/home/<user>",
+    "teaser_paths": ["/var", "/opt", "/tmp"]
+  },
+  "system_directories": ["var", "opt", "tmp", "etc"],
+  "starter_directories": [
+    "Documents",
+    "Pictures",
+    "Music",
+    "Downloads",
+    "Desktop",
+    "Quarantine",
+    "TanglestackLair"
+  ],
+  "starter_files": [
+    {
+      "path": "/home/<user>/Documents/welcome-note.txt",
+      "kind": "text",
+      "display_name": "welcome-note.txt"
+    },
+    {
+      "path": "/home/<user>/Pictures/forest-map.png",
+      "kind": "image",
+      "display_name": "forest-map.png"
+    },
+    {
+      "path": "/home/<user>/Music/howl-song.ogg",
+      "kind": "audio",
+      "display_name": "howl-song.ogg"
+    }
+  ],
+  "misplaced_creatures": [
+    {
+      "id": "letter_mouse",
+      "name": "Letter Mouse",
+      "home": "Documents",
+      "required_command": "pwd",
+      "spawn_path": "/home/<user>/Downloads",
+      "terminal_cwd": "/home/<user>/Downloads",
+      "creature_file": "letter-mouse.txt",
+      "kind": "text",
+      "success_text": "The Letter Mouse squeaks happily and remembers its way back toward Documents."
+    },
+    {
+      "id": "picture_bird",
+      "name": "Picture Bird",
+      "home": "Pictures",
+      "required_command": "ls",
+      "spawn_path": "/home/<user>/Desktop",
+      "terminal_cwd": "/home/<user>",
+      "creature_file": "picture-bird.png",
+      "kind": "image",
+      "success_text": "The Picture Bird flutters around as it spots the Pictures folder in the list."
+    },
+    {
+      "id": "song_cricket",
+      "name": "Song Cricket",
+      "home": "Music",
+      "required_command": "cd",
+      "required_destination": "/home/<user>/Music",
+      "spawn_path": "/home/<user>/Desktop",
+      "terminal_cwd": "/home/<user>",
+      "creature_file": "song-cricket.ogg",
+      "kind": "audio",
+      "success_text": "The Song Cricket chirps in rhythm as the path toward Music opens up."
+    }
+  ],
+  "boss_preview": {
+    "name": "Old Tanglestack",
+    "required_command": "mv",
+    "source_path": "/home/<user>/TanglestackLair/OldTanglestack",
+    "destination_path": "/home/<user>/Quarantine",
+    "success_text": "Old Tanglestack slides into Quarantine, still grumbling about how much nicer the path looked where it was."
+  }
+}

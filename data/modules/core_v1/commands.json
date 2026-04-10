@@ -1,0 +1,45 @@
+{
+  "unlock_order": ["pwd", "ls", "cd", "mv"],
+  "commands": [
+    {
+      "id": "pwd",
+      "display_name": "Where Am I?",
+      "linux_name": "Print Working Directory",
+      "syntax": "pwd",
+      "skill": "Paths",
+      "default_rarity": "common",
+      "icon_key": "path_compass",
+      "description": "Shows the current path."
+    },
+    {
+      "id": "ls",
+      "display_name": "Look Around",
+      "linux_name": "List Directory Contents",
+      "syntax": "ls",
+      "skill": "Sorting",
+      "default_rarity": "common",
+      "icon_key": "list_glow",
+      "description": "Shows what is inside the current folder."
+    },
+    {
+      "id": "cd",
+      "display_name": "Walk To Folder",
+      "linux_name": "Change Directory",
+      "syntax": "cd",
+      "skill": "Paths",
+      "default_rarity": "common",
+      "icon_key": "door_folder",
+      "description": "Moves to another folder path."
+    },
+    {
+      "id": "mv",
+      "display_name": "Move It",
+      "linux_name": "Move Files Or Folders",
+      "syntax": "mv",
+      "skill": "Moving",
+      "default_rarity": "common",
+      "icon_key": "arrow_crate",
+      "description": "Moves a thing to a new place."
+    }
+  ]
+}

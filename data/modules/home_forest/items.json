@@ -1,0 +1,235 @@
+{
+  "items": [
+    {
+      "id": "compass",
+      "name": "Compass",
+      "type": "tool",
+      "command": "pwd",
+      "rarity": "common",
+      "description": "A trusty compass that shows you where you are. Points to your current path!",
+      "skill": "pathfinding"
+    },
+    {
+      "id": "binoculars",
+      "name": "Binoculars",
+      "type": "tool",
+      "command": "ls",
+      "rarity": "common",
+      "description": "A pair of forest binoculars. Lets you see everything in a folder!",
+      "skill": "scouting"
+    },
+    {
+      "id": "door",
+      "name": "Door",
+      "type": "tool",
+      "command": "cd",
+      "rarity": "common",
+      "description": "A magical little door. Opens a path to any folder you name!",
+      "skill": "pathfinding"
+    },
+    {
+      "id": "crate",
+      "name": "Crate",
+      "type": "tool",
+      "command": "mv",
+      "rarity": "common",
+      "description": "A sturdy wooden crate. Pack up a file and carry it to a new spot!",
+      "skill": "crafting"
+    },
+    {
+      "id": "seed",
+      "name": "Seed",
+      "type": "tool",
+      "command": "touch",
+      "rarity": "common",
+      "description": "A tiny magic seed. Plant it and a brand-new file sprouts up!",
+      "skill": "construction"
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "type": "tool",
+      "command": "mkdir",
+      "rarity": "common",
+      "description": "A rolled-up blueprint. Unfold it to build a whole new folder!",
+      "skill": "construction"
+    },
+    {
+      "id": "mirror",
+      "name": "Mirror",
+      "type": "tool",
+      "command": "cp",
+      "rarity": "common",
+      "description": "A shiny mirror. Hold it up to a file and poof, there are two copies!",
+      "skill": "construction"
+    },
+    {
+      "id": "eraser",
+      "name": "Eraser",
+      "type": "tool",
+      "command": "rm",
+      "rarity": "common",
+      "description": "A soft pink eraser. Gently rubs away files that are no longer needed.",
+      "skill": "crafting"
+    },
+    {
+      "id": "gilded_compass",
+      "name": "Gilded Compass",
+      "type": "tool",
+      "command": "pwd",
+      "rarity": "rare",
+      "description": "A golden compass with sparkly edges. Shows your path and gives a little hint about what is nearby!",
+      "skill": "pathfinding"
+    },
+    {
+      "id": "spyglass",
+      "name": "Spyglass",
+      "type": "tool",
+      "command": "ls",
+      "rarity": "rare",
+      "description": "A fancy telescope-style spyglass. See more details about every file and folder!",
+      "skill": "scouting"
+    },
+    {
+      "id": "enchanted_door",
+      "name": "Enchanted Door",
+      "type": "tool",
+      "command": "cd",
+      "rarity": "rare",
+      "description": "A glowing magical door. Opens faster and remembers the last place you visited!",
+      "skill": "pathfinding"
+    },
+    {
+      "id": "golden_seed",
+      "name": "Golden Seed",
+      "type": "tool",
+      "command": "touch",
+      "rarity": "rare",
+      "description": "A shimmering golden seed. The files it grows sparkle with extra magic!",
+      "skill": "construction"
+    },
+    {
+      "id": "acorn",
+      "name": "Acorn",
+      "type": "material",
+      "zone": "home_forest",
+      "description": "A shiny acorn from the Home Folder Forest. Squirrels love these!"
+    },
+    {
+      "id": "pine_cone",
+      "name": "Pine Cone",
+      "type": "material",
+      "zone": "home_forest",
+      "description": "A bumpy pine cone that smells like the deep woods."
+    },
+    {
+      "id": "forest_bark",
+      "name": "Forest Bark",
+      "type": "material",
+      "zone": "home_forest",
+      "description": "A piece of soft bark peeled from a friendly old tree."
+    },
+    {
+      "id": "mushroom_cap",
+      "name": "Mushroom Cap",
+      "type": "material",
+      "zone": "home_forest",
+      "description": "A spotted mushroom cap. It glows faintly in the dark!"
+    },
+    {
+      "id": "dewdrop",
+      "name": "Dewdrop",
+      "type": "material",
+      "zone": "home_forest",
+      "description": "A sparkling dewdrop collected at dawn. Cool to the touch."
+    },
+    {
+      "id": "tanglestack_token",
+      "name": "Tanglestack Token",
+      "type": "token",
+      "zone": "home_forest",
+      "description": "A knotted wooden token dropped by Old Tanglestack. Proof that you braved the tangle!"
+    },
+    {
+      "id": "explorer_hat",
+      "name": "Explorer Hat",
+      "type": "cosmetic",
+      "skill": "pathfinding",
+      "description": "A floppy adventurer hat with a little feather. Makes you look like a real explorer!"
+    },
+    {
+      "id": "magnifying_glass_charm",
+      "name": "Magnifying Glass Charm",
+      "type": "cosmetic",
+      "skill": "scouting",
+      "description": "A tiny magnifying glass on a collar chain. Perfect for a keen-eyed scout!"
+    },
+    {
+      "id": "tool_belt",
+      "name": "Tool Belt",
+      "type": "cosmetic",
+      "skill": "construction",
+      "description": "A sturdy little belt with loops for all your building tools."
+    },
+    {
+      "id": "artisan_bandana",
+      "name": "Artisan Bandana",
+      "type": "cosmetic",
+      "skill": "crafting",
+      "description": "A colorful bandana that real crafters wear. It even has tiny crate patterns on it!"
+    }
+  ],
+  "loot_tables": {
+    "forest_common": {
+      "rolls": 1,
+      "entries": [
+        { "item_id": "acorn", "weight": 35, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "pine_cone", "weight": 20, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "forest_bark", "weight": 15, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "mushroom_cap", "weight": 10, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "dewdrop", "weight": 10, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "nothing", "weight": 10 }
+      ]
+    },
+    "forest_expedition_bonus": {
+      "rolls": 2,
+      "entries": [
+        { "item_id": "acorn", "weight": 25, "min_qty": 2, "max_qty": 5 },
+        { "item_id": "pine_cone", "weight": 20, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "mushroom_cap", "weight": 15, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "dewdrop", "weight": 15, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "gilded_compass", "weight": 5, "rarity": "rare" },
+        { "item_id": "spyglass", "weight": 5, "rarity": "rare" },
+        { "item_id": "enchanted_door", "weight": 5, "rarity": "rare" },
+        { "item_id": "golden_seed", "weight": 5, "rarity": "rare" },
+        { "item_id": "nothing", "weight": 5 }
+      ]
+    },
+    "forest_boss": {
+      "rolls": 3,
+      "entries": [
+        { "item_id": "tanglestack_token", "weight": 100, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "acorn", "weight": 20, "min_qty": 3, "max_qty": 5 },
+        { "item_id": "pine_cone", "weight": 15, "min_qty": 2, "max_qty": 4 },
+        { "item_id": "mushroom_cap", "weight": 15, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "dewdrop", "weight": 15, "min_qty": 2, "max_qty": 4 },
+        { "item_id": "forest_bark", "weight": 10, "min_qty": 2, "max_qty": 3 },
+        { "item_id": "gilded_compass", "weight": 8, "rarity": "rare" },
+        { "item_id": "spyglass", "weight": 8, "rarity": "rare" },
+        { "item_id": "enchanted_door", "weight": 5, "rarity": "rare" },
+        { "item_id": "golden_seed", "weight": 4, "rarity": "rare" }
+      ]
+    },
+    "mission_forest_common": {
+      "rolls": 1,
+      "entries": [
+        { "item_id": "acorn", "weight": 30, "min_qty": 2, "max_qty": 4 },
+        { "item_id": "pine_cone", "weight": 25, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "forest_bark", "weight": 15, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "mushroom_cap", "weight": 10, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "dewdrop", "weight": 10, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "nothing", "weight": 10 }
+      ]
+    }
+  }
+}

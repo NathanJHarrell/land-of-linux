@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- shadow -->
+  <ellipse cx="60" cy="110" rx="40" ry="10" fill="#1a2a10" opacity="0.2"/>
+  <!-- roots -->
+  <path d="M30 90l-14 20" stroke="#4a3320" stroke-width="6" stroke-linecap="round"/>
+  <path d="M90 90l14 20" stroke="#4a3320" stroke-width="6" stroke-linecap="round"/>
+  <path d="M50 95l-4 18" stroke="#4a3320" stroke-width="5" stroke-linecap="round"/>
+  <path d="M70 95l4 18" stroke="#4a3320" stroke-width="5" stroke-linecap="round"/>
+  <!-- stump body -->
+  <rect x="28" y="40" width="64" height="56" rx="10" fill="#5a4030"/>
+  <rect x="32" y="40" width="56" height="56" rx="8" fill="#6b4d35"/>
+  <!-- bark lines -->
+  <path d="M40 50v40" stroke="#4a3320" stroke-width="2" opacity="0.4"/>
+  <path d="M55 45v48" stroke="#4a3320" stroke-width="2" opacity="0.4"/>
+  <path d="M70 48v44" stroke="#4a3320" stroke-width="2" opacity="0.4"/>
+  <path d="M82 52v38" stroke="#4a3320" stroke-width="2" opacity="0.4"/>
+  <!-- moss patches -->
+  <ellipse cx="38" cy="48" rx="10" ry="4" fill="#4a7a2e"/>
+  <ellipse cx="75" cy="44" rx="12" ry="5" fill="#3a6a22"/>
+  <ellipse cx="55" cy="38" rx="14" ry="5" fill="#4a7a2e"/>
+  <!-- glowing eyes -->
+  <circle cx="44" cy="62" r="7" fill="#1a2a10"/>
+  <circle cx="76" cy="62" r="7" fill="#1a2a10"/>
+  <circle cx="44" cy="62" r="5" fill="#a8e04a"/>
+  <circle cx="76" cy="62" r="5" fill="#a8e04a"/>
+  <circle cx="44" cy="62" r="2.5" fill="#d4ff70"/>
+  <circle cx="76" cy="62" r="2.5" fill="#d4ff70"/>
+  <!-- mouth -->
+  <path d="M46 78c6 6 18 6 24 0" stroke="#1a2a10" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- vine tentacles -->
+  <path d="M22 55c-10 5-14 18-8 28" stroke="#3a6a22" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M98 55c10 5 14 18 8 28" stroke="#3a6a22" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M18 48c-8 0-12 12-6 20" stroke="#4a7a2e" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M102 48c8 0 12 12 6 20" stroke="#4a7a2e" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

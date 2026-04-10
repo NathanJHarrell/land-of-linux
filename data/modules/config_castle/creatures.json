@@ -1,0 +1,58 @@
+{
+  "creatures": [
+    {
+      "id": "gate_guardian",
+      "name": "Gate Guardian",
+      "description": "A hulking suit of enchanted armor that guards every locked passage in the castle. It only lets those with the right permissions pass.",
+      "zone": "config_castle",
+      "sprite": "creatures/gate_guardian",
+      "dialogue_pool": ["gate_guardian_greeting_01", "gate_guardian_greeting_02"],
+      "associated_skills": ["permissions"]
+    },
+    {
+      "id": "key_keeper",
+      "name": "Key Keeper",
+      "description": "A hunched, cloaked figure who hoards permission keys on an enormous iron ring. Trades keys for favors.",
+      "zone": "config_castle",
+      "sprite": "creatures/key_keeper",
+      "dialogue_pool": ["key_keeper_greeting_01", "key_keeper_greeting_02"],
+      "associated_skills": ["permissions"]
+    },
+    {
+      "id": "pipe_sprite",
+      "name": "Pipe Sprite",
+      "description": "A tiny glowing spirit that lives inside the castle plumbing. It zips through pipes carrying messages and data.",
+      "zone": "config_castle",
+      "sprite": "creatures/pipe_sprite",
+      "dialogue_pool": ["pipe_sprite_greeting_01", "pipe_sprite_greeting_02"],
+      "associated_skills": ["plumbing"]
+    },
+    {
+      "id": "scroll_golem",
+      "name": "Scroll Golem",
+      "description": "A lumbering creature made entirely of rolled-up royal decrees and old config parchments. It rustles when it walks.",
+      "zone": "config_castle",
+      "sprite": "creatures/scroll_golem",
+      "dialogue_pool": ["scroll_golem_greeting_01", "scroll_golem_greeting_02"],
+      "associated_skills": ["plumbing", "permissions"]
+    },
+    {
+      "id": "shadow_knight",
+      "name": "Shadow Knight",
+      "description": "A dark armored knight who patrols the restricted halls. Only those with elevated authority can challenge it.",
+      "zone": "config_castle",
+      "sprite": "creatures/shadow_knight",
+      "dialogue_pool": ["shadow_knight_greeting_01", "shadow_knight_greeting_02"],
+      "associated_skills": ["permissions"]
+    },
+    {
+      "id": "castle_boss_gargoyle",
+      "name": "Stone Gargoyle King",
+      "description": "The ancient stone gargoyle that sits atop the highest tower. It controls every lock, pipe, and passage in the castle. Defeating it requires mastery of both permissions and plumbing.",
+      "zone": "config_castle",
+      "sprite": "creatures/castle_boss_gargoyle",
+      "dialogue_pool": ["castle_boss_gargoyle_greeting_01"],
+      "associated_skills": ["permissions", "plumbing"]
+    }
+  ]
+}

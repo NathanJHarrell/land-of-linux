@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 80">
+  <!-- Lamp glow -->
+  <ellipse cx="24" cy="24" rx="20" ry="16" fill="#fff8e0" opacity="0.3"/>
+  <!-- Lampshade -->
+  <path d="M10 8 L14 32 L34 32 L38 8 Z" fill="#e8c860"/>
+  <path d="M12 10 L15 30 L33 30 L36 10 Z" fill="#f0d870"/>
+  <!-- Shade rim -->
+  <line x1="14" y1="32" x2="34" y2="32" stroke="#c4a840" stroke-width="2"/>
+  <line x1="10" y1="8" x2="38" y2="8" stroke="#c4a840" stroke-width="2"/>
+  <!-- Lamp pole -->
+  <rect x="22" y="32" width="4" height="30" rx="1" fill="#8b6542"/>
+  <!-- Base -->
+  <ellipse cx="24" cy="66" rx="12" ry="4" fill="#5c3a1e"/>
+  <ellipse cx="24" cy="64" rx="10" ry="3" fill="#6b4420"/>
+  <!-- Light bulb hint -->
+  <circle cx="24" cy="28" r="3" fill="#fff" opacity="0.5"/>
+</svg>

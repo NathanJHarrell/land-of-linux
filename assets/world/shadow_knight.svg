@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="94" rx="22" ry="6" fill="#1a1a2a" opacity="0.25"/>
+  <!-- dark cape -->
+  <path d="M30 44c-6 20-2 40 20 46c22-6 26-26 20-46z" fill="#1a1a2a"/>
+  <!-- body (dark armor) -->
+  <rect x="36" y="44" width="28" height="34" rx="4" fill="#2a2a3a"/>
+  <!-- chest emblem -->
+  <path d="M46 54l4-6 4 6-4 2z" fill="#8020a0" opacity="0.8"/>
+  <!-- helmet -->
+  <rect x="36" y="16" width="28" height="26" rx="10" fill="#2a2a3a"/>
+  <!-- visor slit -->
+  <rect x="40" y="28" width="20" height="4" rx="1" fill="#0a0a14"/>
+  <!-- glowing purple eyes -->
+  <circle cx="46" cy="30" r="2" fill="#b040e0"/>
+  <circle cx="54" cy="30" r="2" fill="#b040e0"/>
+  <circle cx="46" cy="30" r="1" fill="#d080ff"/>
+  <circle cx="54" cy="30" r="1" fill="#d080ff"/>
+  <!-- helmet horns -->
+  <path d="M38 20l-4-10" stroke="#2a2a3a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M62 20l4-10" stroke="#2a2a3a" stroke-width="3" stroke-linecap="round"/>
+  <!-- dark sword -->
+  <line x1="74" y1="36" x2="74" y2="80" stroke="#4a4a5a" stroke-width="3"/>
+  <line x1="68" y1="42" x2="80" y2="42" stroke="#3a3a4a" stroke-width="3" stroke-linecap="round"/>
+  <!-- purple energy on sword -->
+  <line x1="74" y1="48" x2="74" y2="72" stroke="#8020a0" stroke-width="1.5" opacity="0.6"/>
+  <!-- gauntlets -->
+  <rect x="28" y="60" width="8" height="8" rx="2" fill="#3a3a4a"/>
+  <!-- feet -->
+  <rect x="38" y="80" width="10" height="8" rx="2" fill="#2a2a3a"/>
+  <rect x="52" y="80" width="10" height="8" rx="2" fill="#2a2a3a"/>
+</svg>

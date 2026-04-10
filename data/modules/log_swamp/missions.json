@@ -1,0 +1,88 @@
+{
+  "missions": [
+    {
+      "id": "swamp_scroll_run",
+      "title": "Scroll Run",
+      "description": "Read 3 log files for swamp creatures using your Scroll Reader. Knowledge is power!",
+      "type": "repeatable",
+      "required_command": "cat",
+      "target_count": 3,
+      "encounter_pool": ["frog_lost_in_logs", "turtle_morning_news"],
+      "rewards": {
+        "xp": { "reading": 30 },
+        "loot_table": "mission_swamp_common"
+      },
+      "cooldown_minutes": 30
+    },
+    {
+      "id": "swamp_peek_patrol",
+      "title": "Peek Patrol",
+      "description": "Help 3 creatures by peeking at the top or bottom of their log files. Quick peeks save time!",
+      "type": "repeatable",
+      "required_command": "head",
+      "target_count": 3,
+      "encounter_pool": ["turtle_morning_news", "snake_tail_reader"],
+      "rewards": {
+        "xp": { "reading": 35 },
+        "loot_table": "mission_swamp_common"
+      },
+      "cooldown_minutes": 30
+    },
+    {
+      "id": "swamp_clue_hunt",
+      "title": "Clue Hunt",
+      "description": "Search through 3 log files for hidden clues using your Magnifier. Every detective needs sharp eyes!",
+      "type": "repeatable",
+      "required_command": "grep",
+      "target_count": 3,
+      "encounter_pool": ["heron_clue_search", "salamander_investigation"],
+      "rewards": {
+        "xp": { "investigation": 30 },
+        "loot_table": "mission_swamp_common"
+      },
+      "cooldown_minutes": 30
+    },
+    {
+      "id": "swamp_sort_duty",
+      "title": "Sort Duty",
+      "description": "Help 3 creatures organize their messy records using the Organizer. A tidy swamp is a happy swamp!",
+      "type": "repeatable",
+      "required_command": "sort",
+      "target_count": 3,
+      "encounter_pool": ["frog_sort_names", "salamander_counter"],
+      "rewards": {
+        "xp": { "investigation": 35 },
+        "loot_table": "mission_swamp_common"
+      },
+      "cooldown_minutes": 30
+    },
+    {
+      "id": "swamp_tally_up",
+      "title": "Tally Up",
+      "description": "Read 2 log files and count the entries in each one. Reading and counting go hand in hand!",
+      "type": "repeatable",
+      "required_command": "cat",
+      "target_count": 4,
+      "encounter_pool": ["frog_lost_in_logs", "salamander_counter", "turtle_morning_news"],
+      "rewards": {
+        "xp": { "reading": 40 },
+        "loot_table": "mission_swamp_common"
+      },
+      "cooldown_minutes": 45
+    },
+    {
+      "id": "swamp_advanced_analysis",
+      "title": "Advanced Analysis",
+      "description": "Compare two log files and clean up a list with duplicates. Only skilled investigators can handle this!",
+      "type": "repeatable",
+      "required_command": "diff",
+      "target_count": 3,
+      "encounter_pool": ["dragonfly_compare", "snake_dedup"],
+      "rewards": {
+        "xp": { "investigation": 45 },
+        "loot_table": "mission_swamp_common"
+      },
+      "cooldown_minutes": 45
+    }
+  ]
+}

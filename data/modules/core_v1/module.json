@@ -1,0 +1,14 @@
+{
+  "id": "core_v1",
+  "name": "Home Folder Forest Core Module",
+  "version": "0.1.0",
+  "entry_region": "home_folder_forest",
+  "content": {
+    "commands": "res://data/modules/core_v1/commands.json",
+    "quests": "res://data/modules/core_v1/quests.json",
+    "dialogue": "res://data/modules/core_v1/dialogue.json",
+    "bosses": "res://data/modules/core_v1/bosses.json",
+    "items": "res://data/modules/core_v1/items.json",
+    "world": "res://data/modules/core_v1/world.json"
+  }
+}

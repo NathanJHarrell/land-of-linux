@@ -1,0 +1,206 @@
+{
+  "zone": {
+    "id": "log_swamp",
+    "fantasy_name": "The Log Swamp",
+    "real_path": "/var/log",
+    "reveal_at_skill_level": 10,
+    "background": "backgrounds/log_swamp",
+    "music": "music/swamp_theme"
+  },
+  "hotspots": [
+    {
+      "id": "misty_pool",
+      "name": "Misty Pool",
+      "description": "A still, foggy pool surrounded by mossy stones. The water reflects the sky like a mirror. Frogs gather here to share their logs.",
+      "position": { "x": 350, "y": 280 },
+      "encounter_pool": ["frog_lost_in_logs", "turtle_morning_news", "snake_tail_reader"],
+      "refresh_minutes": 15
+    },
+    {
+      "id": "fallen_log_bridge",
+      "name": "Fallen Log Bridge",
+      "description": "A huge old log stretches across a muddy stream. Creatures cross here to get from one side of the swamp to the other. Carvings on the bark tell old stories.",
+      "position": { "x": 200, "y": 180 },
+      "encounter_pool": ["turtle_long_history", "frog_sort_names", "heron_clue_search"],
+      "refresh_minutes": 15
+    },
+    {
+      "id": "mushroom_grotto",
+      "name": "Mushroom Grotto",
+      "description": "A hidden hollow filled with glowing mushrooms of every color. The salamanders keep their inventories here, and everything smells earthy and warm.",
+      "position": { "x": 550, "y": 350 },
+      "encounter_pool": ["salamander_counter", "salamander_investigation", "snake_dedup"],
+      "refresh_minutes": 20
+    },
+    {
+      "id": "lily_pad_crossing",
+      "name": "Lily Pad Crossing",
+      "description": "A path of giant lily pads floats on a wide part of the swamp. Dragonflies zip overhead and herons stand watch from the reeds.",
+      "position": { "x": 500, "y": 150 },
+      "encounter_pool": ["dragonfly_compare", "heron_clue_search", "frog_lost_in_logs"],
+      "refresh_minutes": 15
+    },
+    {
+      "id": "deep_bog_entrance",
+      "name": "Deep Bog",
+      "description": "The swamp gets darker and deeper here. Twisted roots rise from the water and strange lights flicker in the distance. Only the brave go further.",
+      "position": { "x": 650, "y": 420 },
+      "encounter_pool": ["salamander_investigation", "dragonfly_compare", "snake_dedup", "turtle_long_history"],
+      "refresh_minutes": 25
+    }
+  ],
+  "npcs": [
+    {
+      "id": "swamp_sage",
+      "name": "Swamp Sage",
+      "position": { "x": 300, "y": 200 },
+      "role": "quest_giver",
+      "dialogue": "swamp_sage_default",
+      "quest_chain": "swamp_intro"
+    },
+    {
+      "id": "lily_the_librarian",
+      "name": "Lily the Librarian",
+      "position": { "x": 500, "y": 250 },
+      "role": "mission_board",
+      "dialogue": "lily_default"
+    }
+  ],
+  "starter_directories": [
+    "pond",
+    "marsh",
+    "news",
+    "weather",
+    "visitors",
+    "history",
+    "census",
+    "patrol",
+    "inventory",
+    "supplies",
+    "sightings",
+    "records",
+    "notes",
+    "archive"
+  ],
+  "starter_files": [
+    {
+      "path": "/var/log/pond/pond.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "pond.log",
+      "content": "Day 1: The pond is calm today.\nDay 2: A new lily pad appeared near the east bank.\nDay 3: Frogs are singing louder than usual.\nDay 4: Rain is coming from the west.\nDay 5: The water level rose. Head EAST to reach the Misty Pool."
+    },
+    {
+      "path": "/var/log/marsh/marsh.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "marsh.log",
+      "content": "Marsh report: All quiet.\nNo visitors today.\nReeds are growing tall."
+    },
+    {
+      "path": "/var/log/news/swamp_daily.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "swamp_daily.log",
+      "content": "SWAMP DAILY NEWS - Morning Edition\n==================================\nTop Story: Lily pad bridge reopened!\nWeather: Foggy with a chance of drizzle.\nEvents: Mushroom Grotto festival tonight.\nNotice: New tadpoles arrived at the nursery.\nSports: Frog jumping contest results on page 3.\nClassifieds: Lost: one blue dragonfly wing.\nEditorial: Why we need more bog cleanup days.\nComics: The Adventures of Muddy the Catfish.\nRecipes: Sheldon's famous algae soup.\nAnnouncement: Swamp Sage hosting reading hour.\nWeekly puzzle: Unscramble GORFGILS (answer: FROGLEGS... just kidding, it is LOGFILES).\nFinal note: Have a wonderful swampy day!"
+    },
+    {
+      "path": "/var/log/visitors/guest_book.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "guest_book.log",
+      "content": "Entry 1: Ribbert visited the Misty Pool.\nEntry 2: Sheldon browsed the reed library.\nEntry 3: A dragonfly passed through quickly.\nEntry 4: Two tadpoles played near the waterfall.\nEntry 5: Heron stood guard at the bridge.\nEntry 6: Salamander counted the mushrooms.\nEntry 7: A traveling wolf pup arrived!\nEntry 8: Snake coiled up in the reading nook.\nEntry 9: The Swamp Sage told a story at dusk.\nEntry 10: A mysterious glow appeared at the Deep Bog."
+    },
+    {
+      "path": "/var/log/history/swamp_history.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "swamp_history.log",
+      "content": "Chapter 1: The Founding of the Swamp\nLong ago, the first puddle formed in a quiet valley.\nRainwater gathered and the ground turned soft.\nMoss began to grow on every stone.\n\nChapter 2: The First Creatures Arrive\nA tiny frog hopped in from the eastern hills.\nSoon after, a turtle wandered down from the ridge.\nThey became the first residents of the swamp.\n\nChapter 3: The Log Trees Grow\nStrange trees grew that stored words in their bark.\nCreatures discovered they could read these log trees.\nThe swamp became a place of knowledge and stories.\n\nChapter 4: The Great Fog\nOne autumn, a thick fog rolled in and stayed for weeks.\nCreatures got lost without being able to read the signs.\nThat is when the Swamp Sage arrived to teach everyone.\n\nChapter 5: The Swamp Today\nNow the swamp is a thriving community.\nEvery creature keeps logs of their adventures.\nAnd brave visitors come to learn the art of reading."
+    },
+    {
+      "path": "/var/log/census/residents.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "residents.log",
+      "content": "Sheldon Turtle\nEmber Salamander\nGrayson Heron\nRibbert Frog\nSlinky Snake\nFlicker Dragonfly\nMossy Frog\nDewdrop Salamander\nReed Heron\nBubble Frog"
+    },
+    {
+      "path": "/var/log/records/swamp_records.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "swamp_records.log",
+      "content": "Record 01: Pond level normal.\nRecord 02: Three new frogs registered.\nRecord 03: Bridge repair completed.\nRecord 04: SECRET - The golden lily blooms at midnight under the full moon.\nRecord 05: Weather station calibrated.\nRecord 06: Turtle library hours extended.\nRecord 07: New firefly lamps installed.\nRecord 08: Swamp patrol found nothing unusual.\nRecord 09: Dragonfly wing repair shop opened.\nRecord 10: Annual mushroom count scheduled."
+    },
+    {
+      "path": "/var/log/patrol/monday.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "monday.log",
+      "content": "Patrol Start: Dawn\nRoute: Misty Pool > Fallen Log > Mushroom Grotto\nWeather: Clear\nCreatures spotted: 5 frogs, 2 turtles\nIncidents: None\nPatrol End: Dusk"
+    },
+    {
+      "path": "/var/log/patrol/tuesday.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "tuesday.log",
+      "content": "Patrol Start: Dawn\nRoute: Misty Pool > Fallen Log > Mushroom Grotto\nWeather: Foggy\nCreatures spotted: 5 frogs, 2 turtles, 1 unknown\nIncidents: Strange glow near Deep Bog\nPatrol End: Dusk"
+    },
+    {
+      "path": "/var/log/inventory/mushrooms.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "mushrooms.log",
+      "content": "spotted toadstool\nglowing cap\nbog button\nlily umbrella\nmoss bell\nfog lantern\nswamp trumpet\nred dome\npurple puff\ngolden ear\nnight light\nwater bonnet"
+    },
+    {
+      "path": "/var/log/supplies/supply_list.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "supply_list.log",
+      "content": "lily pad\nlily pad\nmoss clump\nmoss clump\nmoss clump\nbog amber\nreed fiber\nreed fiber\nmud pearl\nswamp moss\nswamp moss\nlily pad\nbog amber\nbog amber"
+    },
+    {
+      "path": "/var/log/sightings/strange_lights.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "strange_lights.log",
+      "content": "Night 1: Faint glow seen near the old stump.\nNight 2: Nothing unusual.\nNight 3: Green flash at the Deep Bog entrance.\nNight 4: Two lights moving slowly over the water.\nNight 5: BRIGHT GLOW spotted at the Ancient Swamp Heart!\nNight 6: All quiet again.\nNight 7: Tiny sparkle near Mushroom Grotto."
+    },
+    {
+      "path": "/var/log/weather/fog_report.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "fog_report.log",
+      "content": "Monday: Light mist.\nTuesday: Thick fog at dawn, cleared by noon.\nWednesday: No fog.\nThursday: Mysterious glowing fog over the Deep Bog.\nFriday: Clear skies.\nSaturday: Fog rolled in at dusk.\nSunday: Patchy fog, nothing unusual."
+    },
+    {
+      "path": "/var/log/patrol/investigation_notes.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "investigation_notes.log",
+      "content": "Clue 1: The glow appears only on foggy nights.\nClue 2: It comes from the direction of the Ancient Swamp Heart.\nClue 3: Old legends say a guardian lives in the deepest part of the swamp.\nClue 4: The glow might be the guardian's lantern."
+    },
+    {
+      "path": "/var/log/notes/reminder.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "reminder.log",
+      "content": "Remember to water the moss garden.\nPick up lily pads from the supply shed.\nMeeting with Swamp Sage at noon."
+    },
+    {
+      "path": "/var/log/supplies/reed_count.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "reed_count.log",
+      "content": "tall reed x5\nshort reed x12\ncurly reed x3"
+    },
+    {
+      "path": "/var/log/archive/welcome.log",
+      "type": "file",
+      "kind": "text",
+      "display_name": "welcome.log",
+      "content": "Welcome to The Log Swamp!\nThis is the land of /var/log, where every event is recorded.\nLearn to read, search, sort, and compare the logs.\nThe creatures here will guide you on your journey.\nGood luck, brave pup!"
+    }
+  ]
+}

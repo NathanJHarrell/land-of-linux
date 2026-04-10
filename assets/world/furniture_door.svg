@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 72">
+  <!-- Door frame -->
+  <rect x="4" y="2" width="40" height="68" rx="3" fill="#4a2e14"/>
+  <!-- Door panel -->
+  <rect x="8" y="4" width="32" height="64" rx="2" fill="#6b4420"/>
+  <!-- Door panels (raised) -->
+  <rect x="12" y="8" width="24" height="20" rx="2" fill="#7b5430" stroke="#5c3a1e" stroke-width="1"/>
+  <rect x="12" y="34" width="24" height="28" rx="2" fill="#7b5430" stroke="#5c3a1e" stroke-width="1"/>
+  <!-- Door handle -->
+  <circle cx="34" cy="38" r="3" fill="#c4956a"/>
+  <circle cx="34" cy="38" r="1.5" fill="#dab088"/>
+  <!-- Light coming through (subtle glow at bottom) -->
+  <rect x="10" y="62" width="28" height="6" rx="1" fill="#fff8e0" opacity="0.3"/>
+  <!-- Arrow hint -->
+  <polygon points="24,56 18,52 30,52" fill="#fff" opacity="0.4"/>
+  <polygon points="24,60 20,56 28,56" fill="#fff" opacity="0.3"/>
+</svg>

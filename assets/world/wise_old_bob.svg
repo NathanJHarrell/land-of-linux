@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Shadow -->
+  <ellipse cx="64" cy="120" rx="28" ry="8" fill="#000" opacity="0.12"/>
+  <!-- Tail -->
+  <path d="M82 100 Q104 88 108 72 Q110 64 104 62" stroke="#7a8a96" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- Body -->
+  <ellipse cx="64" cy="84" rx="24" ry="28" fill="#7a8a96"/>
+  <!-- Belly/chest -->
+  <ellipse cx="64" cy="92" rx="16" ry="18" fill="#d9e2e8"/>
+  <!-- Head -->
+  <circle cx="64" cy="48" r="24" fill="#7a8a96"/>
+  <!-- Left ear -->
+  <path d="M42 38 L34 12 L54 32 Z" fill="#7a8a96"/>
+  <path d="M44 36 L37 16 L52 33 Z" fill="#c8a8a8"/>
+  <!-- Right ear -->
+  <path d="M86 38 L94 12 L74 32 Z" fill="#7a8a96"/>
+  <path d="M84 36 L91 16 L76 33 Z" fill="#c8a8a8"/>
+  <!-- Face patch (lighter muzzle area) -->
+  <ellipse cx="64" cy="54" rx="16" ry="12" fill="#d9e2e8"/>
+  <!-- Eyes -->
+  <ellipse cx="54" cy="44" rx="4" ry="4.5" fill="#2a3a28"/>
+  <ellipse cx="74" cy="44" rx="4" ry="4.5" fill="#2a3a28"/>
+  <!-- Eye highlights -->
+  <circle cx="55.5" cy="42.5" r="1.5" fill="#fff"/>
+  <circle cx="75.5" cy="42.5" r="1.5" fill="#fff"/>
+  <!-- Nose -->
+  <ellipse cx="64" cy="52" rx="4" ry="3" fill="#e88a8a"/>
+  <!-- Mouth -->
+  <path d="M60 56 Q64 60 68 56" stroke="#6a6a6a" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <!-- Whiskers -->
+  <line x1="50" y1="54" x2="32" y2="50" stroke="#a0aab0" stroke-width="1" stroke-linecap="round"/>
+  <line x1="50" y1="56" x2="32" y2="58" stroke="#a0aab0" stroke-width="1" stroke-linecap="round"/>
+  <line x1="78" y1="54" x2="96" y2="50" stroke="#a0aab0" stroke-width="1" stroke-linecap="round"/>
+  <line x1="78" y1="56" x2="96" y2="58" stroke="#a0aab0" stroke-width="1" stroke-linecap="round"/>
+  <!-- Spectacles -->
+  <circle cx="54" cy="44" r="7" fill="none" stroke="#c8a84e" stroke-width="1.8"/>
+  <circle cx="74" cy="44" r="7" fill="none" stroke="#c8a84e" stroke-width="1.8"/>
+  <line x1="61" y1="44" x2="67" y2="44" stroke="#c8a84e" stroke-width="1.5"/>
+  <!-- Front paws -->
+  <ellipse cx="50" cy="112" rx="8" ry="5" fill="#6a7a86"/>
+  <ellipse cx="78" cy="112" rx="8" ry="5" fill="#6a7a86"/>
+  <!-- Legs -->
+  <path d="M48 100 Q46 108 50 112" stroke="#7a8a96" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M80 100 Q82 108 78 112" stroke="#7a8a96" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- Wise old scarf/collar -->
+  <path d="M42 66 Q64 74 86 66" stroke="#c8a84e" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="64" cy="72" r="4" fill="#c8a84e"/>
+</svg>

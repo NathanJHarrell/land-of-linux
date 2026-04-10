@@ -1,0 +1,294 @@
+{
+  "encounters": [
+    {
+      "id": "locked_gate",
+      "type": "modify_permissions",
+      "creature": "gate_guardian",
+      "creature_name": "Ironclad",
+      "description": "A massive iron gate blocks the castle entrance. The Gate Guardian says only those who can unlock it may pass. Use your Key Ring to change the gate's permissions!",
+      "required_skill": "permissions",
+      "required_command": "chmod",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/etc/castle",
+        "folders": ["gate", "courtyard", "armory"],
+        "target_file": "gate_lock.conf",
+        "target_location": "gate",
+        "randomize_folders": false,
+        "extra_folder_pool": ["stables", "barracks"]
+      },
+      "success": {
+        "xp": { "permissions": 15 },
+        "loot_table": "castle_common",
+        "dialogue": "encounter_locked_gate_success"
+      },
+      "hints": [
+        "The gate is locked tight. Try using your Key Ring to change its permissions!",
+        "Use [cmd]chmod[/cmd] to change who can open the gate file.",
+        "Type [cmd]chmod +x gate_lock.conf[/cmd] to make the gate executable and unlock it!"
+      ]
+    },
+    {
+      "id": "royal_decree",
+      "type": "change_ownership",
+      "creature": "scroll_golem",
+      "creature_name": "Parchment",
+      "description": "A royal decree lies unclaimed on the throne room floor. The Scroll Golem says you must claim ownership of it before it can be read. Use your Deed to take possession!",
+      "required_skill": "permissions",
+      "required_command": "chown",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/etc/castle",
+        "folders": ["throne_room", "treasury", "hall"],
+        "target_file": "decree.txt",
+        "target_location": "throne_room",
+        "randomize_folders": true,
+        "extra_folder_pool": ["chapel", "gallery"]
+      },
+      "success": {
+        "xp": { "permissions": 20 },
+        "loot_table": "castle_common",
+        "dialogue": "encounter_royal_decree_success"
+      },
+      "hints": [
+        "The decree belongs to nobody. Use your Deed to claim it!",
+        "Use [cmd]chown[/cmd] to change who owns the decree file.",
+        "Type [cmd]chown pup decree.txt[/cmd] to make the decree yours!"
+      ]
+    },
+    {
+      "id": "forbidden_library",
+      "type": "elevated_access",
+      "creature": "shadow_knight",
+      "creature_name": "Sir Shade",
+      "description": "The royal library is locked behind a guarded door. Sir Shade says only those with the Crown of authority may enter. Use sudo to gain elevated access!",
+      "required_skill": "permissions",
+      "required_command": "sudo",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/etc/castle",
+        "folders": ["library", "study", "scriptorium"],
+        "target_file": "forbidden_tome.txt",
+        "target_location": "library",
+        "randomize_folders": false,
+        "extra_folder_pool": ["archive", "vault"]
+      },
+      "success": {
+        "xp": { "permissions": 25 },
+        "loot_table": "castle_common",
+        "dialogue": "encounter_forbidden_library_success"
+      },
+      "hints": [
+        "The library door will not budge. You need the Crown's authority!",
+        "Use [cmd]sudo[/cmd] before your command to act with elevated power.",
+        "Type [cmd]sudo cat forbidden_tome.txt[/cmd] to read the book with royal authority!"
+      ]
+    },
+    {
+      "id": "disguise_room",
+      "type": "switch_user",
+      "creature": "key_keeper",
+      "creature_name": "Rattlekeys",
+      "description": "The castle masquerade ball is tonight, but only castle residents may attend. Rattlekeys offers you a magical disguise. Use su to become a different castle resident!",
+      "required_skill": "permissions",
+      "required_command": "su",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/etc/castle",
+        "folders": ["ballroom", "wardrobe", "guest_quarters"],
+        "target_file": "guest_list.conf",
+        "target_location": "ballroom",
+        "randomize_folders": true,
+        "extra_folder_pool": ["kitchen", "cellar"]
+      },
+      "success": {
+        "xp": { "permissions": 25 },
+        "loot_table": "castle_common",
+        "dialogue": "encounter_disguise_room_success"
+      },
+      "hints": [
+        "You are not on the guest list. Try putting on a disguise!",
+        "Use [cmd]su[/cmd] to switch to a different user identity.",
+        "Type [cmd]su steward[/cmd] to become the castle steward and enter the ball!"
+      ]
+    },
+    {
+      "id": "drawbridge_chain",
+      "type": "pipe_commands",
+      "creature": "pipe_sprite",
+      "creature_name": "Glimmer",
+      "description": "The drawbridge mechanism is stuck! Glimmer the Pipe Sprite says two actions must be chained together to lower it. Use a pipe to connect the commands!",
+      "required_skill": "plumbing",
+      "required_command": "pipe",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/etc/castle",
+        "folders": ["drawbridge", "gatehouse", "moat"],
+        "target_file": "chain_mechanism.log",
+        "target_location": "drawbridge",
+        "randomize_folders": false,
+        "extra_folder_pool": ["tower", "ramparts"]
+      },
+      "success": {
+        "xp": { "plumbing": 15 },
+        "loot_table": "castle_common",
+        "dialogue": "encounter_drawbridge_chain_success"
+      },
+      "hints": [
+        "The drawbridge needs two actions linked together. Try using a Tunnel!",
+        "Use the pipe symbol [cmd]|[/cmd] to chain the output of one command into another.",
+        "Type [cmd]cat chain_mechanism.log | grep lower[/cmd] to find the lowering instruction!"
+      ]
+    },
+    {
+      "id": "moat_redirect",
+      "type": "redirect_output",
+      "creature": "pipe_sprite",
+      "creature_name": "Glimmer",
+      "description": "The castle moat has dried up! Glimmer needs you to redirect the water flow from the old channel into a new one. Use redirect to send the flow!",
+      "required_skill": "plumbing",
+      "required_command": "redirect",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/etc/castle",
+        "folders": ["moat", "cistern", "aqueduct"],
+        "target_file": "water_flow.dat",
+        "target_location": "moat",
+        "randomize_folders": true,
+        "extra_folder_pool": ["well", "fountain"]
+      },
+      "success": {
+        "xp": { "plumbing": 20 },
+        "loot_table": "castle_common",
+        "dialogue": "encounter_moat_redirect_success"
+      },
+      "hints": [
+        "The water needs to flow into a new channel. Try using a Funnel!",
+        "Use [cmd]>[/cmd] to redirect output into a file.",
+        "Type [cmd]echo 'water flows' > new_channel.dat[/cmd] to send water to the new channel!"
+      ]
+    },
+    {
+      "id": "scroll_copier",
+      "type": "append_output",
+      "creature": "scroll_golem",
+      "creature_name": "Parchment",
+      "description": "The royal scribe needs to add a new entry to an existing scroll without erasing the old text. Use append to add to the scroll!",
+      "required_skill": "plumbing",
+      "required_command": "append",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/etc/castle",
+        "folders": ["scriptorium", "archive", "records"],
+        "target_file": "royal_scroll.txt",
+        "target_location": "scriptorium",
+        "randomize_folders": false,
+        "extra_folder_pool": ["library", "vault"]
+      },
+      "success": {
+        "xp": { "plumbing": 20 },
+        "loot_table": "castle_common",
+        "dialogue": "encounter_scroll_copier_success"
+      },
+      "hints": [
+        "The scroll already has writing on it. You need to add without erasing!",
+        "Use [cmd]>>[/cmd] to append to a file instead of overwriting it.",
+        "Type [cmd]echo 'new decree' >> royal_scroll.txt[/cmd] to add to the scroll!"
+      ]
+    },
+    {
+      "id": "town_crier",
+      "type": "tee_output",
+      "creature": "scroll_golem",
+      "creature_name": "Parchment",
+      "description": "The town crier must announce a message to the crowd AND record it on a scroll at the same time. Use tee to split the output!",
+      "required_skill": "plumbing",
+      "required_command": "tee",
+      "min_growth_stage": "tiny_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/etc/castle",
+        "folders": ["courtyard", "town_square", "notice_board"],
+        "target_file": "announcement.txt",
+        "target_location": "courtyard",
+        "randomize_folders": true,
+        "extra_folder_pool": ["market", "herald_post"]
+      },
+      "success": {
+        "xp": { "plumbing": 25 },
+        "loot_table": "castle_common",
+        "dialogue": "encounter_town_crier_success"
+      },
+      "hints": [
+        "The message must go to the crowd AND the scroll. Try using a Splitter!",
+        "Use [cmd]tee[/cmd] to send output to both the screen and a file.",
+        "Type [cmd]echo 'Hear ye!' | tee announcement.txt[/cmd] to announce and record at once!"
+      ]
+    },
+    {
+      "id": "dungeon_escape",
+      "type": "multi_step",
+      "creature": "shadow_knight",
+      "creature_name": "Sir Shade",
+      "description": "You are trapped in the castle dungeon! The cell door is locked and only the warden can open it. First change the lock's permissions, then use elevated authority to break free!",
+      "required_skill": "permissions",
+      "required_command": "chmod",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/etc/castle",
+        "folders": ["dungeon", "cells", "warden_office"],
+        "target_file": "cell_door.lock",
+        "target_location": "dungeon",
+        "randomize_folders": false,
+        "extra_folder_pool": ["chains", "guard_room"]
+      },
+      "success": {
+        "xp": { "permissions": 40 },
+        "loot_table": "castle_rare",
+        "dialogue": "encounter_dungeon_escape_success"
+      },
+      "hints": [
+        "The cell door has two locks. You will need both your Key Ring and your Crown!",
+        "First use [cmd]chmod[/cmd] to change the lock permissions, then [cmd]sudo[/cmd] to force it open.",
+        "Type [cmd]chmod +w cell_door.lock[/cmd] then [cmd]sudo rm cell_door.lock[/cmd] to escape!"
+      ]
+    },
+    {
+      "id": "castle_plumbing",
+      "type": "multi_step",
+      "creature": "pipe_sprite",
+      "creature_name": "Glimmer",
+      "description": "The entire castle plumbing system has broken down! Water is flowing everywhere. Chain the pipes together and redirect the overflow to fix it!",
+      "required_skill": "plumbing",
+      "required_command": "pipe",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/etc/castle",
+        "folders": ["pipe_works", "boiler_room", "cistern"],
+        "target_file": "pipe_manifest.conf",
+        "target_location": "pipe_works",
+        "randomize_folders": false,
+        "extra_folder_pool": ["drain", "valve_room"]
+      },
+      "success": {
+        "xp": { "plumbing": 40 },
+        "loot_table": "castle_rare",
+        "dialogue": "encounter_castle_plumbing_success"
+      },
+      "hints": [
+        "The pipes are broken in multiple places. You need Tunnels and Funnels!",
+        "Use [cmd]|[/cmd] to chain commands, then [cmd]>[/cmd] to redirect the final output.",
+        "Type [cmd]cat pipe_manifest.conf | grep active > working_pipes.conf[/cmd] to fix the plumbing!"
+      ]
+    }
+  ]
+}

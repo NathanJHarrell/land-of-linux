@@ -1,0 +1,47 @@
+{
+  "skills": [
+    {
+      "id": "reading",
+      "name": "Reading",
+      "description": "Understanding file contents",
+      "color": "#9B59B6",
+      "icon": "scroll_reader",
+      "milestones": [
+        { "level": 1, "unlock_type": "command", "unlock_id": "cat", "fantasy_name": "Scroll Reader" },
+        { "level": 5, "unlock_type": "command", "unlock_id": "head", "fantasy_name": "Peek Top" },
+        { "level": 5, "unlock_type": "command", "unlock_id": "tail", "fantasy_name": "Peek Bottom" },
+        { "level": 15, "unlock_type": "command", "unlock_id": "less", "fantasy_name": "Slow Reader" },
+        { "level": 25, "unlock_type": "command", "unlock_id": "wc", "fantasy_name": "Counter" },
+        { "level": 25, "unlock_type": "cosmetic", "unlock_id": "reading_glasses" },
+        { "level": 99, "unlock_type": "cape", "unlock_id": "reading_cape" },
+        { "level": 499, "unlock_type": "cape", "unlock_id": "reading_trimmed_cape" },
+        { "level": 999, "unlock_type": "cape", "unlock_id": "reading_mythic_cape" }
+      ],
+      "xp_curve": {
+        "base_xp": 50,
+        "exponent": 1.5
+      }
+    },
+    {
+      "id": "investigation",
+      "name": "Investigation",
+      "description": "Searching within files",
+      "color": "#1ABC9C",
+      "icon": "magnifier",
+      "milestones": [
+        { "level": 1, "unlock_type": "command", "unlock_id": "grep", "fantasy_name": "Magnifier" },
+        { "level": 5, "unlock_type": "command", "unlock_id": "sort", "fantasy_name": "Organizer" },
+        { "level": 15, "unlock_type": "command", "unlock_id": "diff", "fantasy_name": "Comparer" },
+        { "level": 25, "unlock_type": "command", "unlock_id": "uniq", "fantasy_name": "Deduplicator" },
+        { "level": 25, "unlock_type": "cosmetic", "unlock_id": "detective_cap" },
+        { "level": 99, "unlock_type": "cape", "unlock_id": "investigation_cape" },
+        { "level": 499, "unlock_type": "cape", "unlock_id": "investigation_trimmed_cape" },
+        { "level": 999, "unlock_type": "cape", "unlock_id": "investigation_mythic_cape" }
+      ],
+      "xp_curve": {
+        "base_xp": 50,
+        "exponent": 1.5
+      }
+    }
+  ]
+}

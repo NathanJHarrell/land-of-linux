@@ -1,0 +1,97 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/inventory_panel.gd" id="1"]
+
+[node name="InventoryPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Dimmer" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14, 0.11, 0.08, 0.65)
+
+[node name="Panel" type="PanelContainer" parent="Dimmer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 128.0
+offset_top = 54.0
+offset_right = -128.0
+offset_bottom = -54.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Dimmer/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Inventory"
+
+[node name="SummaryLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "Tools, materials, and boss tokens live here."
+autowrap_mode = 3
+
+[node name="CardsScroll" type="ScrollContainer" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SectionVBox" type="VBoxContainer" parent="Dimmer/Panel/VBox/CardsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="ToolsTitle" type="Label" parent="Dimmer/Panel/VBox/CardsScroll/SectionVBox"]
+layout_mode = 2
+text = "Tools"
+theme_override_font_sizes/font_size = 22
+
+[node name="ToolsCards" type="VBoxContainer" parent="Dimmer/Panel/VBox/CardsScroll/SectionVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="MaterialsTitle" type="Label" parent="Dimmer/Panel/VBox/CardsScroll/SectionVBox"]
+layout_mode = 2
+text = "Materials"
+theme_override_font_sizes/font_size = 22
+
+[node name="MaterialsCards" type="VBoxContainer" parent="Dimmer/Panel/VBox/CardsScroll/SectionVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TokensTitle" type="Label" parent="Dimmer/Panel/VBox/CardsScroll/SectionVBox"]
+layout_mode = 2
+text = "Boss Tokens"
+theme_override_font_sizes/font_size = 22
+
+[node name="TokensCards" type="VBoxContainer" parent="Dimmer/Panel/VBox/CardsScroll/SectionVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="CosmeticsTitle" type="Label" parent="Dimmer/Panel/VBox/CardsScroll/SectionVBox"]
+layout_mode = 2
+text = "Cosmetics"
+theme_override_font_sizes/font_size = 22
+
+[node name="CosmeticsCards" type="VBoxContainer" parent="Dimmer/Panel/VBox/CardsScroll/SectionVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="CloseButton" type="Button" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "Close"
+custom_minimum_size = Vector2(0, 48)

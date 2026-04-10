@@ -1,0 +1,10 @@
+{
+  "old_tanglestack": {
+    "id": "old_tanglestack",
+    "name": "Old Tanglestack",
+    "personality": "stubborn, messy, cartoonishly selfish",
+    "problem": "keeps stuffing file-creatures into the wrong folders",
+    "required_command": "mv",
+    "token_item_id": "tanglestack_token"
+  }
+}

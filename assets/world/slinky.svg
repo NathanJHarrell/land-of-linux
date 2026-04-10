@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="90" rx="30" ry="6" fill="#2e3040" opacity="0.15"/>
+  <!-- coiled body -->
+  <path d="M24 80c8-4 14-12 14-20c0-8-8-14-14-10c-6 4-4 14 4 16c8 2 18-4 18-14c0-10-8-16-16-14" stroke="#6a9a40" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- body overlay for depth -->
+  <path d="M24 80c8-4 14-12 14-20c0-8-8-14-14-10" stroke="#80b050" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- head -->
+  <ellipse cx="50" cy="30" rx="12" ry="8" fill="#6a9a40"/>
+  <!-- face pattern -->
+  <ellipse cx="50" cy="32" rx="8" ry="5" fill="#80b050"/>
+  <!-- eyes -->
+  <circle cx="46" cy="28" r="3" fill="#fff9ea"/>
+  <circle cx="56" cy="28" r="3" fill="#fff9ea"/>
+  <circle cx="47" cy="29" r="1.5" fill="#24323d"/>
+  <circle cx="57" cy="29" r="1.5" fill="#24323d"/>
+  <!-- forked tongue -->
+  <path d="M50 36l0 4" stroke="#cc4040" stroke-width="1.5"/>
+  <path d="M50 40l-2 2" stroke="#cc4040" stroke-width="1"/>
+  <path d="M50 40l2 2" stroke="#cc4040" stroke-width="1"/>
+  <!-- pattern scales -->
+  <circle cx="34" cy="56" r="2" fill="#5a8a30" opacity="0.5"/>
+  <circle cx="28" cy="68" r="2" fill="#5a8a30" opacity="0.5"/>
+  <circle cx="40" cy="44" r="1.5" fill="#5a8a30" opacity="0.5"/>
+  <!-- friendly hat -->
+  <rect x="42" y="18" width="16" height="8" rx="2" fill="#d9c177"/>
+  <rect x="38" y="24" width="24" height="3" rx="1" fill="#c4a844"/>
+</svg>

@@ -1,0 +1,67 @@
+{
+  "creatures": [
+    {
+      "id": "squirrel",
+      "name": "Squirrel",
+      "description": "A friendly forest squirrel who tends to misplace things. Always chattering about acorns.",
+      "zone": "home_forest",
+      "sprite": "creatures/squirrel",
+      "dialogue_pool": ["squirrel_greeting_01", "squirrel_greeting_02"],
+      "associated_skills": ["scouting", "pathfinding"]
+    },
+    {
+      "id": "rabbit",
+      "name": "Rabbit",
+      "description": "A soft, bouncy rabbit who loves hopping between folders. Great at finding cozy spots.",
+      "zone": "home_forest",
+      "sprite": "creatures/rabbit",
+      "dialogue_pool": ["rabbit_greeting_01", "rabbit_greeting_02"],
+      "associated_skills": ["pathfinding", "construction"]
+    },
+    {
+      "id": "owl",
+      "name": "Owl",
+      "description": "A wise little owl who stays up late reading file names by moonlight.",
+      "zone": "home_forest",
+      "sprite": "creatures/owl",
+      "dialogue_pool": ["owl_greeting_01", "owl_greeting_02"],
+      "associated_skills": ["scouting", "crafting"]
+    },
+    {
+      "id": "raccoon",
+      "name": "Raccoon",
+      "description": "A clever raccoon who loves to organize things. Sometimes reorganizes them a bit too much.",
+      "zone": "home_forest",
+      "sprite": "creatures/raccoon",
+      "dialogue_pool": ["raccoon_greeting_01", "raccoon_greeting_02"],
+      "associated_skills": ["crafting", "construction"]
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "description": "A playful fox who hides things in tricky places and loves a good treasure hunt.",
+      "zone": "home_forest",
+      "sprite": "creatures/fox",
+      "dialogue_pool": ["fox_greeting_01", "fox_greeting_02"],
+      "associated_skills": ["pathfinding", "scouting"]
+    },
+    {
+      "id": "hedgehog",
+      "name": "Hedgehog",
+      "description": "A tiny hedgehog who carries little leaf-notes and always needs help tidying up.",
+      "zone": "home_forest",
+      "sprite": "creatures/hedgehog",
+      "dialogue_pool": ["hedgehog_greeting_01", "hedgehog_greeting_02"],
+      "associated_skills": ["construction", "crafting"]
+    },
+    {
+      "id": "deer",
+      "name": "Deer",
+      "description": "A gentle fawn named Fern who loves exploring hidden clearings and secret paths.",
+      "zone": "home_forest",
+      "sprite": "creatures/deer",
+      "dialogue_pool": ["deer_greeting_01", "deer_greeting_02"],
+      "associated_skills": ["pathfinding", "scouting"]
+    }
+  ]
+}

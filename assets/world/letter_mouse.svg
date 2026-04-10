@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Shadow -->
+  <ellipse cx="64" cy="118" rx="26" ry="8" fill="#000" opacity="0.12"/>
+  <!-- Body -->
+  <ellipse cx="64" cy="82" rx="22" ry="28" fill="#c4b09a"/>
+  <!-- Belly -->
+  <ellipse cx="64" cy="90" rx="14" ry="18" fill="#f0e6d6"/>
+  <!-- Head -->
+  <circle cx="64" cy="48" r="22" fill="#c4b09a"/>
+  <!-- Left ear outer -->
+  <circle cx="42" cy="30" r="14" fill="#c4b09a"/>
+  <!-- Left ear inner -->
+  <circle cx="42" cy="30" r="9" fill="#f2b8b8"/>
+  <!-- Right ear outer -->
+  <circle cx="86" cy="30" r="14" fill="#c4b09a"/>
+  <!-- Right ear inner -->
+  <circle cx="86" cy="30" r="9" fill="#f2b8b8"/>
+  <!-- Snout -->
+  <ellipse cx="64" cy="56" rx="10" ry="7" fill="#f0e6d6"/>
+  <!-- Nose -->
+  <ellipse cx="64" cy="52" rx="3.5" ry="2.5" fill="#e87d7d"/>
+  <!-- Eyes -->
+  <circle cx="54" cy="44" r="3.5" fill="#2a1f14"/>
+  <circle cx="74" cy="44" r="3.5" fill="#2a1f14"/>
+  <!-- Eye highlights -->
+  <circle cx="55.5" cy="43" r="1.2" fill="#fff"/>
+  <circle cx="75.5" cy="43" r="1.2" fill="#fff"/>
+  <!-- Whiskers left -->
+  <line x1="42" y1="54" x2="24" y2="50" stroke="#8a7560" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="42" y1="56" x2="24" y2="58" stroke="#8a7560" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Whiskers right -->
+  <line x1="86" y1="54" x2="104" y2="50" stroke="#8a7560" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="86" y1="56" x2="104" y2="58" stroke="#8a7560" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Mouth -->
+  <path d="M60 58 Q64 62 68 58" stroke="#8a7560" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <!-- Left arm -->
+  <path d="M46 78 Q38 88 44 96" stroke="#c4b09a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- Right arm -->
+  <path d="M82 78 Q90 88 84 96" stroke="#c4b09a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- Feet -->
+  <ellipse cx="52" cy="110" rx="8" ry="5" fill="#b09880"/>
+  <ellipse cx="76" cy="110" rx="8" ry="5" fill="#b09880"/>
+  <!-- Letter/envelope held in front -->
+  <rect x="48" y="88" width="32" height="22" rx="2" fill="#fffbe6" stroke="#c8a84e" stroke-width="1.5"/>
+  <!-- Envelope flap -->
+  <path d="M48 88 L64 100 L80 88" fill="none" stroke="#c8a84e" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Tail -->
+  <path d="M64 110 Q80 120 90 108 Q96 100 92 94" stroke="#b09880" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 56">
+  <!-- Table shadow -->
+  <ellipse cx="40" cy="52" rx="30" ry="4" fill="#000" opacity="0.1"/>
+  <!-- Table legs -->
+  <rect x="10" y="24" width="6" height="28" rx="1" fill="#5c3a1e"/>
+  <rect x="64" y="24" width="6" height="28" rx="1" fill="#5c3a1e"/>
+  <!-- Table top (warm wood) -->
+  <rect x="4" y="16" width="72" height="12" rx="3" fill="#8b6542"/>
+  <rect x="6" y="18" width="68" height="8" rx="2" fill="#a07850"/>
+  <!-- Wood grain lines -->
+  <line x1="12" y1="22" x2="68" y2="22" stroke="#96704a" stroke-width="0.8" opacity="0.5"/>
+  <!-- Items on table: plate -->
+  <ellipse cx="30" cy="16" rx="8" ry="3" fill="#e8e0d0"/>
+  <ellipse cx="30" cy="15" rx="6" ry="2" fill="#f5f0e6"/>
+  <!-- Cup -->
+  <rect x="48" y="8" width="8" height="10" rx="2" fill="#c4956a"/>
+  <rect x="49" y="9" width="6" height="6" rx="1" fill="#8b5e3c"/>
+  <!-- Cup handle -->
+  <path d="M56 11 Q60 13 56 17" fill="none" stroke="#c4956a" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,248 @@
+{
+  "quests": [
+    {
+      "id": "castle_intro_01",
+      "title": "The Locked Gate",
+      "description": "The great gate of Config Castle looms before you, sealed shut by ancient permissions. The Castle Steward says you must learn to use the Key Ring to unlock it.",
+      "chain": "castle_intro",
+      "chain_index": 0,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "chmod",
+          "count": 1,
+          "description": "Use your Key Ring to unlock the castle gate"
+        }
+      ],
+      "rewards": {
+        "xp": { "permissions": 25 },
+        "items": [{ "id": "key_ring", "rarity": "common" }]
+      },
+      "next_quest": "castle_intro_02",
+      "dialogue_start": "quest_castle_intro_01_start",
+      "dialogue_complete": "quest_castle_intro_01_complete"
+    },
+    {
+      "id": "castle_intro_02",
+      "title": "Claiming Your Room",
+      "description": "You have entered the castle, but you need a room of your own. The Steward points to an unclaimed chamber. Use the Deed to take ownership!",
+      "chain": "castle_intro",
+      "chain_index": 1,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "chown",
+          "count": 1,
+          "description": "Use your Deed to claim ownership of a room"
+        }
+      ],
+      "rewards": {
+        "xp": { "permissions": 30 },
+        "items": [{ "id": "deed", "rarity": "common" }]
+      },
+      "next_quest": "castle_intro_03",
+      "dialogue_start": "quest_castle_intro_02_start",
+      "dialogue_complete": "quest_castle_intro_02_complete"
+    },
+    {
+      "id": "castle_intro_03",
+      "title": "The Royal Library",
+      "description": "The castle library holds forbidden knowledge, accessible only to those with royal authority. The Steward entrusts you with the Crown of sudo.",
+      "chain": "castle_intro",
+      "chain_index": 2,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "sudo",
+          "count": 1,
+          "description": "Use the Crown to access the forbidden library"
+        }
+      ],
+      "rewards": {
+        "xp": { "permissions": 35 },
+        "items": [{ "id": "crown", "rarity": "common" }]
+      },
+      "next_quest": "castle_intro_04",
+      "dialogue_start": "quest_castle_intro_03_start",
+      "dialogue_complete": "quest_castle_intro_03_complete"
+    },
+    {
+      "id": "castle_intro_04",
+      "title": "The Masquerade",
+      "description": "A grand masquerade ball is held in the castle ballroom, but only residents may attend. Use the Disguise to switch your identity and slip in!",
+      "chain": "castle_intro",
+      "chain_index": 3,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "su",
+          "count": 1,
+          "description": "Use the Disguise to attend the masquerade as a castle resident"
+        }
+      ],
+      "rewards": {
+        "xp": { "permissions": 35 },
+        "items": [{ "id": "disguise", "rarity": "common" }]
+      },
+      "next_quest": "castle_intro_05",
+      "dialogue_start": "quest_castle_intro_04_start",
+      "dialogue_complete": "quest_castle_intro_04_complete"
+    },
+    {
+      "id": "castle_intro_05",
+      "title": "The Water Works",
+      "description": "Deep beneath the castle, the Pipe Master tends the water works. He needs your help chaining two pipes together to restore the flow. Learn the Tunnel!",
+      "chain": "castle_intro",
+      "chain_index": 4,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "pipe",
+          "count": 1,
+          "description": "Use a Tunnel to chain two commands together"
+        }
+      ],
+      "rewards": {
+        "xp": { "plumbing": 25 },
+        "items": [{ "id": "tunnel", "rarity": "common" }]
+      },
+      "next_quest": "castle_intro_06",
+      "dialogue_start": "quest_castle_intro_05_start",
+      "dialogue_complete": "quest_castle_intro_05_complete"
+    },
+    {
+      "id": "castle_intro_06",
+      "title": "Redirecting the Flow",
+      "description": "The Pipe Master shows you a broken aqueduct. Water is spilling onto the floor! Use a Funnel to redirect the flow into a proper channel.",
+      "chain": "castle_intro",
+      "chain_index": 5,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "redirect",
+          "count": 1,
+          "description": "Use a Funnel to redirect the water flow"
+        }
+      ],
+      "rewards": {
+        "xp": { "plumbing": 30 },
+        "items": [{ "id": "funnel", "rarity": "common" }]
+      },
+      "next_quest": "castle_intro_07",
+      "dialogue_start": "quest_castle_intro_06_start",
+      "dialogue_complete": "quest_castle_intro_06_complete"
+    },
+    {
+      "id": "castle_intro_07",
+      "title": "The Royal Archives",
+      "description": "The castle archivist needs new entries added to the royal records without erasing the old ones. Use the Dropper to append new text!",
+      "chain": "castle_intro",
+      "chain_index": 6,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "append",
+          "count": 1,
+          "description": "Use a Dropper to add to the royal archive scroll"
+        }
+      ],
+      "rewards": {
+        "xp": { "plumbing": 30 },
+        "items": [{ "id": "dropper", "rarity": "common" }]
+      },
+      "next_quest": "castle_intro_08",
+      "dialogue_start": "quest_castle_intro_07_start",
+      "dialogue_complete": "quest_castle_intro_07_complete"
+    },
+    {
+      "id": "castle_intro_08",
+      "title": "Town Crier Duty",
+      "description": "The castle needs a town crier! You must announce a royal message to the crowd while also recording it on a scroll. Use the Splitter to do both at once!",
+      "chain": "castle_intro",
+      "chain_index": 7,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "tee",
+          "count": 1,
+          "description": "Use a Splitter to announce and record a message"
+        }
+      ],
+      "rewards": {
+        "xp": { "plumbing": 35 },
+        "items": [{ "id": "splitter", "rarity": "common" }]
+      },
+      "next_quest": "castle_intro_09",
+      "dialogue_start": "quest_castle_intro_08_start",
+      "dialogue_complete": "quest_castle_intro_08_complete"
+    },
+    {
+      "id": "castle_intro_09",
+      "title": "The Dungeon",
+      "description": "A friend has been locked in the dungeon! The cell door has double locks. You must combine your Key Ring and Crown to break them free.",
+      "chain": "castle_intro",
+      "chain_index": 8,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "chmod",
+          "count": 1,
+          "description": "Use your Key Ring to change the cell door permissions"
+        },
+        {
+          "type": "use_command",
+          "command": "sudo",
+          "count": 1,
+          "description": "Use the Crown to force the door open"
+        }
+      ],
+      "rewards": {
+        "xp": { "permissions": 50 },
+        "items": [{ "id": "castle_stone", "rarity": "common" }]
+      },
+      "next_quest": "castle_intro_10",
+      "dialogue_start": "quest_castle_intro_09_start",
+      "dialogue_complete": "quest_castle_intro_09_complete"
+    },
+    {
+      "id": "castle_intro_10",
+      "title": "The Stone Gargoyle",
+      "description": "The Stone Gargoyle King awakens atop the highest tower! To defeat it, you must use everything you have learned. Unlock its defenses, claim its power, chain your attacks, and redirect its energy!",
+      "chain": "castle_intro",
+      "chain_index": 9,
+      "objectives": [
+        {
+          "type": "use_command",
+          "command": "chmod",
+          "count": 1,
+          "description": "Unlock the gargoyle's stone shell"
+        },
+        {
+          "type": "use_command",
+          "command": "sudo",
+          "count": 1,
+          "description": "Use royal authority to weaken its enchantment"
+        },
+        {
+          "type": "use_command",
+          "command": "pipe",
+          "count": 1,
+          "description": "Chain your attacks together"
+        },
+        {
+          "type": "use_command",
+          "command": "redirect",
+          "count": 1,
+          "description": "Redirect the gargoyle's energy into the castle wards"
+        }
+      ],
+      "rewards": {
+        "xp": { "permissions": 75, "plumbing": 75 },
+        "items": [{ "id": "gargoyle_token", "rarity": "legendary" }]
+      },
+      "next_quest": null,
+      "dialogue_start": "quest_castle_intro_10_start",
+      "dialogue_complete": "quest_castle_intro_10_complete"
+    }
+  ]
+}

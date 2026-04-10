@@ -1,0 +1,76 @@
+{
+  "expeditions": [
+    {
+      "id": "shallow_marsh",
+      "name": "Shallow Marsh",
+      "description": "A calm, shallow area of the swamp where the water barely reaches your paws. The logs here are easy to read. A perfect first expedition!",
+      "min_growth_stage": "young_pup",
+      "encounter_count": { "min": 3, "max": 3 },
+      "encounter_pool": [
+        "frog_lost_in_logs",
+        "turtle_morning_news",
+        "snake_tail_reader",
+        "heron_clue_search"
+      ],
+      "directory_tree_config": {
+        "depth": { "min": 1, "max": 2 },
+        "breadth": { "min": 2, "max": 3 },
+        "include_hidden": false
+      },
+      "completion_rewards": {
+        "xp_multiplier": 1.25,
+        "bonus_loot_table": "swamp_expedition_bonus"
+      }
+    },
+    {
+      "id": "deep_bog",
+      "name": "Deep Bog",
+      "description": "The water is darker here and the fog is thicker. Log files are longer and the clues are harder to find. Bring your best tools!",
+      "min_growth_stage": "young_pup",
+      "encounter_count": { "min": 4, "max": 4 },
+      "encounter_pool": [
+        "turtle_long_history",
+        "salamander_counter",
+        "heron_clue_search",
+        "frog_sort_names",
+        "dragonfly_compare",
+        "snake_dedup"
+      ],
+      "directory_tree_config": {
+        "depth": { "min": 2, "max": 3 },
+        "breadth": { "min": 2, "max": 4 },
+        "include_hidden": false
+      },
+      "completion_rewards": {
+        "xp_multiplier": 1.5,
+        "bonus_loot_table": "swamp_expedition_bonus"
+      }
+    },
+    {
+      "id": "ancient_swamp_heart",
+      "name": "Ancient Swamp Heart",
+      "description": "The deepest, oldest part of the swamp. Ancient log trees tower overhead and strange lights flicker in the fog. The Swamp Guardian awaits those brave enough to enter!",
+      "min_growth_stage": "brave_dog",
+      "encounter_count": { "min": 5, "max": 5 },
+      "encounter_pool": [
+        "frog_lost_in_logs",
+        "turtle_long_history",
+        "salamander_counter",
+        "heron_clue_search",
+        "frog_sort_names",
+        "dragonfly_compare",
+        "snake_dedup",
+        "salamander_investigation"
+      ],
+      "directory_tree_config": {
+        "depth": { "min": 3, "max": 4 },
+        "breadth": { "min": 2, "max": 4 },
+        "include_hidden": false
+      },
+      "completion_rewards": {
+        "xp_multiplier": 2.0,
+        "bonus_loot_table": "swamp_boss"
+      }
+    }
+  ]
+}

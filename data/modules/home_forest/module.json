@@ -1,0 +1,27 @@
+{
+  "id": "home_forest",
+  "name": "Home Folder Forest",
+  "version": "1.0",
+  "zone": {
+    "fantasy_name": "Home Folder Forest",
+    "real_path": "/home"
+  },
+  "required_modules": [],
+  "skills_introduced": ["pathfinding", "scouting", "construction", "crafting"],
+  "commands_introduced": ["pwd", "ls", "cd", "mv", "touch", "mkdir", "cp", "rm"],
+  "level_range": {
+    "min": 1,
+    "max": 30
+  },
+  "content": {
+    "skills": "res://data/modules/home_forest/skills.json",
+    "quests": "res://data/modules/home_forest/quests.json",
+    "dialogue": "res://data/modules/home_forest/dialogue.json",
+    "encounters": "res://data/modules/home_forest/encounters.json",
+    "creatures": "res://data/modules/home_forest/creatures.json",
+    "items": "res://data/modules/home_forest/items.json",
+    "world": "res://data/modules/home_forest/world.json",
+    "missions": "res://data/modules/home_forest/missions.json",
+    "expeditions": "res://data/modules/home_forest/expeditions.json"
+  }
+}

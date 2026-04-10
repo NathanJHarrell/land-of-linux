@@ -1,0 +1,398 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/config_castle.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/world/player_character.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/ui/parent_helper_panel.tscn" id="3"]
+[ext_resource type="Texture2D" path="res://assets/world/gate_home_forest.svg" id="gate_home"]
+[ext_resource type="Texture2D" path="res://assets/world/gate_log_swamp.svg" id="gate_swamp"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 42.0
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 38.0
+
+[sub_resource type="CircleShape2D" id="4"]
+radius = 36.0
+
+[sub_resource type="CircleShape2D" id="5"]
+radius = 32.0
+
+[node name="ConfigCastle" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Hotspots" type="Node2D" parent="."]
+
+[node name="StewardHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(416, 224)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/StewardHotspot"]
+shape = SubResource("1")
+
+[node name="NameLabel" type="Label" parent="Hotspots/StewardHotspot"]
+position = Vector2(-62, 44)
+text = "Castle Steward"
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.900, 0.870, 0.820, 1)
+
+[node name="PipeMasterHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(416, 224)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/PipeMasterHotspot"]
+shape = SubResource("1")
+
+[node name="NameLabel" type="Label" parent="Hotspots/PipeMasterHotspot"]
+position = Vector2(-52, 44)
+text = "Pipe Master"
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.900, 0.870, 0.820, 1)
+
+[node name="GuideTerminalHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(672, 288)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/GuideTerminalHotspot"]
+shape = SubResource("2")
+
+[node name="NameLabel" type="Label" parent="Hotspots/GuideTerminalHotspot"]
+position = Vector2(-58, 44)
+text = "Guide Terminal"
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.900, 0.870, 0.820, 1)
+
+[node name="CreatureHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(864, 416)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/CreatureHotspot"]
+shape = SubResource("2")
+
+[node name="NameLabel" type="Label" parent="Hotspots/CreatureHotspot"]
+position = Vector2(-44, 46)
+text = "Gate Guardian\nNeeds chmod"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.900, 0.870, 0.820, 1)
+
+[node name="BossHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(288, 416)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/BossHotspot"]
+shape = SubResource("1")
+
+[node name="NameLabel" type="Label" parent="Hotspots/BossHotspot"]
+position = Vector2(-72, 58)
+text = "Stone Gargoyle King"
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.900, 0.870, 0.820, 1)
+
+[node name="CastleGateHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(640, 500)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/CastleGateHotspot"]
+shape = SubResource("4")
+
+[node name="ThroneRoomHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(400, 180)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/ThroneRoomHotspot"]
+shape = SubResource("4")
+
+[node name="LibraryHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(200, 150)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/LibraryHotspot"]
+shape = SubResource("4")
+
+[node name="DungeonHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(900, 400)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/DungeonHotspot"]
+shape = SubResource("4")
+
+[node name="PipeWorksHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(180, 380)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/PipeWorksHotspot"]
+shape = SubResource("4")
+
+[node name="HomeGateHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(160, 960)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/HomeGateHotspot"]
+shape = SubResource("5")
+
+[node name="Sprite" type="Sprite2D" parent="Hotspots/HomeGateHotspot"]
+texture = ExtResource("gate_home")
+scale = Vector2(0.55, 0.55)
+position = Vector2(0, -16)
+
+[node name="NameLabel" type="Label" parent="Hotspots/HomeGateHotspot"]
+position = Vector2(-40, -48)
+text = "/home
+Home Forest"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.900, 0.870, 0.820, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.04, 1)
+theme_override_constants/outline_size = 5
+
+[node name="VarGateHotspot" type="Area2D" parent="Hotspots"]
+position = Vector2(1760, 960)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hotspots/VarGateHotspot"]
+shape = SubResource("5")
+
+[node name="Sprite" type="Sprite2D" parent="Hotspots/VarGateHotspot"]
+texture = ExtResource("gate_swamp")
+scale = Vector2(0.55, 0.55)
+position = Vector2(0, -16)
+
+[node name="NameLabel" type="Label" parent="Hotspots/VarGateHotspot"]
+position = Vector2(-40, -48)
+text = "/var
+Log Swamp"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.900, 0.870, 0.820, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.04, 1)
+theme_override_constants/outline_size = 5
+
+[node name="Player" parent="." instance=ExtResource("2")]
+position = Vector2(640, 600)
+
+[node name="HUDLayer" type="CanvasLayer" parent="."]
+
+[node name="HUDMargin" type="MarginContainer" parent="HUDLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 22.0
+offset_top = 18.0
+offset_right = -22.0
+offset_bottom = -18.0
+
+[node name="HUDVBox" type="VBoxContainer" parent="HUDLayer/HUDMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HeaderPanel" type="PanelContainer" parent="HUDLayer/HUDMargin/HUDVBox"]
+layout_mode = 2
+
+[node name="HeaderBox" type="VBoxContainer" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="HeaderTopRow" type="HBoxContainer" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel/HeaderBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="RegionLabel" type="Label" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel/HeaderBox/HeaderTopRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Config Castle"
+
+[node name="HeaderSpacer" type="Control" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel/HeaderBox/HeaderTopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TogglePanelsButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel/HeaderBox/HeaderTopRow"]
+layout_mode = 2
+text = "Show Panels"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="QuestsMiniButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel/HeaderBox/HeaderTopRow"]
+layout_mode = 2
+text = "Quests"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="InventoryMiniButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel/HeaderBox/HeaderTopRow"]
+layout_mode = 2
+text = "Inventory"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="SkillsMiniButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel/HeaderBox/HeaderTopRow"]
+layout_mode = 2
+text = "Skills"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="SaveMiniButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel/HeaderBox/HeaderTopRow"]
+layout_mode = 2
+text = "Save"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="MenuMiniButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel/HeaderBox/HeaderTopRow"]
+layout_mode = 2
+text = "Menu"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="PathLabel" type="Label" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel/HeaderBox"]
+layout_mode = 2
+text = "Current path: /etc"
+
+[node name="CompactStatusLabel" type="Label" parent="HUDLayer/HUDMargin/HUDVBox/HeaderPanel/HeaderBox"]
+layout_mode = 2
+text = "Click the castle courtyard to walk. Open panels for quest details and extra buttons."
+autowrap_mode = 3
+
+[node name="BodyRow" type="HBoxContainer" parent="HUDLayer/HUDMargin/HUDVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+visible = false
+
+[node name="QuestPanel" type="PanelContainer" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_minimum_size = Vector2(320, 0)
+
+[node name="QuestBox" type="VBoxContainer" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/QuestPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="QuestTitle" type="Label" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/QuestPanel/QuestBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Castle Quests"
+
+[node name="QuestLabel" type="Label" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/QuestPanel/QuestBox"]
+layout_mode = 2
+text = "Quest details appear here."
+autowrap_mode = 3
+size_flags_vertical = 3
+
+[node name="CenterColumn" type="VBoxContainer" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+custom_minimum_size = Vector2(360, 0)
+
+[node name="InfoPanel" type="PanelContainer" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="InfoBox" type="VBoxContainer" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/InfoPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="InfoTitle" type="Label" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/InfoPanel/InfoBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Now Happening"
+
+[node name="InfoLabel" type="Label" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/InfoPanel/InfoBox"]
+layout_mode = 2
+text = "Click the courtyard to walk. Click a character or terminal to interact."
+autowrap_mode = 3
+size_flags_vertical = 3
+
+[node name="ActionPanel" type="PanelContainer" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ActionBox" type="VBoxContainer" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TalkButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Talk to Castle Steward"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="PipeMasterButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Talk to Pipe Master"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="GuideTerminalButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Open Guide Terminal"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="CreatureButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Help Current Creature"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="BossButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Face Stone Gargoyle King"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="WorkshopButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Command Workshop Locked"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="MissionBoardButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Mission Board Locked"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="ExpeditionButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Expeditions Locked"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="QuestButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Open Quest Journal"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="InventoryButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Open Inventory"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="SkillsButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Open Skills"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="SaveButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Save Checkpoint"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="ParentHelperButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Toggle Parent Helper"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="MenuButton" type="Button" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/ActionPanel/ActionBox"]
+layout_mode = 2
+text = "Return to Menu"
+custom_minimum_size = Vector2(0, 42)
+
+[node name="StatsPanel" type="PanelContainer" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="StatsBox" type="VBoxContainer" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/StatsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StatsTitle" type="Label" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/StatsPanel/StatsBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Progress"
+
+[node name="StatsLabel" type="Label" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/CenterColumn/StatsPanel/StatsBox"]
+layout_mode = 2
+text = "Stats appear here."
+autowrap_mode = 3
+size_flags_vertical = 3
+
+[node name="RightColumn" type="VBoxContainer" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow"]
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(280, 0)
+
+[node name="ParentHelperPanel" parent="HUDLayer/HUDMargin/HUDVBox/BodyRow/RightColumn" instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="ModalLayer" type="Control" parent="HUDLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2

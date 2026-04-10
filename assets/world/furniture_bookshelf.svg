@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 96">
+  <!-- Bookshelf frame (dark wood) -->
+  <rect x="2" y="2" width="60" height="92" rx="3" fill="#4a2e14"/>
+  <rect x="4" y="4" width="56" height="88" rx="2" fill="#5c3a1e"/>
+  <!-- Shelf dividers -->
+  <rect x="4" y="28" width="56" height="4" fill="#4a2e14"/>
+  <rect x="4" y="56" width="56" height="4" fill="#4a2e14"/>
+  <!-- Top shelf books -->
+  <rect x="8" y="8" width="8" height="18" rx="1" fill="#c44040"/>
+  <rect x="17" y="10" width="7" height="16" rx="1" fill="#4488cc"/>
+  <rect x="25" y="7" width="9" height="19" rx="1" fill="#44aa66"/>
+  <rect x="35" y="9" width="7" height="17" rx="1" fill="#cc8844"/>
+  <rect x="43" y="8" width="8" height="18" rx="1" fill="#8866aa"/>
+  <rect x="52" y="11" width="6" height="15" rx="1" fill="#cc6688"/>
+  <!-- Middle shelf books -->
+  <rect x="8" y="34" width="10" height="20" rx="1" fill="#ddaa44"/>
+  <rect x="19" y="36" width="7" height="18" rx="1" fill="#44aaaa"/>
+  <rect x="27" y="33" width="8" height="21" rx="1" fill="#aa4466"/>
+  <rect x="36" y="35" width="9" height="19" rx="1" fill="#6688cc"/>
+  <!-- Bookend / ornament -->
+  <circle cx="52" cy="46" r="5" fill="#c4956a"/>
+  <circle cx="52" cy="46" r="3" fill="#dab088"/>
+  <!-- Bottom shelf items -->
+  <rect x="8" y="62" width="12" height="26" rx="1" fill="#88aa44"/>
+  <rect x="21" y="64" width="8" height="24" rx="1" fill="#cc6644"/>
+  <rect x="30" y="63" width="10" height="25" rx="1" fill="#4466aa"/>
+  <!-- Scroll/rolled paper -->
+  <rect x="44" y="72" width="14" height="8" rx="4" fill="#f5e6c8"/>
+  <circle cx="44" cy="76" r="4" fill="#e8d4b0"/>
+  <circle cx="58" cy="76" r="4" fill="#e8d4b0"/>
+</svg>

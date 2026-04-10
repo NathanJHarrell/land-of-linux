@@ -1,0 +1,58 @@
+{
+  "creatures": [
+    {
+      "id": "frog",
+      "name": "Frog",
+      "description": "A cheerful swamp frog who keeps a diary of everything that happens in the bog. Always croaking about the latest news.",
+      "zone": "log_swamp",
+      "sprite": "creatures/frog",
+      "dialogue_pool": ["frog_greeting_01", "frog_greeting_02"],
+      "associated_skills": ["reading", "investigation"]
+    },
+    {
+      "id": "turtle",
+      "name": "Turtle",
+      "description": "A patient old turtle who reads every log file from start to finish. Never in a hurry, always thorough.",
+      "zone": "log_swamp",
+      "sprite": "creatures/turtle",
+      "dialogue_pool": ["turtle_greeting_01", "turtle_greeting_02"],
+      "associated_skills": ["reading"]
+    },
+    {
+      "id": "salamander",
+      "name": "Salamander",
+      "description": "A bright orange salamander who loves counting things. Knows exactly how many lily pads are in each pond.",
+      "zone": "log_swamp",
+      "sprite": "creatures/salamander",
+      "dialogue_pool": ["salamander_greeting_01", "salamander_greeting_02"],
+      "associated_skills": ["reading", "investigation"]
+    },
+    {
+      "id": "heron",
+      "name": "Heron",
+      "description": "A tall, graceful heron who stands perfectly still while sorting through records. Has an eye for detail.",
+      "zone": "log_swamp",
+      "sprite": "creatures/heron",
+      "dialogue_pool": ["heron_greeting_01", "heron_greeting_02"],
+      "associated_skills": ["investigation"]
+    },
+    {
+      "id": "dragonfly",
+      "name": "Dragonfly",
+      "description": "A shimmering dragonfly who zips through the swamp looking for differences. Nothing escapes those big compound eyes.",
+      "zone": "log_swamp",
+      "sprite": "creatures/dragonfly",
+      "dialogue_pool": ["dragonfly_greeting_01", "dragonfly_greeting_02"],
+      "associated_skills": ["investigation"]
+    },
+    {
+      "id": "snake",
+      "name": "Snake",
+      "description": "A friendly garden snake who coils around log files and reads them from tail to head. Loves a good mystery.",
+      "zone": "log_swamp",
+      "sprite": "creatures/snake",
+      "dialogue_pool": ["snake_greeting_01", "snake_greeting_02"],
+      "associated_skills": ["reading", "investigation"]
+    }
+  ]
+}

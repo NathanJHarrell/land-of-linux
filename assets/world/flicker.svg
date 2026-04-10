@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- glow -->
+  <circle cx="50" cy="50" r="30" fill="#f0e880" opacity="0.15"/>
+  <!-- shadow -->
+  <ellipse cx="50" cy="92" rx="14" ry="5" fill="#2e3040" opacity="0.12"/>
+  <!-- wings -->
+  <ellipse cx="32" cy="50" rx="10" ry="16" fill="#88c8e0" opacity="0.5" transform="rotate(-20 32 50)"/>
+  <ellipse cx="68" cy="50" rx="10" ry="16" fill="#88c8e0" opacity="0.5" transform="rotate(20 68 50)"/>
+  <!-- body -->
+  <ellipse cx="50" cy="58" rx="10" ry="16" fill="#2a2a3a"/>
+  <!-- light-up abdomen -->
+  <ellipse cx="50" cy="68" rx="7" ry="8" fill="#d0e840"/>
+  <ellipse cx="50" cy="68" rx="5" ry="6" fill="#f0ff80"/>
+  <!-- head -->
+  <circle cx="50" cy="38" r="10" fill="#2a2a3a"/>
+  <!-- antennae -->
+  <path d="M44 30c-4-8-8-10-6-14" stroke="#2a2a3a" stroke-width="1.5" fill="none"/>
+  <circle cx="38" cy="16" r="2" fill="#f0e880"/>
+  <path d="M56 30c4-8 8-10 6-14" stroke="#2a2a3a" stroke-width="1.5" fill="none"/>
+  <circle cx="62" cy="16" r="2" fill="#f0e880"/>
+  <!-- eyes -->
+  <circle cx="46" cy="36" r="3" fill="#f0e880"/>
+  <circle cx="54" cy="36" r="3" fill="#f0e880"/>
+  <circle cx="46" cy="36" r="1.5" fill="#24323d"/>
+  <circle cx="54" cy="36" r="1.5" fill="#24323d"/>
+  <!-- smile -->
+  <path d="M47 42c2 2 5 2 7 0" stroke="#f0e880" stroke-width="1" stroke-linecap="round" fill="none"/>
+  <!-- tiny legs -->
+  <line x1="44" y1="72" x2="42" y2="82" stroke="#2a2a3a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="56" y1="72" x2="58" y2="82" stroke="#2a2a3a" stroke-width="2" stroke-linecap="round"/>
+</svg>

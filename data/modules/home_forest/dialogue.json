@@ -1,0 +1,356 @@
+{
+  "elder_owl_default": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Hoo hoo! Welcome, little pup. The forest has been waiting for someone with curious paws."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "I am Elder Owl, keeper of the Home Folder Forest. Let me teach you the tools of this land."
+    }
+  ],
+
+  "quest_forest_intro_01_start": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Every great adventure starts with one question: Where am I?"
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "Take this Compass. It tells you the name of the path you are standing on."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "Try using [cmd]pwd[/cmd] now. It stands for Print Working Directory. Fancy words for 'show me where I am!'"
+    }
+  ],
+  "quest_forest_intro_01_complete": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Wonderful! You found your path. Now you will never be truly lost."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "The Compass is yours to keep. Use it whenever you feel turned around."
+    }
+  ],
+
+  "quest_forest_intro_02_start": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Knowing where you are is great, but what about what is around you?"
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "These Binoculars let you peek at everything in a folder. Try [cmd]ls[/cmd] to look around!"
+    }
+  ],
+  "quest_forest_intro_02_complete": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Look at all those folders and files! The forest is full of interesting things."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "Your Binoculars will show you something new every time you look."
+    }
+  ],
+
+  "quest_forest_intro_03_start": [
+    {
+      "speaker": "Elder Owl",
+      "text": "See those paths leading into the trees? Each one goes to a different folder."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "This Door lets you walk to any folder. Try [cmd]cd Documents[/cmd] to visit the Documents clearing!"
+    }
+  ],
+  "quest_forest_intro_03_complete": [
+    {
+      "speaker": "Elder Owl",
+      "text": "You did it! You walked right through the Door into Documents."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "You are a natural explorer, little pup."
+    }
+  ],
+
+  "quest_forest_intro_04_start": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Now that you are in Documents, use your Binoculars again. What do you see in here?"
+    }
+  ],
+  "quest_forest_intro_04_complete": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Every folder has its own treasures inside. The more you look, the more you learn!"
+    }
+  ],
+
+  "quest_forest_intro_05_start": [
+    {
+      "speaker": "Elder Owl",
+      "text": "The forest loves to grow. Here is a Seed. Plant it and a new file will sprout!"
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "Try [cmd]touch my_note.txt[/cmd] to plant your very first file."
+    }
+  ],
+  "quest_forest_intro_05_complete": [
+    {
+      "speaker": "Elder Owl",
+      "text": "A brand-new file! You made something from nothing. That is real magic."
+    }
+  ],
+
+  "quest_forest_intro_06_start": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Sometimes creatures need a whole new place to live, not just a file."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "This Blueprint lets you build folders! Try [cmd]mkdir Treehouse[/cmd] to make one."
+    }
+  ],
+  "quest_forest_intro_06_complete": [
+    {
+      "speaker": "Elder Owl",
+      "text": "A brand-new folder! You are quite the little builder."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "Now creatures can move right in."
+    }
+  ],
+
+  "quest_forest_intro_07_start": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Hootsworth needs a backup of his story. What if something happens to the only copy?"
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "This Mirror copies files. Try [cmd]cp owl_story.txt owl_story_backup.txt[/cmd]!"
+    }
+  ],
+  "quest_forest_intro_07_complete": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Now there are two copies! Hootsworth can rest easy knowing his story is safe."
+    }
+  ],
+
+  "quest_forest_intro_08_start": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Oh dear, Bandit left his snack list in Downloads instead of Documents."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "Use the Crate to move it. Try [cmd]mv snack_list.txt Documents/[/cmd]!"
+    }
+  ],
+  "quest_forest_intro_08_complete": [
+    {
+      "speaker": "Elder Owl",
+      "text": "All packed up and moved! Bandit says thank you."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "Moving files around keeps the forest nice and tidy."
+    }
+  ],
+
+  "quest_forest_intro_09_start": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Sometimes old files pile up and make a mess. The Eraser can clean them away."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "Be careful though! Once you erase something, it is gone. Try [cmd]rm old_scratch.txt[/cmd]."
+    }
+  ],
+  "quest_forest_intro_09_complete": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Nice and clean! You used the Eraser wisely."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "Always make sure you really want to erase something before you do!"
+    }
+  ],
+
+  "quest_forest_intro_10_start": [
+    {
+      "speaker": "Elder Owl",
+      "text": "You have learned so much, little pup! Now for your final forest challenge."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "The clearing is a mess! Navigate around, look at what is where, create a welcome file, and move things to the right spots."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "Use every tool you have. I believe in you!"
+    }
+  ],
+  "quest_forest_intro_10_complete": [
+    {
+      "speaker": "Elder Owl",
+      "text": "Hoo hoo HOO! You did it! The Home Folder Forest is looking wonderful!"
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "You are a true friend of the forest now. Here, take this Gilded Compass as a special reward."
+    },
+    {
+      "speaker": "Elder Owl",
+      "text": "There are more adventures ahead, but today you have earned a good rest."
+    }
+  ],
+
+  "chip_default": [
+    {
+      "speaker": "Taskmaster Chip",
+      "text": "Hey there, pup! I am Chip, the busiest squirrel in the forest."
+    },
+    {
+      "speaker": "Taskmaster Chip",
+      "text": "I have a board full of jobs that need doing. Pick one and earn some goodies!"
+    }
+  ],
+  "chip_mission_forest_patrol": [
+    {
+      "speaker": "Taskmaster Chip",
+      "text": "The forest paths need patrolling! Help creatures find their way through the trees."
+    }
+  ],
+  "chip_mission_treasure_hunt": [
+    {
+      "speaker": "Taskmaster Chip",
+      "text": "Some critters have lost their stuff again. Use your sharp eyes to help them find it!"
+    }
+  ],
+  "chip_mission_garden_project": [
+    {
+      "speaker": "Taskmaster Chip",
+      "text": "The forest could use some sprucing up! Plant some files and build some folders."
+    }
+  ],
+  "chip_mission_spring_cleaning": [
+    {
+      "speaker": "Taskmaster Chip",
+      "text": "Things are getting cluttered around here. Move some files and tidy up!"
+    }
+  ],
+
+  "encounter_squirrel_success": [
+    {
+      "speaker": "Nutkin",
+      "text": "You found where we are! Now I remember where I buried my acorns. Thank you, pup!"
+    }
+  ],
+  "encounter_squirrel_fail": [
+    {
+      "speaker": "Nutkin",
+      "text": "Hmm, that did not seem right. Try again! You can do it."
+    }
+  ],
+  "encounter_rabbit_success": [
+    {
+      "speaker": "Clover",
+      "text": "You spotted them! I can see the carrots now. You have great eyes!"
+    }
+  ],
+  "encounter_rabbit_fail": [
+    {
+      "speaker": "Clover",
+      "text": "I still cannot see them. Give it another try!"
+    }
+  ],
+  "encounter_rabbit_build_success": [
+    {
+      "speaker": "Clover",
+      "text": "A new burrow! It is perfect. Thank you for building me a home!"
+    }
+  ],
+  "encounter_fox_success": [
+    {
+      "speaker": "Rusty",
+      "text": "We made it! You really know your way around. Thanks, pup!"
+    }
+  ],
+  "encounter_fox_fail": [
+    {
+      "speaker": "Rusty",
+      "text": "That was not quite the right path. Let us try again!"
+    }
+  ],
+  "encounter_fox_cleanup_success": [
+    {
+      "speaker": "Rusty",
+      "text": "All clean! No more messy scratch notes. The forest looks much nicer now."
+    }
+  ],
+  "encounter_owl_success": [
+    {
+      "speaker": "Hootsworth",
+      "text": "My book! You found it. I knew a clever pup like you could spot it."
+    }
+  ],
+  "encounter_owl_fail": [
+    {
+      "speaker": "Hootsworth",
+      "text": "Not quite. Try looking in a different way. I know you can find it!"
+    }
+  ],
+  "encounter_owl_copy_success": [
+    {
+      "speaker": "Hootsworth",
+      "text": "Two copies! Now my story is twice as safe. You are a wonderful helper."
+    }
+  ],
+  "encounter_raccoon_success": [
+    {
+      "speaker": "Bandit",
+      "text": "My snack list is right where it should be now. You are the best mover in the whole forest!"
+    }
+  ],
+  "encounter_raccoon_fail": [
+    {
+      "speaker": "Bandit",
+      "text": "Hmm, it did not end up in the right spot. Try once more!"
+    }
+  ],
+  "encounter_hedgehog_success": [
+    {
+      "speaker": "Prickle",
+      "text": "A new note! It sprouted up just like a little flower. Thank you, pup!"
+    }
+  ],
+  "encounter_hedgehog_fail": [
+    {
+      "speaker": "Prickle",
+      "text": "That did not quite work. Give it another go! You are almost there."
+    }
+  ],
+  "encounter_deer_success": [
+    {
+      "speaker": "Fern",
+      "text": "You found the secret clearing! It is even more beautiful than I imagined. Thank you for leading the way!"
+    }
+  ],
+  "encounter_deer_fail": [
+    {
+      "speaker": "Fern",
+      "text": "We did not quite make it there. Let us try a different path!"
+    }
+  ]
+}

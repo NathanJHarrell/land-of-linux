@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Shadow -->
+  <ellipse cx="64" cy="122" rx="32" ry="8" fill="#000" opacity="0.12"/>
+  <!-- Stand/base -->
+  <rect x="50" y="108" width="28" height="6" rx="2" fill="#4a5568"/>
+  <rect x="44" y="112" width="40" height="8" rx="3" fill="#5a6578"/>
+  <!-- Monitor body -->
+  <rect x="24" y="28" width="80" height="60" rx="6" fill="#2d3748"/>
+  <!-- Monitor bezel -->
+  <rect x="22" y="26" width="84" height="64" rx="8" fill="#4a5568"/>
+  <rect x="28" y="32" width="72" height="52" rx="4" fill="#1a202c"/>
+  <!-- Screen (dark with green tint) -->
+  <rect x="30" y="34" width="68" height="48" rx="3" fill="#0d1117"/>
+  <!-- Screen glow -->
+  <rect x="30" y="34" width="68" height="48" rx="3" fill="#22c55e" opacity="0.06"/>
+  <!-- Terminal prompt line 1: path -->
+  <text x="36" y="50" font-family="monospace" font-size="8" fill="#4ade80" opacity="0.7">~/home</text>
+  <!-- Terminal prompt line 2: command with cursor -->
+  <text x="36" y="62" font-family="monospace" font-size="9" fill="#22c55e">&gt; ls</text>
+  <rect x="56" y="55" width="6" height="9" fill="#22c55e" opacity="0.8"/>
+  <!-- Terminal prompt line 3: output -->
+  <text x="36" y="74" font-family="monospace" font-size="7" fill="#86efac" opacity="0.5">Documents/</text>
+  <!-- Power LED -->
+  <circle cx="64" cy="88" r="2.5" fill="#22c55e"/>
+  <circle cx="64" cy="88" r="1.5" fill="#4ade80"/>
+  <!-- Keyboard -->
+  <rect x="34" y="96" width="60" height="14" rx="3" fill="#4a5568"/>
+  <rect x="36" y="98" width="56" height="10" rx="2" fill="#2d3748"/>
+  <!-- Keyboard keys (rows of small rectangles) -->
+  <rect x="39" y="100" width="5" height="3" rx="0.5" fill="#5a6578"/>
+  <rect x="46" y="100" width="5" height="3" rx="0.5" fill="#5a6578"/>
+  <rect x="53" y="100" width="5" height="3" rx="0.5" fill="#5a6578"/>
+  <rect x="60" y="100" width="5" height="3" rx="0.5" fill="#5a6578"/>
+  <rect x="67" y="100" width="5" height="3" rx="0.5" fill="#5a6578"/>
+  <rect x="74" y="100" width="5" height="3" rx="0.5" fill="#5a6578"/>
+  <rect x="81" y="100" width="5" height="3" rx="0.5" fill="#5a6578"/>
+  <rect x="42" y="104" width="5" height="3" rx="0.5" fill="#5a6578"/>
+  <rect x="49" y="104" width="5" height="3" rx="0.5" fill="#5a6578"/>
+  <rect x="56" y="104" width="12" height="3" rx="0.5" fill="#5a6578"/>
+  <rect x="70" y="104" width="5" height="3" rx="0.5" fill="#5a6578"/>
+  <rect x="77" y="104" width="5" height="3" rx="0.5" fill="#5a6578"/>
+  <!-- Screen reflection -->
+  <rect x="32" y="36" width="30" height="2" rx="1" fill="#fff" opacity="0.05"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="92" rx="18" ry="6" fill="#2e3040" opacity="0.18"/>
+  <!-- robe -->
+  <path d="M34 46c-4 18 0 40 16 44c16-4 20-26 16-44z" fill="#4a3060"/>
+  <!-- body -->
+  <ellipse cx="50" cy="50" rx="14" ry="16" fill="#5a4070"/>
+  <!-- head (old tortoise) -->
+  <ellipse cx="50" cy="30" rx="12" ry="10" fill="#7a9a60"/>
+  <!-- wrinkles -->
+  <path d="M42 28c2 1 4 1 6 0" stroke="#6a8a50" stroke-width="0.8" fill="none"/>
+  <path d="M52 28c2 1 4 1 6 0" stroke="#6a8a50" stroke-width="0.8" fill="none"/>
+  <!-- eyes -->
+  <circle cx="45" cy="28" r="2.5" fill="#fff9ea"/>
+  <circle cx="55" cy="28" r="2.5" fill="#fff9ea"/>
+  <circle cx="45" cy="29" r="1.2" fill="#24323d"/>
+  <circle cx="55" cy="29" r="1.2" fill="#24323d"/>
+  <!-- gentle smile -->
+  <path d="M46 34c3 2 6 2 8 0" stroke="#5a7a40" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <!-- hood -->
+  <path d="M36 34c-2-12 4-22 14-24c10 2 16 12 14 24z" fill="#4a3060"/>
+  <!-- giant key staff -->
+  <line x1="70" y1="24" x2="70" y2="80" stroke="#d9c177" stroke-width="3"/>
+  <circle cx="70" cy="22" r="8" fill="#d9c177"/>
+  <circle cx="70" cy="22" r="5" fill="#4a3060"/>
+  <path d="M70 80l-4 4" stroke="#d9c177" stroke-width="3" stroke-linecap="round"/>
+  <path d="M70 76l-3 3" stroke="#d9c177" stroke-width="2" stroke-linecap="round"/>
+  <!-- feet -->
+  <ellipse cx="42" cy="88" rx="5" ry="3" fill="#7a9a60"/>
+  <ellipse cx="58" cy="88" rx="5" ry="3" fill="#7a9a60"/>
+</svg>

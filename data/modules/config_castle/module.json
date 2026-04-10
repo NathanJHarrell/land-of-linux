@@ -1,0 +1,27 @@
+{
+  "id": "config_castle",
+  "name": "Config Castle",
+  "version": "1.0",
+  "zone": {
+    "fantasy_name": "Config Castle",
+    "real_path": "/etc"
+  },
+  "required_modules": ["home_forest", "log_swamp"],
+  "skills_introduced": ["permissions", "plumbing"],
+  "commands_introduced": ["chmod", "chown", "sudo", "su", "pipe", "redirect", "append", "tee"],
+  "level_range": {
+    "min": 1,
+    "max": 30
+  },
+  "content": {
+    "skills": "res://data/modules/config_castle/skills.json",
+    "quests": "res://data/modules/config_castle/quests.json",
+    "dialogue": "res://data/modules/config_castle/dialogue.json",
+    "encounters": "res://data/modules/config_castle/encounters.json",
+    "creatures": "res://data/modules/config_castle/creatures.json",
+    "items": "res://data/modules/config_castle/items.json",
+    "world": "res://data/modules/config_castle/world.json",
+    "missions": "res://data/modules/config_castle/missions.json",
+    "expeditions": "res://data/modules/config_castle/expeditions.json"
+  }
+}

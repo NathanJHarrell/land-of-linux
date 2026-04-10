@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Shadow -->
+  <ellipse cx="64" cy="120" rx="38" ry="10" fill="#000" opacity="0.15"/>
+  <!-- Back folder (darker, slightly offset) -->
+  <path d="M22 52h88v52c0 8-6 14-14 14H36c-8 0-14-6-14-14z" fill="#6a3a1a"/>
+  <!-- Main folder body -->
+  <path d="M18 48h92v54c0 8-6 14-14 14H32c-8 0-14-6-14-14z" fill="#8b5a2b"/>
+  <!-- Folder tab -->
+  <path d="M18 48c0-8 6-14 14-14h22l8 14z" fill="#a06830"/>
+  <!-- Folder tab highlight -->
+  <path d="M20 48c0-7 5-12 12-12h20l7 12z" fill="#b07838" opacity="0.6"/>
+  <!-- Scratches/damage marks on folder -->
+  <line x1="30" y1="60" x2="38" y2="68" stroke="#5a2a10" stroke-width="2" stroke-linecap="round"/>
+  <line x1="32" y1="58" x2="40" y2="66" stroke="#5a2a10" stroke-width="2" stroke-linecap="round"/>
+  <line x1="90" y1="62" x2="98" y2="70" stroke="#5a2a10" stroke-width="2" stroke-linecap="round"/>
+  <line x1="92" y1="60" x2="100" y2="68" stroke="#5a2a10" stroke-width="2" stroke-linecap="round"/>
+  <!-- Angry eyebrows -->
+  <line x1="38" y1="66" x2="52" y2="72" stroke="#3a1a08" stroke-width="4" stroke-linecap="round"/>
+  <line x1="90" y1="66" x2="76" y2="72" stroke="#3a1a08" stroke-width="4" stroke-linecap="round"/>
+  <!-- Eyes (menacing, glowing red) -->
+  <circle cx="50" cy="78" r="9" fill="#1a0a04"/>
+  <circle cx="78" cy="78" r="9" fill="#1a0a04"/>
+  <circle cx="50" cy="78" r="6" fill="#cc2200"/>
+  <circle cx="78" cy="78" r="6" fill="#cc2200"/>
+  <!-- Eye glow highlight -->
+  <circle cx="48" cy="76" r="2.5" fill="#ff6644"/>
+  <circle cx="76" cy="76" r="2.5" fill="#ff6644"/>
+  <!-- Pupil slits -->
+  <ellipse cx="50" cy="78" rx="1.5" ry="5" fill="#1a0a04"/>
+  <ellipse cx="78" cy="78" rx="1.5" ry="5" fill="#1a0a04"/>
+  <!-- Jagged mouth (toothy grin) -->
+  <path d="M42 94 L48 88 L54 94 L60 88 L66 94 L72 88 L78 94 L84 88 L86 94" stroke="#3a1a08" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Fangs -->
+  <path d="M48 88 L50 98" stroke="#e8dcc8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M78 88 L76 98" stroke="#e8dcc8" stroke-width="3" stroke-linecap="round"/>
+  <!-- Gnarled arms/tendrils from sides -->
+  <path d="M18 72 Q8 68 6 58 Q4 52 10 48" stroke="#6a3a1a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M10 48 L6 42 M10 48 L14 42 M10 48 L10 40" stroke="#6a3a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M110 72 Q120 68 122 58 Q124 52 118 48" stroke="#6a3a1a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M118 48 L114 42 M118 48 L122 42 M118 48 L118 40" stroke="#6a3a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Corrupted file papers sticking out -->
+  <rect x="60" y="40" width="16" height="12" rx="1" fill="#d4c8a8" transform="rotate(-12 68 46)"/>
+  <rect x="72" y="38" width="14" height="12" rx="1" fill="#c8bca0" transform="rotate(8 79 44)"/>
+  <!-- Tattered edges on papers -->
+  <path d="M60 42 L62 44 L60 46" stroke="#a09070" stroke-width="1" fill="none"/>
+</svg>

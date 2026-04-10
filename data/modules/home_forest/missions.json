@@ -1,0 +1,88 @@
+{
+  "missions": [
+    {
+      "id": "forest_patrol_cd",
+      "title": "Forest Patrol",
+      "description": "Help 3 creatures find their way through the forest using your Door.",
+      "type": "repeatable",
+      "required_command": "cd",
+      "target_count": 3,
+      "encounter_pool": ["fox_pathfinder", "deer_explorer"],
+      "rewards": {
+        "xp": { "pathfinding": 30 },
+        "loot_table": "mission_forest_common"
+      },
+      "cooldown_minutes": 30
+    },
+    {
+      "id": "forest_waypoint_check",
+      "title": "Waypoint Check",
+      "description": "Visit 4 different clearings and check where you are at each one using your Compass.",
+      "type": "repeatable",
+      "required_command": "cd",
+      "target_count": 4,
+      "encounter_pool": ["lost_squirrel_compass", "fox_pathfinder", "deer_explorer"],
+      "rewards": {
+        "xp": { "pathfinding": 35 },
+        "loot_table": "mission_forest_common"
+      },
+      "cooldown_minutes": 30
+    },
+    {
+      "id": "forest_treasure_hunt",
+      "title": "Treasure Hunt",
+      "description": "Help 3 creatures find lost items by looking around with your Binoculars.",
+      "type": "repeatable",
+      "required_command": "ls",
+      "target_count": 3,
+      "encounter_pool": ["rabbit_lookout", "owl_deep_scout"],
+      "rewards": {
+        "xp": { "scouting": 30 },
+        "loot_table": "mission_forest_common"
+      },
+      "cooldown_minutes": 30
+    },
+    {
+      "id": "forest_bird_watching",
+      "title": "Bird Watching",
+      "description": "Scout 4 different spots in the forest. Who knows what you will spot!",
+      "type": "repeatable",
+      "required_command": "ls",
+      "target_count": 4,
+      "encounter_pool": ["rabbit_lookout", "owl_deep_scout"],
+      "rewards": {
+        "xp": { "scouting": 35 },
+        "loot_table": "mission_forest_common"
+      },
+      "cooldown_minutes": 45
+    },
+    {
+      "id": "forest_garden_project",
+      "title": "Garden Project",
+      "description": "Plant 2 new files and build 1 new folder to make the forest grow!",
+      "type": "repeatable",
+      "required_command": "touch",
+      "target_count": 3,
+      "encounter_pool": ["hedgehog_planter", "rabbit_builder"],
+      "rewards": {
+        "xp": { "construction": 40 },
+        "loot_table": "mission_forest_common"
+      },
+      "cooldown_minutes": 45
+    },
+    {
+      "id": "forest_spring_cleaning",
+      "title": "Spring Cleaning",
+      "description": "Move 2 misplaced files and erase 1 old file to tidy up the forest!",
+      "type": "repeatable",
+      "required_command": "mv",
+      "target_count": 3,
+      "encounter_pool": ["raccoon_mover", "fox_cleanup"],
+      "rewards": {
+        "xp": { "crafting": 40 },
+        "loot_table": "mission_forest_common"
+      },
+      "cooldown_minutes": 45
+    }
+  ]
+}

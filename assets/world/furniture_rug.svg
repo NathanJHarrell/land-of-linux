@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64">
+  <!-- Rug base (warm burgundy) -->
+  <rect x="4" y="4" width="88" height="56" rx="4" fill="#8b3a3a"/>
+  <!-- Rug border -->
+  <rect x="8" y="8" width="80" height="48" rx="3" fill="#a04848" stroke="#6b2828" stroke-width="1.5"/>
+  <!-- Inner border -->
+  <rect x="14" y="14" width="68" height="36" rx="2" fill="#8b3a3a"/>
+  <!-- Center pattern (diamond) -->
+  <polygon points="48,18 66,32 48,46 30,32" fill="#b85858" stroke="#6b2828" stroke-width="1"/>
+  <polygon points="48,22 60,32 48,42 36,32" fill="#c86868"/>
+  <!-- Corner decorations -->
+  <circle cx="18" cy="18" r="3" fill="#c86868"/>
+  <circle cx="78" cy="18" r="3" fill="#c86868"/>
+  <circle cx="18" cy="46" r="3" fill="#c86868"/>
+  <circle cx="78" cy="46" r="3" fill="#c86868"/>
+  <!-- Fringe on short edges -->
+  <line x1="8" y1="56" x2="8" y2="62" stroke="#8b3a3a" stroke-width="2"/>
+  <line x1="16" y1="56" x2="16" y2="62" stroke="#8b3a3a" stroke-width="2"/>
+  <line x1="24" y1="56" x2="24" y2="62" stroke="#8b3a3a" stroke-width="2"/>
+  <line x1="32" y1="56" x2="32" y2="62" stroke="#8b3a3a" stroke-width="2"/>
+  <line x1="40" y1="56" x2="40" y2="62" stroke="#8b3a3a" stroke-width="2"/>
+  <line x1="48" y1="56" x2="48" y2="62" stroke="#8b3a3a" stroke-width="2"/>
+  <line x1="56" y1="56" x2="56" y2="62" stroke="#8b3a3a" stroke-width="2"/>
+  <line x1="64" y1="56" x2="64" y2="62" stroke="#8b3a3a" stroke-width="2"/>
+  <line x1="72" y1="56" x2="72" y2="62" stroke="#8b3a3a" stroke-width="2"/>
+  <line x1="80" y1="56" x2="80" y2="62" stroke="#8b3a3a" stroke-width="2"/>
+  <line x1="88" y1="56" x2="88" y2="62" stroke="#8b3a3a" stroke-width="2"/>
+</svg>

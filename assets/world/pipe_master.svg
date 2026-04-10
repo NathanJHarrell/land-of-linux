@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="92" rx="28" ry="8" fill="#2e3040" opacity="0.18"/>
+  <!-- pipes background -->
+  <rect x="72" y="40" width="8" height="50" rx="3" fill="#9a9aaa"/>
+  <rect x="68" y="38" width="16" height="8" rx="3" fill="#aaaabb"/>
+  <rect x="72" y="60" width="20" height="8" rx="3" fill="#9a9aaa"/>
+  <!-- beaver tail -->
+  <ellipse cx="30" cy="82" rx="10" ry="5" fill="#5a3a20" transform="rotate(-20 30 82)"/>
+  <!-- body -->
+  <ellipse cx="50" cy="64" rx="20" ry="22" fill="#8b6040"/>
+  <!-- belly -->
+  <ellipse cx="50" cy="68" rx="13" ry="14" fill="#c4a470"/>
+  <!-- head -->
+  <circle cx="50" cy="38" r="14" fill="#8b6040"/>
+  <!-- ears -->
+  <circle cx="38" cy="28" r="4" fill="#6b4830"/>
+  <circle cx="62" cy="28" r="4" fill="#6b4830"/>
+  <circle cx="38" cy="28" r="2.5" fill="#c4a470"/>
+  <circle cx="62" cy="28" r="2.5" fill="#c4a470"/>
+  <!-- eyes -->
+  <circle cx="44" cy="36" r="3.5" fill="#fff9ea"/>
+  <circle cx="56" cy="36" r="3.5" fill="#fff9ea"/>
+  <circle cx="45" cy="37" r="2" fill="#24323d"/>
+  <circle cx="57" cy="37" r="2" fill="#24323d"/>
+  <!-- nose -->
+  <ellipse cx="50" cy="42" rx="3" ry="2" fill="#3a2210"/>
+  <!-- buck teeth -->
+  <rect x="47" y="45" width="3" height="4" rx="1" fill="#fff9ea"/>
+  <rect x="51" y="45" width="3" height="4" rx="1" fill="#fff9ea"/>
+  <!-- wrench in hand -->
+  <path d="M66 56l12-12" stroke="#808090" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="80" cy="42" r="5" fill="#9a9aaa"/>
+  <circle cx="80" cy="42" r="2.5" fill="#707080"/>
+  <!-- feet -->
+  <path d="M40 84l-4 8" stroke="#5a3a20" stroke-width="4" stroke-linecap="round"/>
+  <path d="M60 84l4 8" stroke="#5a3a20" stroke-width="4" stroke-linecap="round"/>
+</svg>

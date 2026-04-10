@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="94" rx="22" ry="6" fill="#2e3040" opacity="0.18"/>
+  <!-- body (suit of armor) -->
+  <rect x="34" y="44" width="32" height="38" rx="4" fill="#7a7a8a"/>
+  <!-- chest plate -->
+  <path d="M38 48c6-4 18-4 24 0l0 16c-6 4-18 4-24 0z" fill="#9a9aaa"/>
+  <!-- emblem -->
+  <circle cx="50" cy="58" r="5" fill="#d9c177"/>
+  <path d="M48 56l2 3 2-3z" fill="#8b6020"/>
+  <!-- helmet -->
+  <rect x="36" y="18" width="28" height="24" rx="8" fill="#8a8a9a"/>
+  <!-- visor -->
+  <rect x="40" y="28" width="20" height="8" rx="2" fill="#303848"/>
+  <!-- eye glow through visor -->
+  <circle cx="46" cy="32" r="2" fill="#60a0ff"/>
+  <circle cx="54" cy="32" r="2" fill="#60a0ff"/>
+  <!-- helmet plume -->
+  <path d="M50 18c0-8-6-12-4-14c4 2 6 6 8 0c2 8-2 12-4 14z" fill="#cc3030"/>
+  <!-- shield -->
+  <path d="M20 50l0 20c0 8 8 14 14 16l0-36z" fill="#4a6a9a"/>
+  <path d="M22 52l0 18c0 6 6 10 10 12l0-30z" fill="#5a7aaa"/>
+  <!-- sword -->
+  <line x1="72" y1="40" x2="72" y2="78" stroke="#c0c0d0" stroke-width="3"/>
+  <line x1="66" y1="46" x2="78" y2="46" stroke="#a0a0b0" stroke-width="3" stroke-linecap="round"/>
+  <rect x="70" y="78" width="4" height="8" rx="1" fill="#6a4a20"/>
+  <!-- feet -->
+  <rect x="36" y="82" width="10" height="8" rx="2" fill="#6a6a7a"/>
+  <rect x="54" y="82" width="10" height="8" rx="2" fill="#6a6a7a"/>
+</svg>

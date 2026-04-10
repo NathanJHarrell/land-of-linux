@@ -1,0 +1,127 @@
+{
+  "zone": {
+    "id": "config_castle",
+    "fantasy_name": "Config Castle",
+    "real_path": "/etc",
+    "reveal_at_skill_level": 10,
+    "background": "backgrounds/config_castle",
+    "music": "music/castle_theme"
+  },
+  "hotspots": [
+    {
+      "id": "castle_gate",
+      "name": "Castle Gate",
+      "description": "The towering front gate of Config Castle. Iron portcullis bars the way, controlled by ancient permission locks.",
+      "position": { "x": 400, "y": 450 },
+      "encounter_pool": ["locked_gate", "royal_decree", "disguise_room"],
+      "refresh_minutes": 15
+    },
+    {
+      "id": "throne_room",
+      "name": "Throne Room",
+      "description": "The grand throne room where royal decrees are signed and ownership is granted. Tapestries bearing config runes line the walls.",
+      "position": { "x": 400, "y": 200 },
+      "encounter_pool": ["royal_decree", "forbidden_library", "disguise_room"],
+      "refresh_minutes": 15
+    },
+    {
+      "id": "royal_library",
+      "name": "Royal Library",
+      "description": "Shelves of forbidden tomes stretch to the vaulted ceiling. Only those with elevated authority may browse here.",
+      "position": { "x": 200, "y": 150 },
+      "encounter_pool": ["forbidden_library", "scroll_copier", "town_crier"],
+      "refresh_minutes": 20
+    },
+    {
+      "id": "dungeon",
+      "name": "Dungeon",
+      "description": "The dark depths beneath the castle. Locked cells and guarded corridors test even the most skilled permission holders.",
+      "position": { "x": 600, "y": 400 },
+      "encounter_pool": ["dungeon_escape", "locked_gate", "drawbridge_chain"],
+      "refresh_minutes": 20
+    },
+    {
+      "id": "pipe_works",
+      "name": "Pipe Works",
+      "description": "A labyrinth of brass pipes, valves, and cisterns beneath the castle. Water and data flow through every tunnel.",
+      "position": { "x": 150, "y": 350 },
+      "encounter_pool": ["drawbridge_chain", "moat_redirect", "castle_plumbing", "town_crier"],
+      "refresh_minutes": 15
+    }
+  ],
+  "npcs": [
+    {
+      "id": "castle_steward",
+      "name": "Castle Steward",
+      "position": { "x": 350, "y": 200 },
+      "role": "quest_giver",
+      "dialogue": "castle_steward_default",
+      "quest_chain": "castle_intro"
+    },
+    {
+      "id": "pipe_master",
+      "name": "Pipe Master",
+      "position": { "x": 150, "y": 300 },
+      "role": "quest_giver",
+      "dialogue": "pipe_master_default",
+      "quest_chain": "castle_intro"
+    }
+  ],
+  "system_directories": [
+    "passwd",
+    "shadow",
+    "group",
+    "hostname",
+    "hosts",
+    "fstab",
+    "crontab",
+    "resolv.conf",
+    "sudoers",
+    "ssh"
+  ],
+  "starter_directories": [
+    "castle_gate",
+    "throne_room",
+    "library",
+    "dungeon",
+    "pipe_works"
+  ],
+  "starter_files": [
+    {
+      "path": "/etc/castle_gate/gate_rules.conf",
+      "kind": "text",
+      "display_name": "gate_rules.conf",
+      "content": "# Castle Gate Access Rules\n# Who may enter the castle\n\nallow: knights\nallow: stewards\nallow: scribes\ndeny: goblins\ndeny: trolls\n\n# Gate hours\nopen_time: 06:00\nclose_time: 22:00\noverride: sudo_holders"
+    },
+    {
+      "path": "/etc/throne_room/royal_registry.txt",
+      "kind": "text",
+      "display_name": "royal_registry.txt",
+      "content": "=== Royal Registry of Config Castle ===\n\nKing Rootsworth    - owner of all passages\nSteward Etcbert    - keeper of configurations\nScribe Loggins     - recorder of events\nKnight Sudorius    - guardian of elevated access\nPipe Master Teewin - master of flows\n\nAll residents must present their deed to claim a room.\nUnauthorized access will be reported to the Shadow Knight."
+    },
+    {
+      "path": "/etc/library/forbidden_catalog.txt",
+      "kind": "text",
+      "display_name": "forbidden_catalog.txt",
+      "content": "=== Forbidden Library Catalog ===\n\nSection A: Permission Tomes\n  - The Art of chmod: Changing locks and keys\n  - Deeds of Ownership: A chown manual\n  - The Crown of Sudo: Wielding root power\n  - Masks and Mirrors: The su handbook\n\nSection B: Plumbing Manuals\n  - Pipes and Tunnels: Connecting commands\n  - The Redirect Scrolls: Sending output to files\n  - Append or Perish: Adding without destroying\n  - The Tee Technique: Splitting streams\n\nACCESS: sudo required for all sections"
+    },
+    {
+      "path": "/etc/dungeon/prisoner_log.txt",
+      "kind": "text",
+      "display_name": "prisoner_log.txt",
+      "content": "=== Dungeon Prisoner Log ===\n\nCell 01: Empty (permissions reset)\nCell 02: Occupied - chmod violation\nCell 03: Empty\nCell 04: Occupied - unauthorized sudo attempt\nCell 05: Empty (door broken)\n\nWarden notes:\n- Cell 02 prisoner tried to chmod 777 on the treasury\n- Cell 04 prisoner ran sudo without authorization\n- All cell doors require chmod +x to unlock\n- Warden key stored in /etc/dungeon/warden_key"
+    },
+    {
+      "path": "/etc/pipe_works/pipe_manifest.conf",
+      "kind": "text",
+      "display_name": "pipe_manifest.conf",
+      "content": "# Castle Pipe Manifest\n# All active and broken pipes\n\npipe_01: kitchen > great_hall    [active]\npipe_02: cistern > moat          [broken]\npipe_03: well > kitchen           [active]\npipe_04: fountain > garden        [active]\npipe_05: boiler > bathhouse       [broken]\npipe_06: rain_collector > cistern [active]\n\n# Repair notes:\n# Use pipe (|) to chain diagnostic commands\n# Use redirect (>) to send flow to new destinations\n# Use append (>>) to add entries to this manifest\n# Use tee to monitor flow while logging"
+    },
+    {
+      "path": "/etc/castle_gate/visitor_log.txt",
+      "kind": "text",
+      "display_name": "visitor_log.txt",
+      "content": "=== Castle Visitor Log ===\n\n08:00 - Knight Sudorius entered via main gate\n08:15 - Scribe Loggins entered via side passage\n09:00 - Pipe Sprite reported for duty in pipe works\n09:30 - Unknown visitor denied (no permissions)\n10:00 - Scroll Golem delivered morning decrees\n10:45 - Shadow Knight began patrol of restricted halls\n11:00 - Gate Guardian reported all clear\n12:00 - Castle Steward opened throne room"
+    }
+  ]
+}

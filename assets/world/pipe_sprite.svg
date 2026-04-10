@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- glow -->
+  <circle cx="50" cy="50" r="28" fill="#a0d0ff" opacity="0.1"/>
+  <!-- shadow -->
+  <ellipse cx="50" cy="90" rx="14" ry="4" fill="#2e3040" opacity="0.12"/>
+  <!-- wings (water-like) -->
+  <ellipse cx="32" cy="46" rx="8" ry="14" fill="#80c0e0" opacity="0.4" transform="rotate(-15 32 46)"/>
+  <ellipse cx="68" cy="46" rx="8" ry="14" fill="#80c0e0" opacity="0.4" transform="rotate(15 68 46)"/>
+  <!-- body (tiny water sprite) -->
+  <ellipse cx="50" cy="56" rx="10" ry="14" fill="#60a8d0"/>
+  <!-- belly -->
+  <ellipse cx="50" cy="60" rx="6" ry="8" fill="#a0d8f0"/>
+  <!-- head -->
+  <circle cx="50" cy="38" r="10" fill="#60a8d0"/>
+  <!-- water droplet shape on top -->
+  <path d="M50 24c-3 4-5 8-5 12c0 4 2 6 5 6c3 0 5-2 5-6c0-4-2-8-5-12z" fill="#80c0e0"/>
+  <!-- eyes -->
+  <circle cx="46" cy="36" r="3" fill="#fff9ea"/>
+  <circle cx="54" cy="36" r="3" fill="#fff9ea"/>
+  <circle cx="46" cy="37" r="1.5" fill="#2040a0"/>
+  <circle cx="54" cy="37" r="1.5" fill="#2040a0"/>
+  <!-- smile -->
+  <path d="M47 42c2 2 5 2 7 0" stroke="#3080a0" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+  <!-- pipe it's sitting on -->
+  <rect x="20" y="70" width="60" height="8" rx="4" fill="#808898"/>
+  <rect x="20" y="72" width="60" height="4" rx="2" fill="#9a9aaa"/>
+  <!-- tiny legs dangling -->
+  <line x1="46" y1="68" x2="44" y2="74" stroke="#60a8d0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="54" y1="68" x2="56" y2="74" stroke="#60a8d0" stroke-width="2" stroke-linecap="round"/>
+</svg>

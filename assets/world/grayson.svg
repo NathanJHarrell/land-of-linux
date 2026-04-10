@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="92" rx="20" ry="6" fill="#2e3040" opacity="0.18"/>
+  <!-- tail -->
+  <path d="M30 70c-10 2-16-4-12-10c4-6 12-4 14 2z" fill="#808898"/>
+  <!-- body -->
+  <ellipse cx="50" cy="62" rx="18" ry="22" fill="#808898"/>
+  <!-- belly -->
+  <ellipse cx="50" cy="66" rx="12" ry="14" fill="#c0c8d0"/>
+  <!-- head -->
+  <circle cx="50" cy="34" r="16" fill="#808898"/>
+  <!-- ears -->
+  <path d="M36 24l-6-14 10 8z" fill="#707880"/>
+  <path d="M64 24l6-14-10 8z" fill="#707880"/>
+  <path d="M37 24l-4-10 7 6z" fill="#c0c8d0"/>
+  <path d="M63 24l4-10-7 6z" fill="#c0c8d0"/>
+  <!-- face mask -->
+  <ellipse cx="50" cy="38" rx="12" ry="10" fill="#c0c8d0"/>
+  <!-- eyes -->
+  <circle cx="44" cy="34" r="3.5" fill="#fff9ea"/>
+  <circle cx="56" cy="34" r="3.5" fill="#fff9ea"/>
+  <circle cx="45" cy="35" r="2" fill="#4a6080"/>
+  <circle cx="57" cy="35" r="2" fill="#4a6080"/>
+  <!-- nose -->
+  <ellipse cx="50" cy="40" rx="3" ry="2" fill="#404850"/>
+  <!-- mouth -->
+  <path d="M46 44c3 2 8 2 10 0" stroke="#606870" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <!-- bandana -->
+  <path d="M34 28c8 6 24 6 32 0" stroke="#4a7acc" stroke-width="3" fill="none"/>
+  <path d="M34 28l-4 6" stroke="#4a7acc" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M32 36l-2 4" stroke="#4a7acc" stroke-width="2" stroke-linecap="round"/>
+  <!-- feet -->
+  <path d="M40 82l-3 8" stroke="#606870" stroke-width="3" stroke-linecap="round"/>
+  <path d="M60 82l3 8" stroke="#606870" stroke-width="3" stroke-linecap="round"/>
+</svg>

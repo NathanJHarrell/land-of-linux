@@ -1,0 +1,225 @@
+{
+  "items": [
+    {
+      "id": "key_ring",
+      "name": "Key Ring",
+      "type": "tool",
+      "command": "chmod",
+      "rarity": "common",
+      "description": "A heavy iron key ring that jangles with every step. Turn the keys to change who can open, read, or write to a file!",
+      "skill": "permissions"
+    },
+    {
+      "id": "deed",
+      "name": "Deed",
+      "type": "tool",
+      "command": "chown",
+      "rarity": "common",
+      "description": "A rolled-up property deed stamped with a royal seal. Present it to change the ownership of any file or folder!",
+      "skill": "permissions"
+    },
+    {
+      "id": "crown",
+      "name": "Crown",
+      "type": "tool",
+      "command": "sudo",
+      "rarity": "common",
+      "description": "A golden crown of authority. Wear it to perform actions with elevated royal power!",
+      "skill": "permissions"
+    },
+    {
+      "id": "disguise",
+      "name": "Disguise",
+      "type": "tool",
+      "command": "su",
+      "rarity": "common",
+      "description": "A magical cloak and mask that lets you become a different castle resident. Perfect for the masquerade!",
+      "skill": "permissions"
+    },
+    {
+      "id": "tunnel",
+      "name": "Tunnel",
+      "type": "tool",
+      "command": "pipe",
+      "rarity": "common",
+      "description": "A short pipe tunnel that connects the output of one command to the input of another. The foundation of castle plumbing!",
+      "skill": "plumbing"
+    },
+    {
+      "id": "funnel",
+      "name": "Funnel",
+      "type": "tool",
+      "command": "redirect",
+      "rarity": "common",
+      "description": "A brass funnel that catches flowing output and pours it into a file. Great for redirecting streams!",
+      "skill": "plumbing"
+    },
+    {
+      "id": "dropper",
+      "name": "Dropper",
+      "type": "tool",
+      "command": "append",
+      "rarity": "common",
+      "description": "A careful dropper that adds new content to the end of a file without disturbing what is already there.",
+      "skill": "plumbing"
+    },
+    {
+      "id": "splitter",
+      "name": "Splitter",
+      "type": "tool",
+      "command": "tee",
+      "rarity": "common",
+      "description": "A T-shaped pipe fitting that splits a stream into two. Output flows to both the screen and a file at once!",
+      "skill": "plumbing"
+    },
+    {
+      "id": "gilded_key_ring",
+      "name": "Gilded Key Ring",
+      "type": "tool",
+      "command": "chmod",
+      "rarity": "rare",
+      "description": "A gold-plated key ring with ornate keys. Each key shimmers with enchanted precision.",
+      "skill": "permissions"
+    },
+    {
+      "id": "royal_deed",
+      "name": "Royal Deed",
+      "type": "tool",
+      "command": "chown",
+      "rarity": "rare",
+      "description": "A deed sealed with the king's own signet. Its authority is unquestionable.",
+      "skill": "permissions"
+    },
+    {
+      "id": "enchanted_tunnel",
+      "name": "Enchanted Tunnel",
+      "type": "tool",
+      "command": "pipe",
+      "rarity": "rare",
+      "description": "A glowing pipe tunnel that carries data faster and shows you what flows through it.",
+      "skill": "plumbing"
+    },
+    {
+      "id": "silver_funnel",
+      "name": "Silver Funnel",
+      "type": "tool",
+      "command": "redirect",
+      "rarity": "rare",
+      "description": "A polished silver funnel that can redirect even the strongest streams without spilling a drop.",
+      "skill": "plumbing"
+    },
+    {
+      "id": "castle_stone",
+      "name": "Castle Stone",
+      "type": "material",
+      "zone": "config_castle",
+      "description": "A smooth grey stone from the castle walls. Warm to the touch from centuries of enchantment."
+    },
+    {
+      "id": "enchanted_mortar",
+      "name": "Enchanted Mortar",
+      "type": "material",
+      "zone": "config_castle",
+      "description": "Shimmering mortar that holds castle stones together. It glows faintly blue in the dark."
+    },
+    {
+      "id": "pipe_fitting",
+      "name": "Pipe Fitting",
+      "type": "material",
+      "zone": "config_castle",
+      "description": "A brass pipe fitting salvaged from the castle plumbing. Still has a bit of magic flow in it."
+    },
+    {
+      "id": "royal_seal",
+      "name": "Royal Seal",
+      "type": "material",
+      "zone": "config_castle",
+      "description": "A wax seal bearing the castle crest. Used to authenticate important documents."
+    },
+    {
+      "id": "gargoyle_token",
+      "name": "Gargoyle Token",
+      "type": "token",
+      "zone": "config_castle",
+      "description": "A heavy stone token carved in the likeness of the Gargoyle King. Proof that you conquered the castle!"
+    },
+    {
+      "id": "castle_signet",
+      "name": "Castle Signet",
+      "type": "cosmetic",
+      "skill": "permissions",
+      "description": "A silver signet ring engraved with the castle crest. Marks you as a master of permissions."
+    },
+    {
+      "id": "pipe_wrench_charm",
+      "name": "Pipe Wrench Charm",
+      "type": "cosmetic",
+      "skill": "plumbing",
+      "description": "A tiny pipe wrench on a chain. Worn by those who have mastered the castle plumbing."
+    }
+  ],
+  "loot_tables": {
+    "castle_common": {
+      "rolls": 1,
+      "entries": [
+        { "item_id": "castle_stone", "weight": 35, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "enchanted_mortar", "weight": 20, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "pipe_fitting", "weight": 15, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "royal_seal", "weight": 10, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "nothing", "weight": 20 }
+      ]
+    },
+    "castle_rare": {
+      "rolls": 2,
+      "entries": [
+        { "item_id": "castle_stone", "weight": 25, "min_qty": 2, "max_qty": 4 },
+        { "item_id": "enchanted_mortar", "weight": 20, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "pipe_fitting", "weight": 15, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "royal_seal", "weight": 15, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "gilded_key_ring", "weight": 5, "rarity": "rare" },
+        { "item_id": "royal_deed", "weight": 5, "rarity": "rare" },
+        { "item_id": "enchanted_tunnel", "weight": 5, "rarity": "rare" },
+        { "item_id": "silver_funnel", "weight": 5, "rarity": "rare" },
+        { "item_id": "nothing", "weight": 5 }
+      ]
+    },
+    "castle_boss": {
+      "rolls": 3,
+      "entries": [
+        { "item_id": "gargoyle_token", "weight": 100, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "castle_stone", "weight": 20, "min_qty": 3, "max_qty": 5 },
+        { "item_id": "enchanted_mortar", "weight": 15, "min_qty": 2, "max_qty": 4 },
+        { "item_id": "pipe_fitting", "weight": 15, "min_qty": 2, "max_qty": 3 },
+        { "item_id": "royal_seal", "weight": 15, "min_qty": 2, "max_qty": 3 },
+        { "item_id": "gilded_key_ring", "weight": 8, "rarity": "rare" },
+        { "item_id": "royal_deed", "weight": 8, "rarity": "rare" },
+        { "item_id": "enchanted_tunnel", "weight": 8, "rarity": "rare" },
+        { "item_id": "silver_funnel", "weight": 8, "rarity": "rare" }
+      ]
+    },
+    "castle_expedition": {
+      "rolls": 2,
+      "entries": [
+        { "item_id": "castle_stone", "weight": 25, "min_qty": 2, "max_qty": 5 },
+        { "item_id": "enchanted_mortar", "weight": 20, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "pipe_fitting", "weight": 15, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "royal_seal", "weight": 15, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "gilded_key_ring", "weight": 5, "rarity": "rare" },
+        { "item_id": "royal_deed", "weight": 5, "rarity": "rare" },
+        { "item_id": "enchanted_tunnel", "weight": 5, "rarity": "rare" },
+        { "item_id": "silver_funnel", "weight": 5, "rarity": "rare" },
+        { "item_id": "nothing", "weight": 5 }
+      ]
+    },
+    "mission_castle_common": {
+      "rolls": 1,
+      "entries": [
+        { "item_id": "castle_stone", "weight": 30, "min_qty": 2, "max_qty": 4 },
+        { "item_id": "enchanted_mortar", "weight": 25, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "pipe_fitting", "weight": 15, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "royal_seal", "weight": 10, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "nothing", "weight": 20 }
+      ]
+    }
+  }
+}

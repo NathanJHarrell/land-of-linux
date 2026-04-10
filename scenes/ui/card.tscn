@@ -1,0 +1,52 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/card.gd" id="1"]
+
+[node name="Card" type="PanelContainer"]
+layout_mode = 2
+script = ExtResource("1")
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TitleRow" type="HBoxContainer" parent="Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="Margin/VBox/TitleRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 22
+
+[node name="BadgeLabel" type="Label" parent="Margin/VBox/TitleRow"]
+layout_mode = 2
+visible = false
+
+[node name="BodyLabel" type="Label" parent="Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+autowrap_mode = 2
+visible = false
+
+[node name="ProgressBar" type="ProgressBar" parent="Margin/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 22)
+visible = false
+
+[node name="ActionButton" type="Button" parent="Margin/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+visible = false
+
+[node name="FooterLabel" type="Label" parent="Margin/VBox"]
+layout_mode = 2
+autowrap_mode = 2
+visible = false

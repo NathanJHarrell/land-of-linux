@@ -1,0 +1,15 @@
+{
+  "name": "land-of-linux-convex",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview:web": "node scripts/serve_web.mjs",
+    "check:web": "node --check scripts/serve_web.mjs && node --check web/config.js && node --check web/leaderboard.js && node --check web/main.js",
+    "export:web": "bash scripts/export_web.sh",
+    "deploy:web": "bash scripts/deploy_web.sh",
+    "deploy:web:local": "bash scripts/deploy_local_web.sh"
+  },
+  "dependencies": {
+    "convex": "^1.17.0"
+  }
+}

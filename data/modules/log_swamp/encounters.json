@@ -1,0 +1,426 @@
+{
+  "encounters": [
+    {
+      "id": "frog_lost_in_logs",
+      "type": "read_file",
+      "creature": "frog",
+      "creature_name": "Ribbert",
+      "description": "Ribbert the frog is lost in the misty swamp! He wrote directions in his pond log, but he cannot remember which way to go. Can you read it for him?",
+      "required_skill": "reading",
+      "required_command": "cat",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/var/log",
+        "folders": ["pond", "marsh", "bog"],
+        "files": [
+          {
+            "path": "/var/log/pond/pond.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "pond.log",
+            "content": "Day 1: The pond is calm today.\nDay 2: A new lily pad appeared near the east bank.\nDay 3: Frogs are singing louder than usual.\nDay 4: Rain is coming from the west.\nDay 5: The water level rose. Head EAST to reach the Misty Pool."
+          },
+          {
+            "path": "/var/log/marsh/marsh.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "marsh.log",
+            "content": "Marsh report: All quiet.\nNo visitors today.\nReeds are growing tall."
+          }
+        ],
+        "target_file": "pond.log",
+        "target_location": "pond",
+        "randomize_folders": true,
+        "extra_folder_pool": ["creek", "puddle"]
+      },
+      "success": {
+        "xp": { "reading": 15 },
+        "loot_table": "swamp_common",
+        "dialogue": "encounter_frog_success"
+      },
+      "hints": [
+        "Ribbert wrote directions in his log file. Try reading it with your Scroll Reader!",
+        "Use [cmd]cat[/cmd] followed by the file path to read the whole file.",
+        "Type [cmd]cat /var/log/pond/pond.log[/cmd] to read the directions!"
+      ]
+    },
+    {
+      "id": "turtle_morning_news",
+      "type": "read_file",
+      "creature": "turtle",
+      "creature_name": "Sheldon",
+      "description": "Sheldon the turtle wants to read just the first few lines of this morning's swamp news. The full log is very long! Can you peek at the top for him?",
+      "required_skill": "reading",
+      "required_command": "head",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/var/log",
+        "folders": ["news", "weather"],
+        "files": [
+          {
+            "path": "/var/log/news/swamp_daily.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "swamp_daily.log",
+            "content": "SWAMP DAILY NEWS - Morning Edition\n==================================\nTop Story: Lily pad bridge reopened!\nWeather: Foggy with a chance of drizzle.\nEvents: Mushroom Grotto festival tonight.\nNotice: New tadpoles arrived at the nursery.\nSports: Frog jumping contest results on page 3.\nClassifieds: Lost: one blue dragonfly wing.\nEditorial: Why we need more bog cleanup days.\nComics: The Adventures of Muddy the Catfish.\nRecipes: Sheldon's famous algae soup.\nAnnouncement: Swamp Sage hosting reading hour.\nWeekly puzzle: Unscramble GORFGILS (answer: FROGLEGS... just kidding, it is LOGFILES).\nFinal note: Have a wonderful swampy day!"
+          }
+        ],
+        "target_file": "swamp_daily.log",
+        "target_location": "news",
+        "randomize_folders": false,
+        "extra_folder_pool": ["archive"]
+      },
+      "success": {
+        "xp": { "reading": 15 },
+        "loot_table": "swamp_common",
+        "dialogue": "encounter_turtle_success"
+      },
+      "hints": [
+        "Sheldon only needs the first few lines. Try peeking at the top!",
+        "Use [cmd]head[/cmd] to see just the beginning of a file.",
+        "Type [cmd]head /var/log/news/swamp_daily.log[/cmd] to read the top lines!"
+      ]
+    },
+    {
+      "id": "snake_tail_reader",
+      "type": "read_file",
+      "creature": "snake",
+      "creature_name": "Slinky",
+      "description": "Slinky the snake wants to know the latest entry in the visitor log. She only cares about the very end! Can you check the bottom of the file?",
+      "required_skill": "reading",
+      "required_command": "tail",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/var/log",
+        "folders": ["visitors", "pond"],
+        "files": [
+          {
+            "path": "/var/log/visitors/guest_book.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "guest_book.log",
+            "content": "Entry 1: Ribbert visited the Misty Pool.\nEntry 2: Sheldon browsed the reed library.\nEntry 3: A dragonfly passed through quickly.\nEntry 4: Two tadpoles played near the waterfall.\nEntry 5: Heron stood guard at the bridge.\nEntry 6: Salamander counted the mushrooms.\nEntry 7: A traveling wolf pup arrived!\nEntry 8: Snake coiled up in the reading nook.\nEntry 9: The Swamp Sage told a story at dusk.\nEntry 10: A mysterious glow appeared at the Deep Bog."
+          }
+        ],
+        "target_file": "guest_book.log",
+        "target_location": "visitors",
+        "randomize_folders": false,
+        "extra_folder_pool": ["old_visitors"]
+      },
+      "success": {
+        "xp": { "reading": 15 },
+        "loot_table": "swamp_common",
+        "dialogue": "encounter_snake_success"
+      },
+      "hints": [
+        "Slinky wants to see the end of the file. Try peeking at the bottom!",
+        "Use [cmd]tail[/cmd] to see the last lines of a file.",
+        "Type [cmd]tail /var/log/visitors/guest_book.log[/cmd] to check the latest entry!"
+      ]
+    },
+    {
+      "id": "turtle_long_history",
+      "type": "read_file",
+      "creature": "turtle",
+      "creature_name": "Sheldon",
+      "description": "Sheldon has a really long history log and wants to read through it slowly, page by page. Can you help him use the Slow Reader?",
+      "required_skill": "reading",
+      "required_command": "less",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/var/log",
+        "folders": ["history", "archive"],
+        "files": [
+          {
+            "path": "/var/log/history/swamp_history.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "swamp_history.log",
+            "content": "Chapter 1: The Founding of the Swamp\nLong ago, the first puddle formed in a quiet valley.\nRainwater gathered and the ground turned soft.\nMoss began to grow on every stone.\n\nChapter 2: The First Creatures Arrive\nA tiny frog hopped in from the eastern hills.\nSoon after, a turtle wandered down from the ridge.\nThey became the first residents of the swamp.\n\nChapter 3: The Log Trees Grow\nStrange trees grew that stored words in their bark.\nCreatures discovered they could read these log trees.\nThe swamp became a place of knowledge and stories.\n\nChapter 4: The Great Fog\nOne autumn, a thick fog rolled in and stayed for weeks.\nCreatures got lost without being able to read the signs.\nThat is when the Swamp Sage arrived to teach everyone.\n\nChapter 5: The Swamp Today\nNow the swamp is a thriving community.\nEvery creature keeps logs of their adventures.\nAnd brave visitors come to learn the art of reading."
+          }
+        ],
+        "target_file": "swamp_history.log",
+        "target_location": "history",
+        "randomize_folders": false,
+        "extra_folder_pool": ["legends"]
+      },
+      "success": {
+        "xp": { "reading": 20 },
+        "loot_table": "swamp_common",
+        "dialogue": "encounter_turtle_long_success"
+      },
+      "hints": [
+        "This file is very long! Use the Slow Reader to go through it page by page.",
+        "Use [cmd]less[/cmd] to open a file and scroll through it at your own pace.",
+        "Type [cmd]less /var/log/history/swamp_history.log[/cmd] to read it slowly!"
+      ]
+    },
+    {
+      "id": "salamander_counter",
+      "type": "read_file",
+      "creature": "salamander",
+      "creature_name": "Ember",
+      "description": "Ember the salamander needs to count how many entries are in the mushroom inventory. Can you use the Counter to find out?",
+      "required_skill": "reading",
+      "required_command": "wc",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/var/log",
+        "folders": ["inventory", "supplies"],
+        "files": [
+          {
+            "path": "/var/log/inventory/mushrooms.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "mushrooms.log",
+            "content": "spotted toadstool\nglowing cap\nbog button\nlily umbrella\nmoss bell\nfog lantern\nswamp trumpet\nred dome\npurple puff\ngolden ear\nnight light\nwater bonnet"
+          },
+          {
+            "path": "/var/log/supplies/reed_count.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "reed_count.log",
+            "content": "tall reed x5\nshort reed x12\ncurly reed x3"
+          }
+        ],
+        "target_file": "mushrooms.log",
+        "target_location": "inventory",
+        "randomize_folders": true,
+        "extra_folder_pool": ["old_inventory"]
+      },
+      "success": {
+        "xp": { "reading": 20 },
+        "loot_table": "swamp_common",
+        "dialogue": "encounter_salamander_success"
+      },
+      "hints": [
+        "Ember needs to know how many lines are in the file. Try the Counter!",
+        "Use [cmd]wc[/cmd] to count words, lines, and characters in a file.",
+        "Type [cmd]wc /var/log/inventory/mushrooms.log[/cmd] to count the entries!"
+      ]
+    },
+    {
+      "id": "heron_clue_search",
+      "type": "find_text",
+      "creature": "heron",
+      "creature_name": "Grayson",
+      "description": "Grayson the heron is investigating a mystery! Someone left a secret message in the swamp records. Search for the word 'secret' to find the clue.",
+      "required_skill": "investigation",
+      "required_command": "grep",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/var/log",
+        "folders": ["records", "notes"],
+        "files": [
+          {
+            "path": "/var/log/records/swamp_records.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "swamp_records.log",
+            "content": "Record 01: Pond level normal.\nRecord 02: Three new frogs registered.\nRecord 03: Bridge repair completed.\nRecord 04: SECRET - The golden lily blooms at midnight under the full moon.\nRecord 05: Weather station calibrated.\nRecord 06: Turtle library hours extended.\nRecord 07: New firefly lamps installed.\nRecord 08: Swamp patrol found nothing unusual.\nRecord 09: Dragonfly wing repair shop opened.\nRecord 10: Annual mushroom count scheduled."
+          },
+          {
+            "path": "/var/log/notes/reminder.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "reminder.log",
+            "content": "Remember to water the moss garden.\nPick up lily pads from the supply shed.\nMeeting with Swamp Sage at noon."
+          }
+        ],
+        "target_file": "swamp_records.log",
+        "target_location": "records",
+        "randomize_folders": true,
+        "extra_folder_pool": ["clues"]
+      },
+      "success": {
+        "xp": { "investigation": 15 },
+        "loot_table": "swamp_common",
+        "dialogue": "encounter_heron_success"
+      },
+      "hints": [
+        "Grayson needs to find a hidden clue. Try searching with your Magnifier!",
+        "Use [cmd]grep[/cmd] followed by the word you are looking for and the file name.",
+        "Type [cmd]grep secret /var/log/records/swamp_records.log[/cmd] to find the clue!"
+      ]
+    },
+    {
+      "id": "frog_sort_names",
+      "type": "sort_file",
+      "creature": "frog",
+      "creature_name": "Ribbert",
+      "description": "Ribbert needs the pond resident list sorted in alphabetical order for the swamp census. Can you organize it for him?",
+      "required_skill": "investigation",
+      "required_command": "sort",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/var/log",
+        "folders": ["census", "pond"],
+        "files": [
+          {
+            "path": "/var/log/census/residents.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "residents.log",
+            "content": "Sheldon Turtle\nEmber Salamander\nGrayson Heron\nRibbert Frog\nSlinky Snake\nFlicker Dragonfly\nMossy Frog\nDewdrop Salamander\nReed Heron\nBubble Frog"
+          }
+        ],
+        "target_file": "residents.log",
+        "target_location": "census",
+        "randomize_folders": false,
+        "extra_folder_pool": ["old_census"]
+      },
+      "success": {
+        "xp": { "investigation": 15 },
+        "loot_table": "swamp_common",
+        "dialogue": "encounter_frog_sort_success"
+      },
+      "hints": [
+        "Ribbert needs the list in order. Try using the Organizer!",
+        "Use [cmd]sort[/cmd] to arrange the lines of a file in alphabetical order.",
+        "Type [cmd]sort /var/log/census/residents.log[/cmd] to sort the names!"
+      ]
+    },
+    {
+      "id": "dragonfly_compare",
+      "type": "compare_files",
+      "creature": "dragonfly",
+      "creature_name": "Flicker",
+      "description": "Flicker the dragonfly noticed that two patrol logs look almost the same, but something changed! Can you spot the difference?",
+      "required_skill": "investigation",
+      "required_command": "diff",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/var/log",
+        "folders": ["patrol"],
+        "files": [
+          {
+            "path": "/var/log/patrol/monday.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "monday.log",
+            "content": "Patrol Start: Dawn\nRoute: Misty Pool > Fallen Log > Mushroom Grotto\nWeather: Clear\nCreatures spotted: 5 frogs, 2 turtles\nIncidents: None\nPatrol End: Dusk"
+          },
+          {
+            "path": "/var/log/patrol/tuesday.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "tuesday.log",
+            "content": "Patrol Start: Dawn\nRoute: Misty Pool > Fallen Log > Mushroom Grotto\nWeather: Foggy\nCreatures spotted: 5 frogs, 2 turtles, 1 unknown\nIncidents: Strange glow near Deep Bog\nPatrol End: Dusk"
+          }
+        ],
+        "target_file": "monday.log",
+        "target_location": "patrol",
+        "randomize_folders": false,
+        "extra_folder_pool": ["old_patrols"]
+      },
+      "success": {
+        "xp": { "investigation": 20 },
+        "loot_table": "swamp_common",
+        "dialogue": "encounter_dragonfly_success"
+      },
+      "hints": [
+        "Flicker needs to spot the differences. Try using the Comparer!",
+        "Use [cmd]diff[/cmd] with two file names to see what changed between them.",
+        "Type [cmd]diff /var/log/patrol/monday.log /var/log/patrol/tuesday.log[/cmd] to compare!"
+      ]
+    },
+    {
+      "id": "snake_dedup",
+      "type": "find_text",
+      "creature": "snake",
+      "creature_name": "Slinky",
+      "description": "Slinky discovered that the supply list has a bunch of repeated entries! Can you clean it up by removing the duplicates?",
+      "required_skill": "investigation",
+      "required_command": "uniq",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/var/log",
+        "folders": ["supplies", "inventory"],
+        "files": [
+          {
+            "path": "/var/log/supplies/supply_list.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "supply_list.log",
+            "content": "lily pad\nlily pad\nmoss clump\nmoss clump\nmoss clump\nbog amber\nreed fiber\nreed fiber\nmud pearl\nswamp moss\nswamp moss\nlily pad\nbog amber\nbog amber"
+          }
+        ],
+        "target_file": "supply_list.log",
+        "target_location": "supplies",
+        "randomize_folders": false,
+        "extra_folder_pool": ["backup"]
+      },
+      "success": {
+        "xp": { "investigation": 20 },
+        "loot_table": "swamp_common",
+        "dialogue": "encounter_snake_dedup_success"
+      },
+      "hints": [
+        "The list has too many repeats! Try using the Deduplicator to clean it up.",
+        "Use [cmd]uniq[/cmd] to remove repeated lines that are next to each other.",
+        "Type [cmd]uniq /var/log/supplies/supply_list.log[/cmd] to remove the duplicates!"
+      ]
+    },
+    {
+      "id": "salamander_investigation",
+      "type": "find_text",
+      "creature": "salamander",
+      "creature_name": "Ember",
+      "description": "Ember heard that something unusual was spotted in multiple log files. Use your reading and searching skills together to investigate the Deep Bog mystery!",
+      "required_skill": "investigation",
+      "required_command": "grep",
+      "min_growth_stage": "young_pup",
+      "directory_tree": {
+        "type": "template",
+        "base": "/var/log",
+        "folders": ["patrol", "sightings", "weather"],
+        "files": [
+          {
+            "path": "/var/log/sightings/strange_lights.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "strange_lights.log",
+            "content": "Night 1: Faint glow seen near the old stump.\nNight 2: Nothing unusual.\nNight 3: Green flash at the Deep Bog entrance.\nNight 4: Two lights moving slowly over the water.\nNight 5: BRIGHT GLOW spotted at the Ancient Swamp Heart!\nNight 6: All quiet again.\nNight 7: Tiny sparkle near Mushroom Grotto."
+          },
+          {
+            "path": "/var/log/weather/fog_report.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "fog_report.log",
+            "content": "Monday: Light mist.\nTuesday: Thick fog at dawn, cleared by noon.\nWednesday: No fog.\nThursday: Mysterious glowing fog over the Deep Bog.\nFriday: Clear skies.\nSaturday: Fog rolled in at dusk.\nSunday: Patchy fog, nothing unusual."
+          },
+          {
+            "path": "/var/log/patrol/investigation_notes.log",
+            "type": "file",
+            "kind": "text",
+            "display_name": "investigation_notes.log",
+            "content": "Clue 1: The glow appears only on foggy nights.\nClue 2: It comes from the direction of the Ancient Swamp Heart.\nClue 3: Old legends say a guardian lives in the deepest part of the swamp.\nClue 4: The glow might be the guardian's lantern."
+          }
+        ],
+        "target_file": "strange_lights.log",
+        "target_location": "sightings",
+        "randomize_folders": true,
+        "extra_folder_pool": ["rumors"]
+      },
+      "success": {
+        "xp": { "investigation": 20, "reading": 10 },
+        "loot_table": "swamp_common",
+        "dialogue": "encounter_salamander_investigate_success"
+      },
+      "hints": [
+        "Ember needs you to search the log files for clues. Try your Magnifier!",
+        "Use [cmd]grep[/cmd] to search for a keyword like 'glow' across the files.",
+        "Type [cmd]grep glow /var/log/sightings/strange_lights.log[/cmd] to find the clues!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- shadow -->
+  <ellipse cx="50" cy="92" rx="24" ry="8" fill="#2e3040" opacity="0.18"/>
+  <!-- cape -->
+  <path d="M30 50c-4 20 0 38 20 42c20-4 24-22 20-42z" fill="#8b2020"/>
+  <!-- body -->
+  <ellipse cx="50" cy="58" rx="18" ry="22" fill="#8a7a6a"/>
+  <!-- belly -->
+  <ellipse cx="50" cy="64" rx="12" ry="14" fill="#c4b8a4"/>
+  <!-- head -->
+  <circle cx="50" cy="34" r="16" fill="#8a7a6a"/>
+  <!-- face disc -->
+  <circle cx="50" cy="36" r="12" fill="#c4b8a4"/>
+  <!-- ear tufts -->
+  <path d="M34 28l-4-12 10 6z" fill="#8a7a6a"/>
+  <path d="M66 28l4-12-10 6z" fill="#8a7a6a"/>
+  <!-- eyes -->
+  <circle cx="44" cy="34" r="4" fill="#fff9ea"/>
+  <circle cx="56" cy="34" r="4" fill="#fff9ea"/>
+  <circle cx="45" cy="35" r="2" fill="#24323d"/>
+  <circle cx="57" cy="35" r="2" fill="#24323d"/>
+  <!-- beak -->
+  <path d="M47 40l3 5 3-5z" fill="#d9a030"/>
+  <!-- medieval hat -->
+  <path d="M34 26c0-14 32-14 32 0z" fill="#4a4a6a"/>
+  <rect x="32" y="24" width="36" height="5" rx="2" fill="#d9c177"/>
+  <circle cx="50" cy="16" r="3" fill="#d9c177"/>
+  <!-- key ring -->
+  <circle cx="32" cy="68" r="5" fill="#d9c177" fill-opacity="0.9"/>
+  <circle cx="32" cy="68" r="3" fill="#8a7a6a"/>
+  <path d="M32 73l0 8" stroke="#d9c177" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32 78l4 2" stroke="#d9c177" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32 81l3 1" stroke="#d9c177" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- feet -->
+  <path d="M40 88l-4 6" stroke="#d9a030" stroke-width="3" stroke-linecap="round"/>
+  <path d="M60 88l4 6" stroke="#d9a030" stroke-width="3" stroke-linecap="round"/>
+</svg>

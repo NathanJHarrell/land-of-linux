@@ -1,0 +1,76 @@
+{
+  "expeditions": [
+    {
+      "id": "castle_dungeons",
+      "name": "Castle Dungeons",
+      "description": "Descend into the dark dungeons beneath Config Castle. Every door is locked, every passage guarded. Only those skilled in permissions will survive!",
+      "min_growth_stage": "tiny_pup",
+      "encounter_count": { "min": 4, "max": 4 },
+      "encounter_pool": [
+        "locked_gate",
+        "royal_decree",
+        "forbidden_library",
+        "dungeon_escape",
+        "disguise_room"
+      ],
+      "directory_tree_config": {
+        "depth": { "min": 2, "max": 3 },
+        "breadth": { "min": 2, "max": 3 },
+        "include_hidden": false
+      },
+      "completion_rewards": {
+        "xp_multiplier": 1.25,
+        "bonus_loot_table": "castle_expedition"
+      }
+    },
+    {
+      "id": "pipe_tunnels",
+      "name": "Pipe Tunnels",
+      "description": "Navigate the twisting pipe tunnels beneath the castle. Water flows in every direction and you must master the plumbing to find your way through!",
+      "min_growth_stage": "tiny_pup",
+      "encounter_count": { "min": 4, "max": 4 },
+      "encounter_pool": [
+        "drawbridge_chain",
+        "moat_redirect",
+        "scroll_copier",
+        "town_crier",
+        "castle_plumbing"
+      ],
+      "directory_tree_config": {
+        "depth": { "min": 2, "max": 3 },
+        "breadth": { "min": 2, "max": 4 },
+        "include_hidden": false
+      },
+      "completion_rewards": {
+        "xp_multiplier": 1.5,
+        "bonus_loot_table": "castle_expedition"
+      }
+    },
+    {
+      "id": "gargoyle_tower",
+      "name": "Gargoyle Tower",
+      "description": "Climb the treacherous Gargoyle Tower where both locks and pipes conspire against you. The Stone Gargoyle King waits at the top. Only the bravest and most skilled will reach the summit!",
+      "min_growth_stage": "young_pup",
+      "encounter_count": { "min": 5, "max": 5 },
+      "encounter_pool": [
+        "locked_gate",
+        "forbidden_library",
+        "dungeon_escape",
+        "drawbridge_chain",
+        "castle_plumbing",
+        "moat_redirect",
+        "royal_decree",
+        "town_crier"
+      ],
+      "directory_tree_config": {
+        "depth": { "min": 3, "max": 4 },
+        "breadth": { "min": 2, "max": 4 },
+        "include_hidden": false
+      },
+      "completion_rewards": {
+        "xp_multiplier": 2.0,
+        "bonus_loot_table": "castle_boss"
+      }
+    }
+  ]
+}

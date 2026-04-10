@@ -1,0 +1,209 @@
+{
+  "items": [
+    {
+      "id": "scroll_reader",
+      "name": "Scroll Reader",
+      "type": "tool",
+      "command": "cat",
+      "rarity": "common",
+      "description": "An ancient scroll that unrolls to reveal the full contents of any file. Read everything at once!",
+      "skill": "reading"
+    },
+    {
+      "id": "peek_top",
+      "name": "Peek Top",
+      "type": "tool",
+      "command": "head",
+      "rarity": "common",
+      "description": "A little periscope that peeks at just the beginning of a file. Quick and handy!",
+      "skill": "reading"
+    },
+    {
+      "id": "peek_bottom",
+      "name": "Peek Bottom",
+      "type": "tool",
+      "command": "tail",
+      "rarity": "common",
+      "description": "A curved mirror that shows you the very end of a file. Perfect for checking the latest entries!",
+      "skill": "reading"
+    },
+    {
+      "id": "slow_reader",
+      "name": "Slow Reader",
+      "type": "tool",
+      "command": "less",
+      "rarity": "common",
+      "description": "A cozy reading chair that lets you page through long files at your own pace. No rush!",
+      "skill": "reading"
+    },
+    {
+      "id": "counter",
+      "name": "Counter",
+      "type": "tool",
+      "command": "wc",
+      "rarity": "common",
+      "description": "A wooden counting frame with colorful beads. Counts every line, word, and letter in a file!",
+      "skill": "reading"
+    },
+    {
+      "id": "magnifier",
+      "name": "Magnifier",
+      "type": "tool",
+      "command": "grep",
+      "rarity": "common",
+      "description": "A magnifying glass that glows when it finds matching text. Search for anything inside a file!",
+      "skill": "investigation"
+    },
+    {
+      "id": "organizer",
+      "name": "Organizer",
+      "type": "tool",
+      "command": "sort",
+      "rarity": "common",
+      "description": "A neat little sorting tray that arranges all the lines in a file into perfect order.",
+      "skill": "investigation"
+    },
+    {
+      "id": "comparer",
+      "name": "Comparer",
+      "type": "tool",
+      "command": "diff",
+      "rarity": "common",
+      "description": "A pair of enchanted spectacles that highlight every difference between two files.",
+      "skill": "investigation"
+    },
+    {
+      "id": "deduplicator",
+      "name": "Deduplicator",
+      "type": "tool",
+      "command": "uniq",
+      "rarity": "common",
+      "description": "A magical sieve that catches repeated lines and lets only the unique ones through.",
+      "skill": "investigation"
+    },
+    {
+      "id": "ancient_scroll_reader",
+      "name": "Ancient Scroll Reader",
+      "type": "tool",
+      "command": "cat",
+      "rarity": "rare",
+      "description": "A weathered scroll etched with glowing runes. Reads files and whispers hints about their contents!",
+      "skill": "reading"
+    },
+    {
+      "id": "crystal_magnifier",
+      "name": "Crystal Magnifier",
+      "type": "tool",
+      "command": "grep",
+      "rarity": "rare",
+      "description": "A magnifying glass carved from pure bog crystal. Highlights all matches in a shimmering glow!",
+      "skill": "investigation"
+    },
+    {
+      "id": "swamp_moss",
+      "name": "Swamp Moss",
+      "type": "material",
+      "zone": "log_swamp",
+      "description": "Soft green moss that grows on the log trees of the swamp. Slightly damp and very squishy."
+    },
+    {
+      "id": "bog_amber",
+      "name": "Bog Amber",
+      "type": "material",
+      "zone": "log_swamp",
+      "description": "A golden-orange nugget of hardened tree sap found deep in the bog. Glows faintly in the dark."
+    },
+    {
+      "id": "lily_pad",
+      "name": "Lily Pad",
+      "type": "material",
+      "zone": "log_swamp",
+      "description": "A broad green lily pad plucked from the Misty Pool. Strong enough to stand on if you are small!"
+    },
+    {
+      "id": "mud_pearl",
+      "name": "Mud Pearl",
+      "type": "material",
+      "zone": "log_swamp",
+      "description": "A smooth, shiny pearl formed in the swamp mud over many years. Quite rare and beautiful."
+    },
+    {
+      "id": "reed_fiber",
+      "name": "Reed Fiber",
+      "type": "material",
+      "zone": "log_swamp",
+      "description": "Thin, strong fibers pulled from swamp reeds. Useful for weaving and crafting."
+    },
+    {
+      "id": "swamp_guardian_token",
+      "name": "Swamp Guardian Token",
+      "type": "token",
+      "zone": "log_swamp",
+      "description": "A glowing green token dropped by the Ancient Swamp Guardian. Proof that you braved the deepest bog!"
+    },
+    {
+      "id": "reading_glasses",
+      "name": "Reading Glasses",
+      "type": "cosmetic",
+      "skill": "reading",
+      "description": "A tiny pair of round spectacles that sit on your nose. Makes you look very studious and wise!"
+    },
+    {
+      "id": "detective_cap",
+      "name": "Detective Cap",
+      "type": "cosmetic",
+      "skill": "investigation",
+      "description": "A classic detective hat with a little brim. Perfect for any pup on the case!"
+    }
+  ],
+  "loot_tables": {
+    "swamp_common": {
+      "rolls": 1,
+      "entries": [
+        { "item_id": "swamp_moss", "weight": 30, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "lily_pad", "weight": 25, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "reed_fiber", "weight": 20, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "mud_pearl", "weight": 8, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "bog_amber", "weight": 7, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "nothing", "weight": 10 }
+      ]
+    },
+    "swamp_expedition_bonus": {
+      "rolls": 2,
+      "entries": [
+        { "item_id": "swamp_moss", "weight": 20, "min_qty": 2, "max_qty": 5 },
+        { "item_id": "lily_pad", "weight": 18, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "reed_fiber", "weight": 15, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "mud_pearl", "weight": 12, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "bog_amber", "weight": 12, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "ancient_scroll_reader", "weight": 5, "rarity": "rare" },
+        { "item_id": "crystal_magnifier", "weight": 5, "rarity": "rare" },
+        { "item_id": "nothing", "weight": 13 }
+      ]
+    },
+    "swamp_boss": {
+      "rolls": 3,
+      "entries": [
+        { "item_id": "swamp_guardian_token", "weight": 100, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "swamp_moss", "weight": 15, "min_qty": 3, "max_qty": 5 },
+        { "item_id": "lily_pad", "weight": 12, "min_qty": 2, "max_qty": 4 },
+        { "item_id": "reed_fiber", "weight": 12, "min_qty": 2, "max_qty": 4 },
+        { "item_id": "mud_pearl", "weight": 15, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "bog_amber", "weight": 15, "min_qty": 2, "max_qty": 3 },
+        { "item_id": "ancient_scroll_reader", "weight": 8, "rarity": "rare" },
+        { "item_id": "crystal_magnifier", "weight": 8, "rarity": "rare" }
+      ]
+    },
+    "mission_swamp_common": {
+      "rolls": 1,
+      "entries": [
+        { "item_id": "swamp_moss", "weight": 28, "min_qty": 2, "max_qty": 4 },
+        { "item_id": "lily_pad", "weight": 22, "min_qty": 1, "max_qty": 3 },
+        { "item_id": "reed_fiber", "weight": 18, "min_qty": 1, "max_qty": 2 },
+        { "item_id": "mud_pearl", "weight": 10, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "bog_amber", "weight": 10, "min_qty": 1, "max_qty": 1 },
+        { "item_id": "nothing", "weight": 12 }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Shadow -->
+  <ellipse cx="64" cy="122" rx="40" ry="8" fill="#000" opacity="0.1"/>
+  <!-- Grassy path leading away -->
+  <path d="M40 120 Q50 108 46 96 Q42 84 48 72 Q54 60 50 48" fill="#8ab060" opacity="0.4"/>
+  <path d="M88 120 Q78 108 82 96 Q86 84 80 72 Q74 60 78 48" fill="#8ab060" opacity="0.4"/>
+  <!-- Dirt path through center -->
+  <path d="M48 122 Q52 108 50 96 Q48 84 52 72 Q56 60 54 50 L74 50 Q72 60 76 72 Q80 84 78 96 Q76 108 80 122 Z" fill="#c4956a" opacity="0.6"/>
+  <!-- Wooden arch (rustic, forest-style) -->
+  <!-- Left post (tree trunk) -->
+  <rect x="16" y="30" width="16" height="86" rx="6" fill="#6b4420"/>
+  <rect x="18" y="32" width="12" height="82" rx="5" fill="#7b5430"/>
+  <!-- Bark texture -->
+  <path d="M20 45 Q24 48 20 55" fill="none" stroke="#5c3a1e" stroke-width="1" opacity="0.5"/>
+  <path d="M22 70 Q26 74 22 80" fill="none" stroke="#5c3a1e" stroke-width="1" opacity="0.5"/>
+  <!-- Right post (tree trunk) -->
+  <rect x="96" y="30" width="16" height="86" rx="6" fill="#6b4420"/>
+  <rect x="98" y="32" width="12" height="82" rx="5" fill="#7b5430"/>
+  <path d="M102 50 Q106 54 102 60" fill="none" stroke="#5c3a1e" stroke-width="1" opacity="0.5"/>
+  <path d="M100 78 Q104 82 100 88" fill="none" stroke="#5c3a1e" stroke-width="1" opacity="0.5"/>
+  <!-- Arch (bent branch/wood) -->
+  <path d="M16 34 Q32 8 64 4 Q96 8 112 34" fill="none" stroke="#6b4420" stroke-width="8" stroke-linecap="round"/>
+  <path d="M18 34 Q34 12 64 8 Q94 12 110 34" fill="none" stroke="#7b5430" stroke-width="5" stroke-linecap="round"/>
+  <!-- Leaves on arch -->
+  <ellipse cx="36" cy="14" rx="8" ry="5" fill="#5a9a38" transform="rotate(-20 36 14)"/>
+  <ellipse cx="52" cy="8" rx="7" ry="4" fill="#68aa44" transform="rotate(10 52 8)"/>
+  <ellipse cx="76" cy="8" rx="7" ry="4" fill="#5a9a38" transform="rotate(-10 76 8)"/>
+  <ellipse cx="92" cy="14" rx="8" ry="5" fill="#68aa44" transform="rotate(20 92 14)"/>
+  <ellipse cx="64" cy="6" rx="6" ry="4" fill="#78b850"/>
+  <!-- Small leaves -->
+  <ellipse cx="28" cy="22" rx="5" ry="3" fill="#4a8a28" transform="rotate(-30 28 22)"/>
+  <ellipse cx="100" cy="22" rx="5" ry="3" fill="#4a8a28" transform="rotate(30 100 22)"/>
+  <!-- Wooden sign hanging from arch -->
+  <rect x="42" y="24" width="44" height="20" rx="3" fill="#8b6542"/>
+  <rect x="44" y="26" width="40" height="16" rx="2" fill="#a07850"/>
+  <!-- Sign text -->
+  <text x="64" y="38" font-family="sans-serif" font-size="10" fill="#3a2a14" text-anchor="middle" font-weight="bold">/home</text>
+  <!-- Sign chains -->
+  <line x1="48" y1="24" x2="40" y2="16" stroke="#8a7040" stroke-width="1.5"/>
+  <line x1="80" y1="24" x2="88" y2="16" stroke="#8a7040" stroke-width="1.5"/>
+  <!-- Warm glow from path (inviting) -->
+  <ellipse cx="64" cy="80" rx="20" ry="30" fill="#f0e8a0" opacity="0.1"/>
+  <!-- Small flowers at base -->
+  <circle cx="20" cy="112" r="3" fill="#e8a040"/>
+  <circle cx="20" cy="112" r="1.5" fill="#f0c060"/>
+  <circle cx="108" cy="110" r="3" fill="#d06080"/>
+  <circle cx="108" cy="110" r="1.5" fill="#e880a0"/>
+  <circle cx="14" cy="106" r="2.5" fill="#8080d0"/>
+  <circle cx="114" cy="114" r="2.5" fill="#e8a040"/>
+</svg>

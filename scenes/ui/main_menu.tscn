@@ -1,0 +1,60 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/main_menu.gd" id="1"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 128.0
+offset_top = 54.0
+offset_right = -128.0
+offset_bottom = -54.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="Margin"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Margin/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="Margin/Panel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Land of Linux"
+
+[node name="SubtitleLabel" type="Label" parent="Margin/Panel/VBox"]
+layout_mode = 2
+text = "Browser-first storybook RPG scaffold for the Home Folder Forest vertical slice."
+autowrap_mode = 3
+
+[node name="ModuleStatusLabel" type="Label" parent="Margin/Panel/VBox"]
+layout_mode = 2
+text = "Loaded modules: 0"
+
+[node name="SummaryLabel" type="Label" parent="Margin/Panel/VBox"]
+layout_mode = 2
+text = "This prototype scaffold includes player setup, Wise Old Bob, guided terminals, a misplaced-creature event, and the first Old Tanglestack preview."
+autowrap_mode = 3
+
+[node name="StartButton" type="Button" parent="Margin/Panel/VBox"]
+layout_mode = 2
+text = "Start New Game"
+custom_minimum_size = Vector2(0, 52)
+
+[node name="ContinueButton" type="Button" parent="Margin/Panel/VBox"]
+layout_mode = 2
+text = "Continue"
+custom_minimum_size = Vector2(0, 52)

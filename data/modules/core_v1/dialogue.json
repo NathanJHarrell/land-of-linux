@@ -1,0 +1,62 @@
+{
+  "arrival_intro": [
+    {
+      "speaker": "Narrator",
+      "text": "A blinking cursor stretches across the computer screen like a firefly trail. The curious wolf puppy paws at it and tumbles straight through."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "He lands in a warm forest of folder-houses and glowing paths. A calm cat with bright old eyes is already waiting nearby."
+    },
+    {
+      "speaker": "Wise Old Bob",
+      "text": "Easy now, little one. You are in the Land of Linux, and the system called because it needed another careful helper."
+    }
+  ],
+  "wise_old_bob_intro": [
+    {
+      "speaker": "Wise Old Bob",
+      "text": "These paths are real. If you learn how to read them, you will always know where you are."
+    },
+    {
+      "speaker": "Wise Old Bob",
+      "text": "We start with a simple helper: [cmd]ls[/cmd]. It lets us look around inside a folder without guessing."
+    },
+    {
+      "speaker": "Wise Old Bob",
+      "text": "Try the guide terminal, then help a misplaced creature find its way home."
+    }
+  ],
+  "wise_old_bob_repeat": [
+    {
+      "speaker": "Wise Old Bob",
+      "text": "Stay patient. Paths, folders, and practice solve more trouble than panicking ever will."
+    }
+  ],
+  "wise_old_bob_after_cd": [
+    {
+      "speaker": "Wise Old Bob",
+      "text": "Now you can change directories on purpose. That means the forest is starting to make sense to you."
+    },
+    {
+      "speaker": "Wise Old Bob",
+      "text": "When you feel ready, Old Tanglestack is waiting near the Quarantine trail."
+    }
+  ],
+  "wise_old_bob_workshop": [
+    {
+      "speaker": "Wise Old Bob",
+      "text": "You kept the file-creatures safe and pushed Old Tanglestack aside. That earns trust."
+    },
+    {
+      "speaker": "Wise Old Bob",
+      "text": "The Command Workshop is open now. Stronger helpers make the grind smoother, but the Linux truth stays the same."
+    }
+  ],
+  "locked_path_hint": [
+    {
+      "speaker": "Wise Old Bob",
+      "text": "That route leads deeper into the system. We will unlock it in a later module."
+    }
+  ]
+}

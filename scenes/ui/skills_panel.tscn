@@ -1,0 +1,108 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/skills_panel.gd" id="1"]
+
+[node name="SkillsPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Dimmer" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14, 0.11, 0.08, 0.65)
+
+[node name="Panel" type="PanelContainer" parent="Dimmer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 128.0
+offset_top = 54.0
+offset_right = -128.0
+offset_bottom = -54.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Dimmer/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Skills"
+
+[node name="SummaryLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "These levels grow as the puppy explores the Land of Linux. Ascension comes at 99 in every skill."
+autowrap_mode = 3
+
+[node name="AscensionLabel" type="Label" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "Ascension progress appears here."
+
+[node name="AscensionBar" type="ProgressBar" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 22)
+
+[node name="Tabs" type="TabContainer" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Overview" type="ScrollContainer" parent="Dimmer/Panel/VBox/Tabs"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="OverviewVBox" type="VBoxContainer" parent="Dimmer/Panel/VBox/Tabs/Overview"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="SkillCards" type="GridContainer" parent="Dimmer/Panel/VBox/Tabs/Overview/OverviewVBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+columns = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+
+[node name="Milestones" type="ScrollContainer" parent="Dimmer/Panel/VBox/Tabs"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MilestoneCards" type="VBoxContainer" parent="Dimmer/Panel/VBox/Tabs/Milestones"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="History" type="ScrollContainer" parent="Dimmer/Panel/VBox/Tabs"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HistoryCards" type="VBoxContainer" parent="Dimmer/Panel/VBox/Tabs/History"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="Titles" type="ScrollContainer" parent="Dimmer/Panel/VBox/Tabs"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TitleCards" type="VBoxContainer" parent="Dimmer/Panel/VBox/Tabs/Titles"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="CloseButton" type="Button" parent="Dimmer/Panel/VBox"]
+layout_mode = 2
+text = "Close"
+custom_minimum_size = Vector2(0, 48)

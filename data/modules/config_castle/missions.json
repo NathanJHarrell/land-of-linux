@@ -1,0 +1,88 @@
+{
+  "missions": [
+    {
+      "id": "castle_door_repair",
+      "title": "Door Repair Duty",
+      "description": "Fix the permissions on 3 broken castle doors so they open and close properly.",
+      "type": "repeatable",
+      "required_command": "chmod",
+      "target_count": 3,
+      "encounter_pool": ["locked_gate", "dungeon_escape"],
+      "rewards": {
+        "xp": { "permissions": 30 },
+        "loot_table": "mission_castle_common"
+      },
+      "cooldown_minutes": 30
+    },
+    {
+      "id": "castle_room_assignment",
+      "title": "Room Reassignment",
+      "description": "Reassign ownership of 3 castle rooms to their rightful occupants.",
+      "type": "repeatable",
+      "required_command": "chown",
+      "target_count": 3,
+      "encounter_pool": ["royal_decree", "disguise_room"],
+      "rewards": {
+        "xp": { "permissions": 35 },
+        "loot_table": "mission_castle_common"
+      },
+      "cooldown_minutes": 30
+    },
+    {
+      "id": "castle_elevated_maintenance",
+      "title": "Elevated Maintenance",
+      "description": "Perform 3 maintenance tasks that require elevated castle authority.",
+      "type": "repeatable",
+      "required_command": "sudo",
+      "target_count": 3,
+      "encounter_pool": ["forbidden_library", "dungeon_escape"],
+      "rewards": {
+        "xp": { "permissions": 40 },
+        "loot_table": "mission_castle_common"
+      },
+      "cooldown_minutes": 45
+    },
+    {
+      "id": "castle_pipe_connections",
+      "title": "Pipe Connections",
+      "description": "Connect 3 broken castle water pipes by chaining commands together.",
+      "type": "repeatable",
+      "required_command": "pipe",
+      "target_count": 3,
+      "encounter_pool": ["drawbridge_chain", "castle_plumbing"],
+      "rewards": {
+        "xp": { "plumbing": 30 },
+        "loot_table": "mission_castle_common"
+      },
+      "cooldown_minutes": 30
+    },
+    {
+      "id": "castle_scroll_archiving",
+      "title": "Scroll Archiving",
+      "description": "Archive 3 royal scrolls by appending new records and redirecting old ones.",
+      "type": "repeatable",
+      "required_command": "append",
+      "target_count": 3,
+      "encounter_pool": ["scroll_copier", "moat_redirect"],
+      "rewards": {
+        "xp": { "plumbing": 35 },
+        "loot_table": "mission_castle_common"
+      },
+      "cooldown_minutes": 30
+    },
+    {
+      "id": "castle_broadcast",
+      "title": "Castle Broadcast",
+      "description": "Broadcast 3 announcements to both the town square and the royal records.",
+      "type": "repeatable",
+      "required_command": "tee",
+      "target_count": 3,
+      "encounter_pool": ["town_crier", "castle_plumbing"],
+      "rewards": {
+        "xp": { "plumbing": 40 },
+        "loot_table": "mission_castle_common"
+      },
+      "cooldown_minutes": 45
+    }
+  ]
+}

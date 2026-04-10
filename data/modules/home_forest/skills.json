@@ -1,0 +1,88 @@
+{
+  "skills": [
+    {
+      "id": "pathfinding",
+      "name": "Pathfinding",
+      "description": "Knowing where you are and moving around",
+      "color": "#4A90D9",
+      "icon": "compass",
+      "milestones": [
+        { "level": 1, "unlock_type": "command", "unlock_id": "pwd", "fantasy_name": "Compass" },
+        { "level": 5, "unlock_type": "command", "unlock_id": "cd", "fantasy_name": "Door" },
+        { "level": 15, "unlock_type": "command", "unlock_id": "cd_shortcuts", "fantasy_name": "Shortcuts" },
+        { "level": 25, "unlock_type": "command", "unlock_id": "pushd_popd", "fantasy_name": "Breadcrumbs" },
+        { "level": 25, "unlock_type": "cosmetic", "unlock_id": "explorer_hat" },
+        { "level": 99, "unlock_type": "cape", "unlock_id": "pathfinding_cape" },
+        { "level": 499, "unlock_type": "cape", "unlock_id": "pathfinding_trimmed_cape" },
+        { "level": 999, "unlock_type": "cape", "unlock_id": "pathfinding_mythic_cape" }
+      ],
+      "xp_curve": {
+        "base_xp": 50,
+        "exponent": 1.5
+      }
+    },
+    {
+      "id": "scouting",
+      "name": "Scouting",
+      "description": "Seeing what is around you",
+      "color": "#D4A843",
+      "icon": "binoculars",
+      "milestones": [
+        { "level": 1, "unlock_type": "command", "unlock_id": "ls", "fantasy_name": "Binoculars" },
+        { "level": 5, "unlock_type": "command", "unlock_id": "ls_l", "fantasy_name": "Spyglass" },
+        { "level": 15, "unlock_type": "command", "unlock_id": "ls_a", "fantasy_name": "Ghost Goggles" },
+        { "level": 25, "unlock_type": "command", "unlock_id": "find", "fantasy_name": "Tracker" },
+        { "level": 25, "unlock_type": "cosmetic", "unlock_id": "magnifying_glass_charm" },
+        { "level": 99, "unlock_type": "cape", "unlock_id": "scouting_cape" },
+        { "level": 499, "unlock_type": "cape", "unlock_id": "scouting_trimmed_cape" },
+        { "level": 999, "unlock_type": "cape", "unlock_id": "scouting_mythic_cape" }
+      ],
+      "xp_curve": {
+        "base_xp": 50,
+        "exponent": 1.5
+      }
+    },
+    {
+      "id": "construction",
+      "name": "Construction",
+      "description": "Creating and copying things",
+      "color": "#5BAD5E",
+      "icon": "seed",
+      "milestones": [
+        { "level": 1, "unlock_type": "command", "unlock_id": "touch", "fantasy_name": "Seed" },
+        { "level": 5, "unlock_type": "command", "unlock_id": "mkdir", "fantasy_name": "Blueprint" },
+        { "level": 15, "unlock_type": "command", "unlock_id": "cp", "fantasy_name": "Mirror" },
+        { "level": 25, "unlock_type": "command", "unlock_id": "echo", "fantasy_name": "Voice" },
+        { "level": 25, "unlock_type": "cosmetic", "unlock_id": "tool_belt" },
+        { "level": 99, "unlock_type": "cape", "unlock_id": "construction_cape" },
+        { "level": 499, "unlock_type": "cape", "unlock_id": "construction_trimmed_cape" },
+        { "level": 999, "unlock_type": "cape", "unlock_id": "construction_mythic_cape" }
+      ],
+      "xp_curve": {
+        "base_xp": 50,
+        "exponent": 1.5
+      }
+    },
+    {
+      "id": "crafting",
+      "name": "Crafting",
+      "description": "Moving, removing, and reshaping things",
+      "color": "#D4843A",
+      "icon": "crate",
+      "milestones": [
+        { "level": 1, "unlock_type": "command", "unlock_id": "mv", "fantasy_name": "Crate" },
+        { "level": 5, "unlock_type": "command", "unlock_id": "rm", "fantasy_name": "Eraser" },
+        { "level": 15, "unlock_type": "command", "unlock_id": "rmdir", "fantasy_name": "Demolisher" },
+        { "level": 25, "unlock_type": "command", "unlock_id": "ln", "fantasy_name": "Thread" },
+        { "level": 25, "unlock_type": "cosmetic", "unlock_id": "artisan_bandana" },
+        { "level": 99, "unlock_type": "cape", "unlock_id": "crafting_cape" },
+        { "level": 499, "unlock_type": "cape", "unlock_id": "crafting_trimmed_cape" },
+        { "level": 999, "unlock_type": "cape", "unlock_id": "crafting_mythic_cape" }
+      ],
+      "xp_curve": {
+        "base_xp": 50,
+        "exponent": 1.5
+      }
+    }
+  ]
+}

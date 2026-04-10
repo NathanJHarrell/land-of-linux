@@ -1,0 +1,23 @@
+{
+  "the_lost_files": {
+    "title": "The Lost Files",
+    "summary": "Help the lost file-creatures find the folders where they belong.",
+    "required_creatures": [
+      "letter_mouse",
+      "picture_bird",
+      "song_cricket"
+    ],
+    "steps": [
+      "Meet Wise Old Bob in Home Folder Forest.",
+      "Use learned commands to help misplaced creatures.",
+      "Prepare for the first encounter with Old Tanglestack."
+    ],
+    "boss_unlock_text": "All three file-creatures are safe. Old Tanglestack is the only trouble left on this path.",
+    "completion_text": "Wise Old Bob opens the Command Workshop. The puppy can now strengthen learned commands.",
+    "parent_helper": [
+      "Let the child pick the icon first, then explain the command out loud.",
+      "Read the current path together so the child hears Linux folder names early.",
+      "Use the typed terminal if you want to model the real command."
+    ]
+  }
+}
